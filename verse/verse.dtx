@@ -76,8 +76,8 @@
 % \DoNotIndex{\fbox}
 % \DoNotIndex{\filedate,\filename,\fileversion,\fontsize,\framebox,\gdef}
 % \DoNotIndex{\global,\halign,\hangindent,\hbox,\hfil,\hfill,\hrule}
-% \DoNotIndex{\hsize,\hskip,\hspace,\hss,\if@tempswa,\ifcase,\or,\fi,\fi}
-% \DoNotIndex{\ifhmode,\ifvmode,\ifnum,\iftrue,\ifx,\fi,\fi,\fi,\fi,\fi}
+% \DoNotIndex{\hsize,\hskip,\hspace,\hss,\if@tempswa,\ifcase,\or}
+% \DoNotIndex{\ifhmode,\ifvmode,\ifnum,\iftrue,\ifx}
 % \DoNotIndex{\input}
 % \DoNotIndex{\jobname,\kern,\leavevmode,\let,\leftmark}
 % \DoNotIndex{\list,\llap,\long,\m@ne,\m@th,\mark,\markboth,\markright}
@@ -113,6 +113,7 @@
 % \changes{v2.5}{2026/08/08}{Added tagging support for \cs{poemtitle}}
 % \changes{v2.5a}{2026/09/30}{Fix definition of \cs{@vsptitle} (gh/50)}
 % \changes{v2.5b}{2026/09/30}{Set level in poemtitle instance (gh/96)}
+% \changes{v2.6}{2026/12/08}{Fix repeated indent pattern in patverse* (gh/29)}
 %
 % \def\dtxfile{verse.dtx}
 % ^^A \def\fileversion{v1.0}
@@ -135,6 +136,7 @@
 % \def\fileversion{v2.5} \def\filedate{2026/08/08}
 % \def\fileversion{v2.5a} \def\filedate{2026/09/30}
 % \def\fileversion{v2.5b} \def\filedate{2026/10/24}
+% \def\fileversion{v2.6} \def\filedate{2026/12/08}
 % \newcommand*{\Lpack}[1]{\textsf {#1}}           ^^A typeset a package
 % \newcommand*{\Lopt}[1]{\textsf {#1}}            ^^A typeset an option
 % \newcommand*{\file}[1]{\texttt {#1}}            ^^A typeset a file
@@ -385,7 +387,8 @@
 % \DescribeMacro{\\!}
 % |\\!| must be used at the
 % end of the last line in each stanza (the |\\| macro increments the line
-% numbers).
+% numbers). Additionally, in a |patverse*| environment, the last line of each
+% stanza must be ended by |\\!| to ensure proper vertical spacing.
 %
 % \DescribeMacro{\\*}
 % The starred version, |\\*|, prohibits a page break after the
@@ -402,8 +405,8 @@
 % The allowable forms of the
 % macro are:
 % \begin{center}
-% |\\|, |\\*|. |\\!|, |\\>|, |\\[...]|, |\\*[...]|, |\\![...]|,
-% and |\\>[...]|.
+% |\\|, |\\*|. |\\!|, |\\>|, |\\|\oarg{length}, |\\*|\oarg{length}, |\\!|\oarg{length},
+% and |\\>|\oarg{length}.
 % \end{center}
 %
 % \DescribeMacro{\vin}
@@ -763,7 +766,7 @@
 % Who ate some apples and died. \\
 % The apples fermented \\
 % Inside the lamented \\
-% And made cider inside her inside. \\
+% And made cider inside her inside. \\!
 % \end{patverse}
 % \poemlines{0}
 % \end{verse}
@@ -780,7 +783,7 @@
 % Who ate some apples and died. \\
 % The apples fermented \\
 % Inside the lamented \\
-% And made cider inside her inside. \\
+% And made cider inside her inside. \\!
 % \end{patverse}
 % \poemlines{0}
 % \end{verse}
@@ -789,7 +792,7 @@
 % \ablankline
 %
 % The next example is a song you may have heard of. The `forty-niner' in
-% line \ref{vs:49} refers to the gold rush  of 1849.
+% line \ref{vs:49} refers to the gold rush of 1849.
 %
 % \begin{lstlisting}
 % \settowidth{\versewidth}{In a cavern, in a canyon,}
@@ -836,8 +839,54 @@
 % \end{verse}
 % \end{ltxoutput}
 %
+% This example uses \texttt{patverse*} to repeat the indent pattern.
+% \begin{lstlisting}
+% \settowidth{\versewidth}{O Mistress mine where are you roaming?}
+% \poemtitle{O Mistress mine where are you roaming?}
+% \begin{verse}[\versewidth]
+% \begin{verse}
+% \indentpattern{001001}
+% \begin{patverse*}
+% O Mistress mine where are you roaming? \\
+% O stay and hear, your true love's coming, \\
+% That can sing both high and low. \\
+% Trip no further pretty sweeting. \\
+% Journeys end in lovers' meeting, \\
+% Every wise man's son doth know. \\!
+% 
+% What is love, 'tis not hereafter, \\
+% Present mirth, hath present laughter: \\
+% What's to come, is still unsure. \\
+% In delay there lies no plenty, \\
+% Then come kiss me sweet and twenty: \\
+% Youth's a stuff will not endure. \\!
+% \end{patverse*}
+% \end{verse}
+% \end{lstlisting}
 %
-%  The last example is a much more ambitious use of |\indentpattern|. In
+% \begin{ltxoutput}
+% \settowidth{\versewidth}{O Mistress mine where are you roaming?}
+% \poemtitle{O Mistress mine where are you roaming?}
+% \begin{verse}[\versewidth]
+% \indentpattern{001001}
+% \begin{patverse*}
+% O Mistress mine where are you roaming? \\
+% O stay and hear, your true love's coming, \\
+% That can sing both high and low. \\
+% Trip no further pretty sweeting. \\
+% Journeys end in lovers' meeting, \\
+% Every wise man's son doth know. \\!
+% 
+% What is love, 'tis not hereafter, \\
+% Present mirth, hath present laughter: \\
+% What's to come, is still unsure. \\
+% In delay there lies no plenty, \\
+% Then come kiss me sweet and twenty: \\
+% Youth's a stuff will not endure. \\!
+% \end{patverse*}
+% \end{verse}
+% \end{ltxoutput}
+% The last example is a much more ambitious use of |\indentpattern|. In
 % this case it is defined as: \\
 % |\indentpattern{0135554322112346898779775545653222345544456688778899}| \\
 % and the result is shown on the next page.
@@ -936,7 +985,7 @@
 %    \begin{macrocode}
 %<*usc>
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{verse}[2026-10-24 v2.5b verse typesetting]
+\ProvidesPackage{verse}[2026-12-08 v2.6 verse typesetting]
 %    \end{macrocode}
 %
 % For reference, here is the original definition of the |verse| environment
@@ -1233,19 +1282,32 @@
 %    \end{macrocode}
 % If the call is |\\*...| call |\@vsxcentercr| to handle the |*...|.
 % If the call is |\\!|, do nothing.
-% If the call is |\\![...]|, call |\@vsicentercr| to handle the |[...]|.
+% If the call is |\\!|\oarg{length}, call |\@vsicentercr| to handle the \oarg{length}.
 % Otherwise, call |\@vsxcentercr|.
 %    \begin{macrocode}
     \par\@ifstar{\nobreak\@vsxcentercr}{%
-      \@vsifbang{\@ifnextchar[ {\@vsicentercr}{}}{\@vsxcentercr}%
+      \@vsifbang
+        {\@ifnextchar[{\@vsibangcr}{\@vsbangcr}}%
+        {\@vsxcentercr}%
     }%
   }%
 }
 %    \end{macrocode}
 % \end{macro}
 %
+% \begin{macro}{\@vsbangcr}
+% \begin{macro}{\@vsibangcr}
+% Processes |\\!| and |\\!|\oarg{length}.
+% \changes{v2.6}{2026/12/08}{Added \cs{@vsbangcr} and \cs{@vsibangcr}}
+%    \begin{macrocode}
+\def\@vsbangcr{\setcounter{vslineno}{1}}
+\def\@vsibangcr[#1]{\vskip #1\ignorespaces \setcounter{vslineno}{1}}
+%    \end{macrocode}
+% \end{macro}
+% \end{macro}
+%
 % \begin{macro}{\@vsxcentercr}
-% Processes |\\*|, and either calls |\@vsicentercr| to handle a |[length]|,
+% Processes |\\*|, and either calls |\@vsicentercr| to handle a \oarg{length},
 % or |\start@vsline|.
 % \changes{v2.0}{2002/03/24}{Added \cs{@vsxcentercr}}
 %    \begin{macrocode}
@@ -1257,7 +1319,7 @@
 % \end{macro}
 %
 % \begin{macro}{\@vsicentercr}
-% Processes |(\\...)[length]| and then calls |\start@vsline|.
+% Processes |\\|\oarg{length} and then calls |\start@vsline|.
 % \changes{v2.0}{2002/03/24}{Added \cs{@vsicentercr}}
 %    \begin{macrocode}
 \def\@vsicentercr[#1]{\vskip #1\ignorespaces \start@vsline}

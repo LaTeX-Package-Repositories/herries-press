@@ -3,6 +3,9 @@ The VERSE package
 
     verse provides some aids for typesetting simple verse (poems).
 
+Changes in version 2.6 (2026-12-08)
+- Fix repeated indent pattern in patverse* (gh/29)
+
 Changes in version 2.5b (2026-10-24)
 - Set level in poemtitle instance (gh/96)
 
