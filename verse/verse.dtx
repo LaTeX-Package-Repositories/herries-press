@@ -1281,8 +1281,8 @@
     \incr@vsline
 %    \end{macrocode}
 % If the call is |\\*...| call |\@vsxcentercr| to handle the |*...|.
-% If the call is |\\!|, do nothing.
-% If the call is |\\!|\oarg{length}, call |\@vsicentercr| to handle the \oarg{length}.
+% If the call is |\\!|, call |\@vsbangcr| to set |vslineno| to 1.
+% If the call is |\\!|\oarg{length}, call |\@vsibangcr| to handle the \oarg{length}.
 % Otherwise, call |\@vsxcentercr|.
 %    \begin{macrocode}
     \par\@ifstar{\nobreak\@vsxcentercr}{%
