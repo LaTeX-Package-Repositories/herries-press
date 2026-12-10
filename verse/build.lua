@@ -4,8 +4,8 @@
 --]=========================]--
 
 module  = "verse"
-version = "2.5b"
-pkgdate = "2026/10/24"
+version = "2.6 (2026-12-08)"
+
 gittag  = module.."-v"..version
 
 uploadconfig = {
@@ -26,28 +26,9 @@ Alice in Wonderland.
   ]],
 }
 
-announce = {}
-announce["2.4c"] = [[
-  * Avoid conflict with experimental LaTeX tagging code.
-]]
-announce["2.5"] = [[
-  * Avoid conflict with LaTeX tagging code.
-]]
-announce["2.5b"] = [[
-  * Fix definition of \\@vsptitle (gh/50).
-  * Set level in poemtitle instance (gh/96).
-]]
-
 --[=================[--
      MORE SETTINGS
 --]=================]--
-
-uploadconfig.announcement = announce[version]
-
-if options["target"] == "upload" then
-  uname=shell('git config --get user.name')
-  uploadconfig.note="Uploaded by " .. uname
-end
 
 typesetruns = 4
 typesetexe = "lualatex"
@@ -56,3 +37,16 @@ checkruns = 3
 recordstatus = true
 textfiles    = {"README"}
 tagfiles     = {"*.dtx"}
+
+if options["target"] == "upload" then
+  uname=shell('git config --get user.name')
+  uploadconfig.note="Uploaded by " .. uname
+  local readme = file_contents("README")
+  if readme:find(version,0,"plain") then
+  local _,_,thisann = readme:find("(\nChanges.-)\nChanges")
+  uploadconfig.announcement = "Update to the "  .. module .. " package:\n" .. thisann
+  else
+  print("no change entry")
+  error()
+  end
+end
