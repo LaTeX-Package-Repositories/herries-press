@@ -82,6 +82,7 @@
 % \changes{v2.1c}{2004/09/26}{Deleted mention of unimplemented command}
 % \changes{v2.1d}{2009/09/04}{New maintainer (Will Robertson)}
 % \changes{v2.1f}{2026/10/12}{Tag documentation; new maintainer (LaTeX Project)}
+% \changes{v2.1g}{2026/12/10}{Make \cs{today} robust in \cs{date} (gh/36)}
 %
 % \def\dtxfile{titling.dtx}
 % \def\fileversion{v0.3} \def\filedate{2000/05/20}
@@ -94,6 +95,7 @@
 % \def\fileversion{v2.1d} \def\filedate{2009/09/04}
 % \def\fileversion{v2.1e} \def\filedate{2009/12/28}
 % \def\fileversion{v2.1f} \def\filedate{2026/10/12}
+% \def\fileversion{v2.1g} \def\filedate{2026/12/10}
 % \newcommand*{\Lpack}[1]{\textsf {#1}}           ^^A typeset a package
 % \newcommand*{\Lopt}[1]{\textsf {#1}}            ^^A typeset an option
 % \newcommand*{\Lcount}[1]{\textsl {\small#1}}    ^^A typeset a counter
@@ -798,7 +800,7 @@
 %    \begin{macrocode}
 %<*usc>
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{titling}[2026/10/12 v2.1f maketitle typesetting]
+\ProvidesPackage{titling}[2026/12/10 v2.1f maketitle typesetting]
 
 %    \end{macrocode}
 %
@@ -1314,6 +1316,8 @@
     \renewcommand{\thanks}[1]{}
     \renewcommand{\thanksmark}[1]{}
     \renewcommand{\thanksgap}[1]{}
+    \NewCommandCopy\@bsorigtoday\today
+    \RenewDocumentCommand{\today}{}{\@bsorigtoday}
     \protected@xdef\thedate{#1}
   \endgroup}
 
