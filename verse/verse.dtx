@@ -383,12 +383,10 @@
 % \DescribeMacro{\\}
 % Within the |verse| environment, the macro |\\| must be used at the
 % end of each line of a verse, except for the last line in each stanza.
-% If the lines in a poem are to be numbered then
+% The last line of a stanza must end with
 % \DescribeMacro{\\!}
-% |\\!| must be used at the
-% end of the last line in each stanza (the |\\| macro increments the line
-% numbers). Additionally, in a |patverse*| environment, the last line of each
-% stanza must be ended by |\\!| to ensure proper vertical spacing.
+% |\\!| to ensure proper numbering (the |\\| macro increments the line
+% numbers) and vertical spacing.
 %
 % \DescribeMacro{\\*}
 % The starred version, |\\*|, prohibits a page break after the
