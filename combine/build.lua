@@ -47,5 +47,4 @@ if options["target"] == "upload" then
   print("no change entry")
   error()
   end
-
 end

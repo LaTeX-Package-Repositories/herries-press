@@ -1,0 +1,78 @@
+\input{regression-test}
+\documentclass{article}
+\usepackage{ccaption}
+\usepackage{hyperref}
+
+\begin{document}
+
+\START
+\showoutput
+
+\listoffigures
+
+\begin{figure}
+\centering
+bitwonumcaption
+\bitwonumcaption[fig:a]{Short}{Long}{Bild}[fig:g]{ Kurz}{Lang}
+\end{figure}
+
+\begin{figure}
+\centering
+bicontcaption
+\bicontcaption[fig:b]{Long, cont}{Bild}[fig:g2]{Lang, cont}
+\end{figure}
+
+\begin{figure}
+\centering
+bionenumcaption
+\bionenumcaption[fig:c]{}{Long English}{Bild}[fig:g3]{}{Lang Deutsch}
+\end{figure}
+
+\begin{figure}
+\centering
+bicaption
+\bicaption[fig:d]{}{Long, again}{Bild}[fig:g4]{Lang, wieder}
+\end{figure}
+
+English, 1:
+\autoref{fig:a}
+and
+\nameref{fig:a}
+
+
+German, 1:
+\autoref{fig:g}
+and
+\nameref{fig:g}
+
+English, cont:
+\autoref{fig:b}
+and
+\nameref{fig:b}
+
+German, cont:
+\autoref{fig:g2}
+and
+\nameref{fig:g2}
+
+English, 2:
+\autoref{fig:c}
+and
+\nameref{fig:c}
+
+German, 2:
+\autoref{fig:g3}
+and
+\nameref{fig:g3}
+
+English, 3:
+\autoref{fig:d}
+and
+\nameref{fig:d}
+
+German, 3:
+\autoref{fig:g4}
+and
+\nameref{fig:g4}
+
+\end{document}
