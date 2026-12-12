@@ -81,7 +81,7 @@
 % \changes{v1.2a}{2004/04/16}{Changed license and contact details}
 % \changes{v1.2b}{2009/09/02}{New maintainer (Will Robertson)}
 % \changes{v1.2c}{2020/02/08}{Fix clash with hyperref}
-% \changes{v1.2d}{2026/10/08}{Tag documentation; new maintainer (LaTeX Project)}
+% \changes{v1.2d}{2026/12/12}{Tag documentation; new maintainer (LaTeX Project)}
 %
 % \def\dtxfile{appendix.dtx}
 % \def\fileversion{v1.1}  \def\filedate{2000/02/29}
@@ -90,7 +90,7 @@
 % \def\fileversion{v1.2a} \def\filedate{2004/04/16}
 % \def\fileversion{v1.2b} \def\filedate{2009/09/02}
 % \def\fileversion{v1.2c} \def\filedate{2020/02/08}
-% \def\fileversion{v1.2d} \def\filedate{2026/10/08}
+% \def\fileversion{v1.2d} \def\filedate{2026/12/12}
 %
 % \newcommand*{\Lpack}[1]{\textsf {#1}}           ^^A typeset a package
 % \newcommand*{\Lopt}[1]{\textsf {#1}}            ^^A typeset an option
@@ -360,7 +360,7 @@
 %    \begin{macrocode}
 %<*usc>
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{appendix}[2026/10/08 v1.2d extra appendix facilities]
+\ProvidesPackage{appendix}[2026/12/12 v1.2d extra appendix facilities]
 %    \end{macrocode}
 %
 % Check that an \cs{appendix} command is actually defined and emit a warning
@@ -776,6 +776,7 @@
 % and restores the appendix number at the end.
 % \changes{v1.1}{2000/02/29}{Added number save/restore to \cs{@reset@pp}}
 % \changes{v1.2}{2002/08/06}{Added hyperref code to \cs{@reset@pp}}
+% \changes{v1.2d}{2026/12/12}{Use new hypersetup  key to change target prefix}
 %    \begin{macrocode}
 \newcommand{\@resets@pp}{\par
   \@ppsavesec
@@ -795,10 +796,13 @@
 %    \begin{macrocode}
     \if@chapter@pp
       \renewcommand{\theHchapter}{\theH@pps.\Alph{chapter}}%
+      \hypersetup{target-prefix={chapter}{\Hy@appendixstring}}%
+      \hypersetup{target-prefix={section}{\Hy@appendixstring}}%
     \else
       \renewcommand{\theHsection}{\theH@pps.\Alph{section}}%
+      \hypersetup{target-prefix={section}{\Hy@appendixstring}}%
+      \hypersetup{target-prefix={subsection}{\Hy@appendixstring}}%      
     \fi
-    \xdef\Hy@chapapp{\Hy@appendixstring}%
   \fi
   \restoreapp
 }
@@ -911,10 +915,13 @@
 %    \begin{macrocode}
     \if@chapter@pp
       \renewcommand{\theHsection}{\theH@pps.\setthesection}%
+      \hypersetup{target-prefix={section}{\Hy@appendixstring}}%
+      \hypersetup{target-prefix={subsection}{\Hy@appendixstring}}%
     \else
       \renewcommand{\theHsubsection}{\theH@pps.\setthesubsection}%
+      \hypersetup{target-prefix={subsection}{\Hy@appendixstring}}%
+      \hypersetup{target-prefix={subsubsection}{\Hy@appendixstring}}%
     \fi
-    \xdef\Hy@chapapp{\Hy@appendixstring}%
   \fi
 }
 

@@ -1,0 +1,38 @@
+\input{regression-test}
+\documentclass{article}
+\usepackage{appendix}
+\usepackage{hyperref}
+
+\begin{document}
+
+\section{Section 1}\label{section}
+
+
+\begin{appendices}
+\section{Appendix Section 1}\label{appsection}
+\subsection{Appendix subsection 1}\label{appsubsection}
+\end{appendices}
+
+\begin{subappendices}
+\subsection{Sup}\label{subappsubsection}
+\subsubsection{Sup}\label{subappsubsubsection}
+\end{subappendices}
+
+
+\section{Section 2}\label{section2}
+
+
+\START\showoutput
+\autoref{section} = section X
+
+\autoref{appsection} = appendix X
+
+\autoref{appsubsection} = appendix X
+
+\autoref{subappsubsection} = appendix X
+
+\autoref{subappsubsubsection} = appendix X
+
+\autoref{section2} = section X
+
+\end{document} 

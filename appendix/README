@@ -5,9 +5,10 @@ The APPENDIX package
 of appendices. Also (sub)appendices environments are provided that can be
 used, for example, for per chapter/section appendices.
 
-Changes v1.2d (2026-10-08)
+Changes v1.2d (2026-12-12)
 - Tag documentation
 - New maintainer (LaTeX Project)
+- Fix target prefix for \autoref, gh/34 
 
 Changes v1.2c (2020-02-08)
 - Fix clash with hyperref
