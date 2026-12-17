@@ -14,6 +14,10 @@ subfigure, sidecap, endfloat, longtable, xtab, tocloft and hyperref packages.
 Change History
 ______________
 
+Version 3.2e (2026/12/10)
+- Fix issue with multiple destinations in \contcaption and \bitwonumcaption (gh/94)
+- Add nameref support for \contcaption
+
 Version 3.2d (2026/10/18)
 - New maintainer (LaTeX Project)
 - Add l3build setup

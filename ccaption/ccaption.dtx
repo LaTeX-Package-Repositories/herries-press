@@ -24,7 +24,7 @@
 %</driver>
 %<usc>\ProvidesPackage{ccaption}
 %<*usc>
-  [2026/10/18 v3.2d Extended captioning and new floats]
+  [2026/12/10 v3.2e Extended captioning and new floats]
 %</usc>
 %<*driver>
 %\DocumentMetadata{tagging=on,pdfstandard={UA-2,A-4f}}% ccaption not yet tagging compatible
@@ -35,6 +35,8 @@
 \makeatother
 \usepackage{changepage}
 \newenvironment{addtomargins}[1]{\begin{adjustwidth}{#1}{#1}}{\end{adjustwidth}}
+\newenvironment{displaysyntax}{\addvspace{\topsep}\begin{adjustwidth}{1em}{0pt}}
+  {\end{adjustwidth}\addvspace{\topsep}}
 \usepackage{ccaption}
 %%\usepackage[subfigure]{ccaption}
 %%\usepackage{subfigure}
@@ -45,6 +47,7 @@
 \pagestyle{headings}
 \setcounter{StandardModuleDepth}{1}
 %\setcounter{IndexColumns}{2}
+\renewcommand{\MakeUppercase}[1]{#1}% for Peter's preferred page marks
 \begin{document}
   \raggedbottom
   \DocInput{ccaption.dtx}
@@ -121,6 +124,7 @@
 % \changes{v3.2a}{2005/03/29}{Fix bicaption labels}
 % \changes{v3.2b}{2009/09/02}{New maintainer (Will Robertson)}
 % \changes{v3.2d}{2026/10/18}{New maintainer (LaTeX Project)}
+% \changes{v3.2e}{2026/12/10}{Fix duplicate destinations (gh/94); add optional labels for bicaptions}
 %
 % \def\dtxfile{ccaption.dtx}
 % \GetFileInfo{\dtxfile}
@@ -135,6 +139,7 @@
 % \author{%
 % Author: Peter Wilson, Herries Press\\
 % Maintainer: \LaTeX{} Project\\
+% \normalsize
 % \url{https://github.com/LaTeX-Package-Repositories/herries-press}%
 % }
 % \date{\fileversion\qquad\filedate}
@@ -227,8 +232,10 @@
 %
 % For example, if the package is being used
 % with both \Lpack{subfigure} version~2.1 and \Lpack{caption} then it
-% should be called as: \\
-% |\usepackage[subfigure,caption2]{ccaption}|
+% should be called as:
+% \begin{verbatim}
+%   \usepackage[subfigure,caption2]{ccaption}
+% \end{verbatim}
 %
 % \subsection{Changing the caption style}
 %
@@ -250,7 +257,7 @@
 % \DescribeMacro{\captiondelim}
 % The default captioning style is to put a delimiter in the form
 % of a colon between the caption
-% number and the caption title. The command |\captiondelim{|\meta{delim}|}|
+% number and the caption title. The command \cs{captiondelim}\marg{delim}
 % can be used to change the delimiter. For example, to have an en-dash instead
 % \verb*?\captiondelim{-- }? will do the trick. Notice that no space is
 % put between the delimiter and the title unless it is specified in the
@@ -259,7 +266,7 @@
 % to give the normal delimiter.
 %
 % \DescribeMacro{\captionnamefont}
-% The \meta{font} specified by |\captionnamefont{|\meta{font}|}| is used
+% The \meta{font} specified by \cs{captionnamefont}\marg{font} is used
 % for typesetting the caption name; that is, the first part of the caption
 % up to and including the delimiter (e.g., the portion `Table 3:').
 % \meta{font} can be any kind of font specification and/or command and/or
@@ -271,7 +278,7 @@
 %
 %
 % \DescribeMacro{\captiontitlefont}
-% Similarly, the \meta{font} specified by |\captiontitlefont{|\meta{font}|}|
+% Similarly, the \meta{font} specified by \cs{captiontitlefont}\marg{font}
 % is used for typesetting the title text of a caption. For example,
 % |\captiontitlefont{\itshape}| for an italic title text.
 % The package initially specifies |\captiontitlefont{}|
@@ -280,7 +287,7 @@
 % \DescribeMacro{\captionstyle}
 % By default the name and title of a caption are typeset as a block
 % (non-indented)
-% paragraph. |\captionstyle{|\meta{style}|}| can be used to alter this.
+% paragraph. \cs{captionstyle}\marg{style} can be used to alter this.
 % Sensible values for \meta{style} are: |\centering|, |\raggedleft| or
 % |\raggedright| for styles corresponding to these declarations.
 % The |\centerlastline| style gives a block paragraph but with the last line
@@ -293,7 +300,7 @@
 % \DescribeMacro{\normalcaption}
 % The command |\hangcaption| will cause captions to be typeset with the second
 % and later lines of a multiline caption title indented by the width
-% of the caption name. The command |\indentcaption{|\meta{length}|}|
+% of the caption name. The command \cs{indentcaption}\marg{length}
 % will indent title lines after the first by \meta{length}. These
 % commands are independent of the |\captionstyle{...}|. Note that a
 % caption will not be simultaneously hung and indented. The |\normalcaption|
@@ -306,7 +313,7 @@
 % \DescribeMacro{\captionwidth}
 % Issuing the command |\changecaptionwidth| will cause the captions to
 % be typeset within a total width \meta{length} as specified by
-% |\captionwidth{|\meta{length}|}|. Issuing the command |\normalcaptionwidth|
+% \cs{captionwidth}\marg{length}. Issuing the command |\normalcaptionwidth|
 % will cause captions to be typeset as normal full width captions.
 % The package initially specifies |\normalcaptionwidth| and
 % |\captionwidth{\linewidth}|
@@ -316,12 +323,14 @@
 %
 % \DescribeMacro{\precaption}
 % \DescribeMacro{\postcaption}
-%  The commands |\precaption{|\meta{pretext}|}| and
-% |\postcaption{|\meta{posttext}|}|
+%  The commands \cs{precaption}\marg{pretext} and
+% \cs{postcaption}\marg{posttext}
 % specify \meta{pretext} and \meta{posttext} that will be processed at the
-% start and end of a caption. For example \\
-% |\precaption{\rule{\linewidth}{0.4pt}\par}| \\
-% |\postcaption{\rule{\linewidth}{0.4pt}}| \\
+% start and end of a caption. For example
+% \begin{verbatim}
+%   \precaption{\rule{\linewidth}{0.4pt}\par}
+%   \postcaption{\rule{\linewidth}{0.4pt}}
+% \end{verbatim}
 %  will draw a horizontal line above and below the captions.
 % The package initially specifies |\precaption{}| and |\postcaption{}|
 % to give the normal appearance.
@@ -334,34 +343,38 @@
 % appearance of the title in any \textbf{List of\ldots}.
 %
 % \DescribeMacro{\\}
-% The normal LaTeX command |\\[|\meta{length}|]| can be used within the
+% The normal LaTeX command |\\|\oarg{length} can be used within the
 % caption text to start a new line. Remember that |\\| is a fragile
 % command, so if it is
 % used within text that will be added to a \textbf{List of\ldots}
 % it must be protected.
-% As examples: \\
-% |\caption{Title with a \protect\\ new line in both the body and List of}| \\
-% |\caption[List of entry with no new line]{Title with a \\ new line}| \\
-% |\caption[List of entry with a \protect\\ new line]{Title text}|
+% As examples:
+% \begin{verbatim}
+%   \caption{Title with a \protect\\ new line in both the body and List of}
+%   \caption[List of entry with no new line]{Title with a \\ new line}
+%   \caption[List of entry with a \protect\\ new line]{Title text}
+% \end{verbatim}
 %
 % Effectively, a caption is typeset as though it were:
 % \begin{verbatim}
-% \precaption
-% {\captionnamefont NAME NUMBER \captiondelim}
-% {\captionstyle\captiontitlefont THE TITLE}
-% \postcaption
+%   \precaption
+%   {\captionnamefont NAME NUMBER \captiondelim}
+%   {\captionstyle\captiontitlefont THE TITLE}
+%   \postcaption
 % \end{verbatim}
 % Replacing the above commands by their defaults leads to the simple
-% format: \\
-% |{NAME NUMBER: }{THE TITLE}|
+% format:
+% \begin{verbatim}
+%   {NAME NUMBER: }{THE TITLE}
+% \end{verbatim}
 %
 % As well as using the styling commands to make simple changes to the
 % captioning style more noticeable modifications can also be made.
 % To change the captioning style so that the name and title are typeset in
 % a sans font it is sufficient to do:
 % \begin{verbatim}
-% \captionnamefont{\sffamily}
-% \captiontitlefont{\sffamily}
+%   \captionnamefont{\sffamily}
+%   \captiontitlefont{\sffamily}
 % \end{verbatim}
 %
 % \begin{table}
@@ -382,20 +395,22 @@
 % A more obvious change in styling is shown in table~\ref{tab:style},
 % which was coded as:
 % \begin{verbatim}
-% \begin{table}
-% \centering
-% \captionnamefont{\sffamily}
-% \captiondelim{}
-% \captionstyle{\\}
-% \captiontitlefont{\scshape}
-% \setlength{\belowcaptionskip}{10pt}
-% \caption{Redesigned table caption style} \label{tab:style}
-% \begin{tabular}{lr} \hline
-%  ...
-% \end{table}
+%   \begin{table}
+%   \centering
+%   \captionnamefont{\sffamily}
+%   \captiondelim{}
+%   \captionstyle{\\}
+%   \captiontitlefont{\scshape}
+%   \setlength{\belowcaptionskip}{10pt}
+%   \caption{Redesigned table caption style} \label{tab:style}
+%   \begin{tabular}{lr} \hline
+%    ...
+%   \end{table}
 % \end{verbatim}
-% This leads to the approximate caption format (processed within |\centering|): \\
-% |{\sffamily NAME NUMBER}{\\ \scshape THE TITLE}| \\
+% This leads to the approximate caption format (processed within |\centering|):
+% \begin{verbatim}
+%   {\sffamily NAME NUMBER}{\\ \scshape THE TITLE}
+% \end{verbatim}
 % Note that the newline command (|\\|) cannot be put in the first part
 % of the format (i.e., the |{\sffamily NAME NUMBER}|); it has to go into
 % the second part, which is why it is specified via |\captionstyle{\\}|
@@ -405,26 +420,26 @@
 % define a special caption command for each non-standard style. For
 % example for the style of the caption in table~\ref{tab:style}:
 % \begin{verbatim}
-% \newcommand{\mycaption}[2][\@empty]{%
-%   \captionnamefont{\sffamily\hfill}
-%   \captiondelim{\hfill}
-%   \captionstyle{\centerlastline\\}
-%   \captiontitlefont{\scshape}
-%   \setlength{\belowcaptionskip}{10pt}
-%   \ifx\@empty#1 \caption{#2}\else \caption[#1]{#2}}
-% \end{verbatim}
+%   \newcommand{\mycaption}[2][\@empty]{%
+%     \captionnamefont{\sffamily\hfill}
+%     \captiondelim{\hfill}
+%     \captionstyle{\centerlastline\\}
+%     \captiontitlefont{\scshape}
+%     \setlength{\belowcaptionskip}{10pt}
+%     \ifx\@empty#1 \caption{#2}\else \caption[#1]{#2}}
+%   \end{verbatim}
 % \textbf{NOTE:}  Any code that involves the |@| sign must be either in
 % a package (|.sty|) file or enclosed between a |\makeatletter| \ldots
 % |\makeatother| pairing.
 %
 % The code for the table~\ref{tab:style} example can now be written as:
 % \begin{verbatim}
-% \begin{table}
-% \centering
-% \mycaption{Redesigned table caption style} \label{tab:style}
-% \begin{tabular}{lr} \hline
-%  ...
-% \end{table}
+%   \begin{table}
+%   \centering
+%   \mycaption{Redesigned table caption style} \label{tab:style}
+%   \begin{tabular}{lr} \hline
+%    ...
+%   \end{table}
 % \end{verbatim}
 % Note that in the code for |\mycaption| I have added two
 % |\hfill| commands and |\centerlastline| compared with the original
@@ -441,7 +456,7 @@
 % \subsection{Continuation captions and legends}
 %
 % \DescribeMacro{\contcaption}
-%    The |\contcaption{|\meta{text}|}| command can be used to put
+%    The \cs{contcaption}\marg{text} command can be used to put
 % a `continuation' or `concluded'
 % caption into a float environment. It neither increments the
 % float number nor makes any entry into a float listing, but it
@@ -501,7 +516,7 @@
 %   \end{table}
 %
 % \DescribeMacro{\legend}
-%  The |\legend{|\meta{text}|}| command is intended to be used to put an
+%  The \cs{legend}\marg{text} command is intended to be used to put an
 % anonymous
 %  caption into a float environment, but may be used anywhere.
 %
@@ -538,8 +553,8 @@
 %  As perhaps a more interesting example, the following code produces
 %  the titled marginal note which should be displayed near here.
 % \begin{verbatim}
-%     \marginpar{\legend{Title legend}
-%                This is a marginal note with a legend.}
+%   \marginpar{\legend{Title legend}
+%              This is a marginal note with a legend.}
 % \end{verbatim}
 %
 %  You can even \legend{Legend in running text} use the |\legend|
@@ -551,8 +566,8 @@
 % use the |\addcontentsline| command in conjunction with the
 % |\legend|. For example:
 % \begin{verbatim}
-% \addcontentsline{lot}{table}{Titling text} % left justifified
-% \addcontentsline{lot}{table}{\protect\numberline{}Titling text} % indented
+%   \addcontentsline{lot}{table}{Titling text} % left justifified
+%   \addcontentsline{lot}{table}{\protect\numberline{}Titling text} % indented
 % \end{verbatim}
 % The first of these forms will align the first line of the legend text
 % under the normal table numbers. The second form will align the first
@@ -600,7 +615,7 @@
 % before and after the legend.
 %
 % \DescribeMacro{\namedlegend}
-% As a convenience, the |\namedlegend[|\meta{short-title}|]{|\meta{long-title}|}|
+% As a convenience, the \cs{namedlegend}\oarg{short-title}\marg{long-title}
 % command is like the |\caption| command except that it does not number
 % the caption and, by default, puts no entry into a \textbf{List of\ldots} file. Like
 % the |\caption| command, it picks up the name to be prepended to the
@@ -608,16 +623,16 @@
 % it may use |\tablename| if called within a |table| environment). The
 % following code is the source of the \textit{Named legendary table}.
 % \begin{verbatim}
-% \begin{table}
-% \centering
-% \captionnamefont{\sffamily}
-% \captiontitlefont{\itshape}
-% \namedlegend{Named legendary table}
-% \begin{tabular}{lr} \hline
-% seven & VII \\
-% eight & VIII \\ \hline
-% \end{tabular}
-% \end{table}
+%   \begin{table}
+%   \centering
+%   \captionnamefont{\sffamily}
+%   \captiontitlefont{\itshape}
+%   \namedlegend{Named legendary table}
+%   \begin{tabular}{lr} \hline
+%   seven & VII \\
+%   eight & VIII \\ \hline
+%   \end{tabular}
+%   \end{table}
 % \end{verbatim}
 %
 % \begin{table}
@@ -633,30 +648,30 @@
 %
 %
 % \DescribeMacro{\fleg@type}
-% The macro |\fleg@type{|\meta{name}|}|, where |type| is the name
+% The macro \cs{fleg@type}\marg{name}, where |type| is the name
 % of a float environment
 % (e.g., |table|) is called by the |\namedlegend| macro. It is provided
 % as a hook that defines the \meta{name} to be used as the name in
 % |\namedlegend|. Two defaults are provided, namely:
 % \begin{verbatim}
-% \newcommand{\fleg@table}{\tablename}
-% \newcommand{\fleg@figure}{\figurename}
+%   \newcommand{\fleg@table}{\tablename}
+%   \newcommand{\fleg@figure}{\figurename}
 % \end{verbatim}
 % which may be altered via |\renewcommand| if desired (put between
 % a |\makeatletter| and |\makeatother| pair if done in the document).
 %
 % \DescribeMacro{\flegtoc@type}
-% The macro |\flegtoc@type{|\meta{title}|}|, where |type| is the name
+% The macro \cs{flegtoc@type}\marg{title}, where |type| is the name
 % of a float environment
 % (e.g., |table|) is called by the |\namedlegend| macro. It is provided
 % as a hook that can be used to add \meta{title} to the listof file.
 % By default it is defined to do nothing, and can be changed via
 % |\renewcommand|. For instance, it could be changed for tables as:
 % \begin{verbatim}
-% \makeatletter
-% \renewcommand{\flegtoc@table}[1]{%
-%   \addcontentsline{lot}{table}{#1}}
-% \makeatother
+%   \makeatletter
+%   \renewcommand{\flegtoc@table}[1]{%
+%     \addcontentsline{lot}{table}{#1}}
+%   \makeatother
 % \end{verbatim}
 %
 %
@@ -668,7 +683,7 @@
 % a floating environment, perhaps in a |minipage| if you want the table
 % or picture to appear at a precise location in your document.
 %
-% The |\newfixedcaption[|\meta{capcommand}|]{|\meta{command}|}{|\meta{env}|}|
+% The \cs{newfixedcaption}\oarg{capcommand}\marg{command}\marg{env}
 % command, and its friends, can be used to create a new captioning
 % \meta{command} that may be used outside the float environment \meta{env}.
 % Both the environment \meta{env} and a captioning command,
@@ -681,14 +696,18 @@
 % to those in the |\newcommand| family.
 %
 % For example, to define a new |\figcaption| command for captioning pictures
-% outside the |figure| environment, do\\
-% |\newfixedcaption{\figcaption}{figure}| \\
+% outside the |figure| environment, do
+% \begin{verbatim}
+%   \newfixedcaption{\figcaption}{figure}
+% \end{verbatim}
 % The optional \meta{capcommand} argument is the name of the float
 % captioning command that is being aliased. It defaults to |\caption|.
 % As another example, where the optional argument is required, if you
 % want to create a new continuation caption command for non-floating
-% tables, say |\ctabcaption|, then do \\
-% |\newfixedcaption[\contcaption]{\ctabcaption}{table}|
+% tables, say |\ctabcaption|, then do
+% \begin{verbatim}
+%   \newfixedcaption[\contcaption]{\ctabcaption}{table}
+% \end{verbatim}
 %
 % Captioning commands created by |\newfixedcaption| will be named and
 % numbered in the same style as the original \meta{capcommand}, can
@@ -704,23 +723,23 @@
 % captions should be placed on an otherwise empty page immediately before
 % the actual figure, then this can be accomplished by the following hack:
 % \begin{verbatim}
-% \newfixedcaption{\figcaption}{figure}
-%  ...
-% \afterpage{% fill current page then flush pending floats
-%   \clearpage
-%   \begin{midpage}  % vertically center the caption
-%   \figcaption{The caption}  % the caption
-%   \end{midpage}
-%   \clearpage
-%   \begin{figure}THE FIGURE, NO CAPTION HERE\end{figure}
-%   \clearpage
-% } % end of \afterpage
+%   \newfixedcaption{\figcaption}{figure}
+%    ...
+%   \afterpage{% fill current page then flush pending floats
+%     \clearpage
+%     \begin{midpage}  % vertically center the caption
+%     \figcaption{The caption}  % the caption
+%     \end{midpage}
+%     \clearpage
+%     \begin{figure}THE FIGURE, NO CAPTION HERE\end{figure}
+%     \clearpage
+%   } % end of \afterpage
 % \end{verbatim}
 % Note that the \Lpack{afterpage} package is required, which is part of the
 % required tools bundle. The \Lpack{midpage} package supplies the |midpage|
 % environment, which can be simply defined as:
 % \begin{verbatim}
-% \newenvironment{midpage}{\vspace*{\fill}}{\vspace*{\fill}}
+%   \newenvironment{midpage}{\vspace*{\fill}}{\vspace*{\fill}}
 % \end{verbatim}
 % The code might need adjusting to meet your particular requirements.
 % The \Lpack{nextpage} package might also be useful in this context as it
@@ -737,26 +756,34 @@
 %
 % \DescribeMacro{\bitwonumcaption}
 % \DescribeMacro{\bionenumcaption}
-%  Bilingual captions can be typeset by the |\bitwonumcaption|
-% command. This
-% takes 6 arguments as: \\
-% |\bitwonumcaption[|\meta{label}|]{|\meta{short-1}|}{|\meta{long-1}|}{|\meta{NAME}|}{|\meta{short-2}|}{|\meta{long-2}|}|
+% Bilingual captions can be typeset by the |\bitwonumcaption|
+% command. This takes seven arguments as:
+% \begin{displaysyntax}
+%   \cs{bitwonumcaption}\oarg{label-1}\marg{short-1}\marg{long-1}\marg{NAME}\\
+%     \mbox{}\qquad\oarg{label-2}\marg{short-2}\marg{long-2}
+% \end{displaysyntax}
 %
-% The first, optional argument \meta{label}, is the name of a label, if
-% required.
+% The first, optional argument \meta{label-1}, is the name of a label for the
+% first caption, if required.
 % \meta{short-1} and \meta{long-1} are the short (i.e., equivalent
 % to the optional argument
 % to the |\caption| command) and long caption texts for
 % the main language of the document. The value of the \meta{NAME} argument
-% is used as the caption name for the second language caption, while
+% is used as the caption name for the second language caption.
+% \meta{label-2} is an optional label for the second caption (which will have the
+% same number as the first caption, so this label is only useful with, e.g., \Lpack{nameref}).
 % \meta{short-2} and \meta{long-2} are the short and long caption texts
 % for the second language. For example, if the main and secondary languages
-% are English and German and a figure is being captioned: \\
-% |\bitwonumcaption{Short}{Long}{Bild}{Kurz}{Lang}| \\
+% are English and German and a figure is being captioned:
+% \begin{verbatim}
+%   \bitwonumcaption{Short}{Long}{Bild}{Kurz}{Lang}
+% \end{verbatim}
 %
 % If the short title text(s) is not required, then leave the appropriate
-% argument(s) either empty or as one or more spaces, like: \\
-% |\bitwonumcaption[fig:bi1]{}{Long}{Bild}{  }{Lang}| \\
+% argument(s) either empty or as one or more spaces, like:
+% \begin{verbatim}
+%   \bitwonumcaption[fig:bi1]{}{Long}{Bild}{  }{Lang}
+% \end{verbatim}
 % Both language texts are entered into the appropriate List of \ldots,
 % and both texts are numbered.
 %
@@ -782,31 +809,36 @@
 %  When bilingual captions are typeset via the |\bicaption|
 % command the second language text is not put into
 % the List of \ldots. The command
-% takes 5 arguments as: \\
-% |\bicaption[|\meta{label}|]{|\meta{short-1}|}{|\meta{long-1}|}{|\meta{NAME}|}{|\meta{long-2}|}|
+% takes six arguments as:
+% \begin{displaysyntax}
+%   \cs{bicaption}\oarg{label-1}\marg{short-1}\marg{long-1}\marg{NAME}\oarg{label-2}\marg{long-2}
+% \end{displaysyntax}
 %
-% The optional \meta{label} is for a label if required.
+% The optional \meta{label-1} is for a label if required.
 % \meta{short-1} and \meta{long-1} are the short and long caption texts for
 % the main language of the document. The value of the \meta{NAME} argument
-% is used as the caption name for the second language caption. The last
+% is used as the caption name for the second language caption.
+% \meta{label-2} is an optional label for the second caption. The last
 % argument, \meta{long-2}, is the caption text
 % for the second language (which is not put into the List of).
 % For example, if the main and secondary languages
-% are English and German: \\
-% |\bicaption{Short}{Long}{Bild}{Langlauf}| \\
+% are English and German:
+% \begin{verbatim}
+%   \bicaption{Short}{Long}{Bild}{Langlauf}
+% \end{verbatim}
 % If the short title text is not required, then leave the appropriate
 % argument either empty or as one or more spaces.
 %
 % Figure~\ref{fig:bi2} is an example of using |\bicaption| and was
 % produced by the following code:
 % \begin{verbatim}
-% \begin{figure}
-% \centering
-% EXAMPLE FIGURE WITH A RULED BICAPTION
-% \precaption{\rule{\linewidth}{0.4pt}\par}
-% \midbicaption{\precaption{}\postcaption{\rule{\linewidth}{0.4pt}}}
-% \bicaption[fig:bi2]{Short English}{Longingly}{Bild}{Langlauf}
-% \end{figure}
+%   \begin{figure}
+%   \centering
+%   EXAMPLE FIGURE WITH A RULED BICAPTION
+%   \precaption{\rule{\linewidth}{0.4pt}\par}
+%   \midbicaption{\precaption{}\postcaption{\rule{\linewidth}{0.4pt}}}
+%   \bicaption[fig:bi2]{Short English}{Longingly}{Bild}{Langlauf}
+%   \end{figure}
 % \end{verbatim}
 %
 % \begin{figure}
@@ -822,21 +854,27 @@
 %  Bilingual continuation captions can be typeset via the |\bicontcaption|
 % command. In this case, neither language text is put into
 % the List of \ldots. This command
-% takes 3 arguments as: \\
-% |\bicontcaption{|\meta{long-1}|}{|\meta{NAME}|}{|\meta{long-2}|}|
+% takes five arguments as:
+% \begin{displaysyntax}
+%   \cs{bicontcaption}\oarg{label-1}\marg{long-1}\marg{NAME}\oarg{label-2}\marg{long-2}
+% \end{displaysyntax}
 %
+% \meta{label-1} is an optional label for the first caption.
 % \meta{long-1} is the caption text for
 % the main language of the document. The value of the \meta{NAME} argument
-% is used as the caption name for the second language caption. The last
+% is used as the caption name for the second language caption.
+% \meta{label-2} is an optional label for the second caption. The last
 % argument, \meta{long-2}, is the caption text
 % for the second language.
 % For example, if the main and secondary languages
-% are again English and German: \\
-% |\bicontcaption{Continued}{Bild}{Fortgefahren}|
+% are again English and German:
+% \begin{verbatim}
+%   \bicontcaption{Continued}{Bild}{Fortgefahren}
+% \end{verbatim}
 %
 % \DescribeMacro{\midbicaption}
 % The bilingual captions are implemented by calling |\caption| twice,
-% once for each language. The command |\midbicaption{|\meta{midtext}|}|,
+% once for each language. The command \cs{midbicaption}\marg{midtext},
 % which is similar to the |\precaption| and |\postcaption| commands,
 % is executed
 % just before calling the second |\caption|. Among other things,
@@ -847,9 +885,9 @@
 % middle of a bilingual caption. So, for bilingual captions the
 % following may be done within the float before the caption:
 % \begin{verbatim}
-% \precaption{\rule{\linewidth}{0.4pt}\par}
-% \postcaption{}
-% \midbicaption{\precaption{}\postcaption{\rule{\linewidth}{0.4pt}}}
+%   \precaption{\rule{\linewidth}{0.4pt}\par}
+%   \postcaption{}
+%   \midbicaption{\precaption{}\postcaption{\rule{\linewidth}{0.4pt}}}
 % \end{verbatim}
 % This sets a line before the first of the two captions, then the
 % |\midbicaption{...}| nulls the pre-caption line and adds a post-caption
@@ -871,23 +909,29 @@
 % second argument (\meta{long-1}).
 %
 % \DescribeMacro{\longbitwonumcaption}
-% This corresponds to the \cs{bitwonumcaption} command and takes 5 arguments as: \\
-% |\longbitwonumcaption|\marg{short-1}\marg{long-1}\marg{NAME}\marg{short-2}\marg{long-2}. \\
+% This corresponds to the \cs{bitwonumcaption} command and takes 5 arguments as:
+% \begin{displaysyntax}
+%   \cs{longbitwonumcaption}\marg{short-1}\marg{long-1}\marg{NAME}\marg{short-2}\marg{long-2}
+% \end{displaysyntax}
 % Both captions are numbered and both are put into the List of Tables (LoT).
 %
 % \DescribeMacro{\longbionenumcaption}
-% This corresponds to the \cs{bionenumcaption} command and takes 5 arguments as: \\
-% |\longbionenumcaption|\marg{short-1}\marg{long-1}\marg{NAME}\marg{short-2}\marg{long-2}. \\
+% This corresponds to the \cs{bionenumcaption} command and takes 5 arguments as:
+% \begin{displaysyntax}
+%   \cs{longbionenumcaption}\marg{short-1}\marg{long-1}\marg{NAME}\marg{short-2}\marg{long-2}
+% \end{displaysyntax}
 % Both captions are numbered. Both are put into the ToC but only
 % first is numbered there.
 %
 % \DescribeMacro{\longbicaption}
-% This corresponds to the \cs{bicaption} command and takes 4 arguments as: \\
-% |\longbicaption|\marg{short-1}\marg{long-1}\marg{NAME}\marg{long-2}. \\
+% This corresponds to the \cs{bicaption} command and takes 4 arguments as:
+% \begin{displaysyntax}
+%   \cs{longbicaption}\marg{short-1}\marg{long-1}\marg{NAME}\marg{long-2}
+% \end{displaysyntax}
 % The first caption is numbered and put into the ToC. The second is neither
 % numbered nor put into the ToC.
 %
-% \cs{midbicaption} is not used by the \cs{longbi...} caption commands; the style of both
+% \cs{midbicaption} is not used by the |\longbi...| caption commands; the style of both
 % captions is the same. The spacing after a longtable caption, though,
 % is controlled
 % by the value of \cs{belowcaptionskip}.
@@ -904,7 +948,7 @@
 %
 % \DescribeMacro{\contsubtop}
 % \DescribeMacro{\contsubbottom}
-%  The command |\contsubtop[|\meta{list-entry}|][|\meta{subcaption}|]{|\meta{text}|}|
+%  The command \cs{contsubtop}\oarg{list-entry}\oarg{subcaption}\marg{text}
 % will continue the sub-caption numbering scheme across (continued) floats,
 % putting the \meta{subcaption} at the top of the \meta{text}. If both
 % optional arguments are supplied, \meta{list-entry} will be the entry in the
@@ -922,47 +966,52 @@
 %
 % \DescribeMacro{\subtop}
 % \DescribeMacro{\subbottom}
-% The command |\subtop[|\meta{list-entry}|][|\meta{subcaption}|]{|\meta{text}|}| is in addition
+% The command \cs{subtop}\oarg{list-entry}\oarg{subcaption}\marg{text} is in addition
 % to the \Lpack{subfigure} package commands |\subfigure| and |\subtable|.
 % It puts the \meta{subcaption} at the top of the \meta{text}, and similarly
-% |\subbottom[|\meta{subcaption}|]{|\meta{text}|}| puts \meta{subcaption}
+% \cs{subbottom}\oarg{subcaption}\marg{text} puts \meta{subcaption}
 % at the bottom of the \meta{text}.
 %
 %    For example:
 % \begin{verbatim}
-% \begin{figure}
-% \subbottom{...} % captioned as (a) below
-% \subbottom{...} % captioned as (b) below
-% \caption{...}
-% \end{figure}
-% \begin{figure}
-% \contsubtop{...} % captioned as (c) above
-% \contsubtop{...} % captioned as (d) above
-% \contcaption{Concluded}
-% \subconcluded
-% \end{figure}
-% ...
-% \begin{table}
-% \caption{...}
-% \subtop{...}    % captioned as (a) above
-% \subbottom{...} % captioned as (b) below
-% \end{table}
+%   \begin{figure}
+%   \subbottom{...} % captioned as (a) below
+%   \subbottom{...} % captioned as (b) below
+%   \caption{...}
+%   \end{figure}
+%   \begin{figure}
+%   \contsubtop{...} % captioned as (c) above
+%   \contsubtop{...} % captioned as (d) above
+%   \contcaption{Concluded}
+%   \subconcluded
+%   \end{figure}
+%   ...
+%   \begin{table}
+%   \caption{...}
+%   \subtop{...}    % captioned as (a) above
+%   \subbottom{...} % captioned as (b) below
+%   \end{table}
 % \end{verbatim}
 %
 %    Depending on the age of your LaTeX distribution, you may find that
 % you have either version~2.0 or a later version of the \Lpack{subfigure}
 % package.  If you have version~2.0,
 % then call the \Lpack{\pname} package
-% as: \\
-% |\usepackage[subfigure20]{ccaption}|, otherwise as: \\
-% |\usepackage[subfigure]{ccaption}|.
+% as:
+% \begin{verbatim}
+%   \usepackage[subfigure20]{ccaption}
+% \end{verbatim}
+% otherwise as:
+% \begin{verbatim}
+%   \usepackage[subfigure]{ccaption}
+% \end{verbatim}
 %
 %    Version~2.1 of the \Lpack{subfigure} package uses many package options
 % some of which had been provided as commands in version~2.0.
 % The \Lpack{\pname} commands just described apply to the current version. They
 % also apply to version~2.0 except that the |\...top| and |\...bottom|
 % commands do \emph{not} take the first optional argument as:
-% |\...top[|\meta{subcaption}|]{|\meta{text}|}|.
+% |\...top|\oarg{subcaption}\marg{text}.
 %
 %     Both versions of \Lpack{subfigure} provide the commands
 % |\subfigure| and |\subtable| which may be used with the \Lpack{\pname}
@@ -982,45 +1031,46 @@
 %
 %    The \Lpack{endfloat} package~\cite{ENDFLOAT} has the capability
 % of putting all floats at the end of the printed document and inserting
-% comments in the main text that a float should be placed about \emph{there}.% There is a slight problem if continuation captions are used in conjunction
+% comments in the main text that a float should be placed about \emph{there}.
+% There is a slight problem if continuation captions are used in conjunction
 % with the package, as \Lpack{endfloat} effectively numbers each float
 % whether or not it is captioned, and thus will increment the numbering for
-% and continued float.
+% a continued float.
 %
 %    One way of getting \Lpack{endfloat} and \Lpack{\pname} continued
 % captions to cooperate is to put the following in the document preamble
 % (modifying or extending it to suit):
 % \begin{verbatim}
-% \newcommand{\contendfloat}{}
-% \renewcommand{\tableplace}{%
-%    \begin{center}
-%    [\tablename~\theposttbl\ \contendfloat\ about here.]
-%    \end{center}
-% \newenvironment{conttable}{%
-%    \addtocounter{posttbl}{-1}%
-%    \def\contendfloat{(continued)}}{}
-% \renewcommand{\figureplace}{%
-%    \begin{center}
-%    [\figurename~\thepostfig\ \contendfloat\ about here.]
-%    \end{center}
-% \newenvironment{contfigure}{%
-%    \addtocounter{postfig}{-1}%
-%    \def\contendfloat{(continued)}}{}
+%   \newcommand{\contendfloat}{}
+%   \renewcommand{\tableplace}{%
+%      \begin{center}
+%      [\tablename~\theposttbl\ \contendfloat\ about here.]
+%      \end{center}
+%   \newenvironment{conttable}{%
+%      \addtocounter{posttbl}{-1}%
+%      \def\contendfloat{(continued)}}{}
+%   \renewcommand{\figureplace}{%
+%      \begin{center}
+%      [\figurename~\thepostfig\ \contendfloat\ about here.]
+%      \end{center}
+%   \newenvironment{contfigure}{%
+%      \addtocounter{postfig}{-1}%
+%      \def\contendfloat{(continued)}}{}
 %  \end{verbatim}
 % and then, for a table, in the document:
 % \begin{verbatim}
-% ...
-% \begin{table}
-% \caption{...}
-% ...
-% \end{table}
-% ...
-% \begin{conttable}
-% \begin{table}
-% \contcaption{Continued}
-% ...
-% \end{table}
-% \end{conttable}
+%   ...
+%   \begin{table}
+%   \caption{...}
+%   ...
+%   \end{table}
+%   ...
+%   \begin{conttable}
+%   \begin{table}
+%   \contcaption{Continued}
+%   ...
+%   \end{table}
+%   \end{conttable}
 % \end{verbatim}
 % and similarly for any continued figures.
 %
@@ -1045,7 +1095,9 @@
 %
 % \DescribeMacro{\newfloatlist}
 % The command
-% |\newfloatlist[|\meta{within}|]{|\meta{fenv}|}{|\meta{ext}|}{|\meta{listname}|}{|\meta{capname}|}|
+% \begin{displaysyntax}
+%   \cs{newfloatlist}\oarg{within}\marg{fenv}\marg{ext}\marg{listname}\marg{capname}
+% \end{displaysyntax}
 % creates both a new kind of floating environment called \meta{fenv}
 % and a new kind of `List of' for \meta{fenv}; the title of this
 % new listing is \meta{listname}. A caption within
@@ -1054,8 +1106,10 @@
 % command had been used to create the |figure| environment for the \Lpack{article}
 % class it would have been used as (remembering that LaTeX uses
 % |\listfigurename| to store the `List of Figures' text
-% and |\figurename| to store the `Figure' text): \\
-% |\newfloatlist{figure}{lof}{\listfigurename}{\figurename}| \\
+% and |\figurename| to store the `Figure' text):
+% \begin{verbatim}
+%   \newfloatlist{figure}{lof}{\listfigurename}{\figurename}
+% \end{verbatim}
 % and the command |\listoffigure| (generated by |\newfloatlist|)
 % would typeset the List of Figures.
 %
@@ -1063,8 +1117,10 @@
 % numbered within a particular document division, as figures are within the
 % \Lpack{book} and \Lpack{report} classes with the numbering starting afresh with
 % each new chapter. Creating the figure environment for either of these classes
-% would have used: \\
-% |\newfloatlist[chapter]{figure}{lof}{\listfigurename}{\figurename}|
+% would have used:
+% \begin{verbatim}
+%   \newfloatlist[chapter]{figure}{lof}{\listfigurename}{\figurename}
+% \end{verbatim}
 %
 % The captioning style for floats defined with |\newfloatlist| is the same as
 % for figures and tables in the standard classes.
@@ -1111,42 +1167,55 @@
 % The code for typesetting the title of the new listing looks
 % roughly like this
 % \begin{verbatim}
-% \vspace*{\cftbeforeZtitleskip}
-% {\cftZtitlefont flist}{\cftafterZtitle}
-% \cftmarkZ
-% \vskip \cftafterZtitleskip
+%   \vspace*{\cftbeforeZtitleskip}
+%   {\cftZtitlefont flist}{\cftafterZtitle}
+%   \cftmarkZ
+%   \vskip \cftafterZtitleskip
 % \end{verbatim}
 % The default definition of |\cftZtitlefont| is for a bold font. If,
 % for example, you would prefer the title to be in a large italic font
-% and set flush right you could: \\
-% |\renewcommand{\cftZtitlefont}{\hfill\Large\itshape}| \\
+% and set flush right you could:
+% \begin{verbatim}
+%   \renewcommand{\cftZtitlefont}{\hfill\Large\itshape}
+% \end{verbatim}
 % By default |\cftafterZtitle| is defined to do nothing; you can
-% change it to serve your own purposes. For example: \\
-% |\renewcommand{\cftafterZtitle}{\thispagestyle{empty}}| \\
+% change it to serve your own purposes. For example:
+% \begin{verbatim}
+%   \renewcommand{\cftafterZtitle}{\thispagestyle{empty}}
+% \end{verbatim}
 % will set the page style of the first page of the new listing to
 % be |empty|.
 %
 % \DescribeMacro{\newfloatentry}
 % The command
-% |\newfloatentry[|\meta{within}|]{|\meta{counter}|}{|\meta{ext}|}{|\meta{level-1}|}|
+% \cs{newfloatentry}\oarg{within}\marg{counter}\marg{ext}\marg{level-1}
 % is used internally by |\newfloatlist| to generate a new counter for the new
 % float environment and to generate the typesetting code for entries in the
 % new listing. The required \meta{counter} argument is the name for a new
 % counter. If the optional \meta{within} argument is used, the counter
 % \meta{counter} will be reset each time the counter \meta{within} is changed.
 % These first two arguments have the same effect as calling
-% |\newcounter{|\meta{counter}|}[|\meta{within}|]|. The \meta{ext} argument
+% \cs{newcounter}\marg{counter}\marg{within}. The \meta{ext} argument
 % is the extension for the file holding the entries, and \meta{level-1} is
-% one less than the `level' of the entry. Continuing the figure example, \\
-% |\newfloatlist[chapter]{figure}{lof}{\listfigurename}{\figurename}| \\
-% will internally call \\
-% |\newfloatentry[chapter]{figure}{lof}{0}|.
+% one less than the `level' of the entry. Continuing the figure example,
+% \begin{verbatim}
+%   \newfloatlist[chapter]{figure}{lof}{\listfigurename}{\figurename}
+% \end{verbatim}
+% will internally call
+% \begin{verbatim}
+%   \newfloatentry[chapter]{figure}{lof}{0}.
+% \end{verbatim}
 %
 %    |\newfloatentry| generates a set of commands in addition to those directly
-% generated by |\newfloatlist|. Assuming, as above, that we had \\
-% |\newfloatlist{X}{Z}{flist}{fcap}|
-% then we will also have \\
-% |\newfloatentry{X}{Z}{0}|. This generates the following.
+% generated by |\newfloatlist|. Assuming, as above, that we had
+% \begin{verbatim}
+%   \newfloatlist{X}{Z}{flist}{fcap}
+% \end{verbatim}
+% then we will also have
+% \begin{verbatim}
+%   \newfloatentry{X}{Z}{0}|.
+% \end{verbatim}
+% This generates the following.
 %
 % ^^A\DescribeMacro{X}
 % The counter |X| matches the environment |X|. This counter is used for numbering
@@ -1155,9 +1224,14 @@
 % \DescribeMacro{\theX}
 %    The command |\theX| prints the value of the |X| counter. It is initially
 % defined so that it prints arabic numerals. If the optional \meta{within}
-% argument is used, |\theX| is defined as \\
-% |\renewcommand{\theX}{\thewithin.\arabic{X}}| otherwise as \\
-% |\renewcommand{\theX}{\arabic{X}}|.
+% argument is used, |\theX| is defined as
+% \begin{verbatim}
+% \renewcommand{\theX}{\thewithin.\arabic{X}}
+% \end{verbatim}
+% otherwise as
+% \begin{verbatim}
+% \renewcommand{\theX}{\arabic{X}}
+% \end{verbatim}
 %
 % \DescribeMacro{\cftbeforeXskip}
 % This length controls the vertical space above a caption entry in the listing.
@@ -1175,8 +1249,8 @@
 %
 %    The code for typesetting a caption entry is roughly like:
 % \begin{verbatim}
-% {\cftXfont {\cftXpresnum SNUM\cftXaftersnum\hfil} \cftXaftersnumb TITLE}%
-%            {\cftXleader}{\cftXpagefont PAGE}\cftXafterpnum\par
+%   {\cftXfont {\cftXpresnum SNUM\cftXaftersnum\hfil} \cftXaftersnumb TITLE}%
+%              {\cftXleader}{\cftXpagefont PAGE}\cftXafterpnum\par
 % \end{verbatim}
 % where |SNUM| is the caption number, |TITLE| is the caption text, and |PAGE|
 % is the page number. The other commands are described below.
@@ -1201,7 +1275,7 @@
 % \DescribeMacro{\cftXdotsep}
 % |\cftXleader| defines the leader between the text and the page number; it can be
 % changed by |\renewcommand|. By default it produces a dotted leader with
-% |\cftXdotsep| space between the dots. It default definition is \\
+% |\cftXdotsep| space between the dots. Its default definition is
 % |\newcommand{\cftXdotsep}{4.5}| which gives a 4.5mu (math units) separation.
 % In spite of it appearing to be a length, changes to |\cftXdotsep| must be
 % made by |\renewcommand|.
@@ -1220,7 +1294,9 @@
 %
 % \DescribeMacro{\setnewfloatindents}
 % The command
-% |\setnewfloatindents{|\meta{fenv}|}{|\meta{indent}|}{|\meta{numwidth}|}|
+% \begin{displaysyntax}
+%   \cs{setnewfloatindents}\marg{fenv}\marg{indent}\marg{numwidth}
+% \end{displaysyntax}
 % sets the \meta{fenv}'s entry indent to the length \meta{indent}
 % and its numwidth to the length \meta{numwidth}. The \meta{fenv}
 % argument is the full name of the (sub)float.
@@ -1229,28 +1305,28 @@
 % figures (which come with the
 % standard classes), and diagrams. You could then do something like the following.
 % \begin{verbatim}
-% \usepackage{ccaption}
-% ...
-% \newcommand{\diagramname}{Diagram}
-% \newcommand{\listdiagramname}{List of Diagrams}
-% \newfloatlist{diagram}{dgm}{\listdiagramname}{\diagramname}
-% \newfixedcaption{\fdiagcaption}{diagram}
-% \begin{document}
-% ...
-% \listoffigures
-% \listfofdiagram
-% ...
-% \begin{diagram}
-% \caption{A diagram} \label{diag1}
-% ...
-% \end{diagram}
-% As diagram~\ref{diag1} shows ...
-% \begin{minipage}{.9\textwidth}
-% \fdiagcaption{Another diagram} \label{diag2}
-% ...
-% \end{minipage}
-%
-% In contrast to diagram~\ref{diag1}, diagram~\ref{diag2} provides ...
+%   \usepackage{ccaption}
+%   ...
+%   \newcommand{\diagramname}{Diagram}
+%   \newcommand{\listdiagramname}{List of Diagrams}
+%   \newfloatlist{diagram}{dgm}{\listdiagramname}{\diagramname}
+%   \newfixedcaption{\fdiagcaption}{diagram}
+%   \begin{document}
+%   ...
+%   \listoffigures
+%   \listfofdiagram
+%   ...
+%   \begin{diagram}
+%   \caption{A diagram} \label{diag1}
+%   ...
+%   \end{diagram}
+%   As diagram~\ref{diag1} shows ...
+%   \begin{minipage}{.9\textwidth}
+%   \fdiagcaption{Another diagram} \label{diag2}
+%   ...
+%   \end{minipage}
+%   
+%   In contrast to diagram~\ref{diag1}, diagram~\ref{diag2} provides ...
 % \end{verbatim}
 %
 %    As a word of warning, if you mix both floats and fixed environments with the
@@ -1260,7 +1336,7 @@
 % page number in the typeset document, \emph{not} your source input order).
 %
 % \DescribeMacro{\newsubfloat}
-% The |\newsubfloat{|\meta{fenv}|}| command, which is only of use with
+% The \cs{newsubfloat}\marg{fenv} command, which is only of use with
 % the \Lpack{subfigure} package and the \Lopt{subfigure20} or
 % \Lopt{subfigure} option,
 % creates
@@ -1272,21 +1348,23 @@
 %    The |\newsubfloat| macro internally calls the |\newfloatentry| command
 % and assuming our usual
 % |\newfloatlist{X}{Z}{flist}{fcap}|
-% then |\newsubfloat{X}| calls \\
-% |\newfloatentry[X]{subX}{Z}{1}| \\
+% then |\newsubfloat{X}| calls
+% \begin{verbatim}
+%   \newfloatentry[X]{subX}{Z}{1}
+% \end{verbatim}
 % so there is a further set of |\cftsubX...| commands generated for adjusting
 % the typesetting of the subcaption entries. Note that the full name of the
 % entry in the listing is `sub\meta{fenv}', not just simply `\meta{fenv}'.
 %
 % \DescribeMacro{\newfloatpagesoff}
-% The |\newfloatpagesoff{|\meta{fenv}|}| command will turn off page numbering for
+% The \cs{newfloatpagesoff}\marg{fenv} command will turn off page numbering for
 % list entries for \meta{fenv}. This is probably most likely to be used
 % for switching off page numbers for subfloat entries, in which case
 % it should be called as |\newfloatpagesoff{sub|\meta{fenv}|}|.
 %
 % \DescribeMacro{\newfloatpageson}
-% The |\newfloatpageson{|\meta{fenv}|}| command reverses the effect of a
-% corresponding |\newfloatpagesoff{|\meta{fenv}|}|.
+% The \cs{newfloatpageson}\marg{fenv} command reverses the effect of a
+% corresponding \cs{newfloatpagesoff}\marg{fenv}.
 %
 %
 % \DescribeMacro{\newfloatenv}
@@ -1321,38 +1399,42 @@
 % but it is the particular class that decides on their format.
 %
 % \DescribeMacro{\caption}
-% The kernel (in \file{ltfloat.dtx}) defines the caption command via \\
-% |\def\caption{\refstepcounter\@captype \@dblarg{\@caption\@captype}}|
+% The kernel (in \file{ltfloat.dtx}) defines the caption command via
+% \begin{verbatim}
+%   \def\caption{\refstepcounter\@captype \@dblarg{\@caption\@captype}}
+% \end{verbatim}
 %
 % \DescribeMacro{\@captype}
 % |\@captype| is defined by the code that creates a new float environment
 % and is set to the environment's name (see the code for |\@xfloat|
 % in \file{ltfloat.dtx}). For a |figure| environment,
-% there is an equivalent to \\
-% |\def\@captype{figure}|.
+% there is an equivalent to
+% \begin{verbatim}
+%   \def\@captype{figure}
+% \end{verbatim}
 %
 % \DescribeMacro{\@caption}
 % The kernel also provides the
-% |\@caption{|\meta{type}|}[|\meta{short-title}|]{|\meta{full-title}|}|
+% \cs{@caption}\marg{type}\marg{short-title}\marg{full-title}
 % command as:
 % \begin{verbatim}
-% \long\def\@caption#1[#2]#3{%
-%   \par
-%   \addcontentsline{\csname ext@#1\endcsname}{#1}%    <----
-%     {\protect\numberline{\csname the#1\endcsname}{\ignorespaces #2}}%
-%   \begingroup
-%      \@parboxrestore
-%      \if@minipage
-%        \@setminipage
-%      \fi
-%      \normalsize
-%      \@makecaption{\csname fnum@#1\endcsname}{\ignorespaces #3}\par % <----
-%   \endgroup}
+%   \long\def\@caption#1[#2]#3{%
+%     \par
+%     \addcontentsline{\csname ext@#1\endcsname}{#1}%    <----
+%       {\protect\numberline{\csname the#1\endcsname}{\ignorespaces #2}}%
+%     \begingroup
+%        \@parboxrestore
+%        \if@minipage
+%          \@setminipage
+%        \fi
+%        \normalsize
+%        \@makecaption{\csname fnum@#1\endcsname}{\ignorespaces #3}\par % <----
+%     \endgroup}
 % \end{verbatim}
 % where \meta{type} is the name of the environment in which the caption
 % will be used.
 % Putting these three commands together results in the user's view of the caption
-% command as |\caption[|\meta{short-title}|]{|\meta{full-title}|}|.
+% command as \cs{caption}\marg{short-title}\marg{full-title}.
 %
 % It is the responsibility of the class (or package) which defines floats
 % to provide definitions for |\ext@type|, |\fnum@type| and |\@makecaption|
@@ -1362,31 +1444,35 @@
 % \DescribeMacro{\ext@type}
 % This macro holds the name of the extension for a `List of\ldots' file.
 % For example for the |figure| float environment there is the
-% definition equivalent to \\
-% |\newcommand{\ext@figure}{lof}|.
+% definition equivalent to
+% \begin{verbatim}
+%   \newcommand{\ext@figure}{lof}
+% \end{verbatim}
 %
 % \DescribeMacro{\fnum@type}
 % This macro is responsible for typesetting the caption number. For example,
-% for the |figure| environment there is the definition equivalent to \\
-% |\newcommand{\fnum@figure}{\figurename~\thefigure}|.
+% for the |figure| environment there is the definition equivalent to
+% \begin{verbatim}
+%   \newcommand{\fnum@figure}{\figurename~\thefigure}
+% \end{verbatim}
 %
 % \DescribeMacro{\@makecaption}
-% The |\@makecaption{|\meta{number}|}{|\meta{text}|}|, where \meta{number}
+% The \cs{@makecaption}\marg{number}\marg{text}, where \meta{number}
 % is a string such as `Table~5.3' and \meta{text} is the caption text,
 % performs the typesetting of the caption, and
 % is defined in the standard classes (in \file{classes.dtx}) as the
 % equivalent of:
 % \begin{verbatim}
-% \newcommand{\@makecaption}[2]{%
-%   \vskip\abovecaptionskip       %  <- 1
-%   \sbox\@tempboxa{#1: #2}%      %  <- 2
-%   \ifdim \wd\@tempboxa >\hsize
-%     #1: #2\par                  %  <- 3
-%   \else
-%     \global \@minipagefalse
-%     \hb@xt@\hsize{\hfil\box\@tempboxa\hfil}%
-%   \fi
-%   \vskip\belowcaptionskip}      %  <- 4
+%   \newcommand{\@makecaption}[2]{%
+%     \vskip\abovecaptionskip       %  <- 1
+%     \sbox\@tempboxa{#1: #2}%      %  <- 2
+%     \ifdim \wd\@tempboxa >\hsize
+%       #1: #2\par                  %  <- 3
+%     \else
+%       \global \@minipagefalse
+%       \hb@xt@\hsize{\hfil\box\@tempboxa\hfil}%
+%     \fi
+%     \vskip\belowcaptionskip}      %  <- 4
 % \end{verbatim}
 %
 % \DescribeMacro{\abovecaptionskip}
@@ -1413,8 +1499,10 @@
 % |\renewcommand|. On the other hand, many such changes can be achieved
 % by changing the definition of the
 % the appropriate |\fnum@type| command(s). For example, to make the
-% figure name and number bold: \\
-% |\renewcommand{\fnum@figure}{\textbf{\figurename~\thefigure}}|
+% figure name and number bold:
+% \begin{verbatim}
+%   \renewcommand{\fnum@figure}{\textbf{\figurename~\thefigure}}
+% \end{verbatim}
 %
 % REMEMBER: If you are doing anything involving commands that include
 % the |@| character, and it's not in a class or package file, you have
@@ -1422,9 +1510,9 @@
 % if you modify the |\fnum@figure| command anywhere in your document
 % it has to be done as:
 % \begin{verbatim}
-% \makeatletter
-% \renewcommand{\fnum@figure}{......}
-% \makeatother
+%   \makeatletter
+%   \renewcommand{\fnum@figure}{......}
+%   \makeatother
 % \end{verbatim}
 %
 % \makeatletter
@@ -1438,14 +1526,14 @@
 %
 % As an example, Figure~\ref{fig:sc} was created by the following code:
 % \begin{verbatim}
-% \makeatletter
-% \renewcommand{\fnum@figure}{\textsc{\figurename~\thefigure}}
-% \makeatother
-% \begin{figure}
-% \centering
-% A THOUSAND WORDS\ldots
-% \caption{A picture is worth a thousand words}\label{fig:sc}
-% \end{figure}
+%   \makeatletter
+%   \renewcommand{\fnum@figure}{\textsc{\figurename~\thefigure}}
+%   \makeatother
+%   \begin{figure}
+%   \centering
+%   A THOUSAND WORDS\ldots
+%   \caption{A picture is worth a thousand words}\label{fig:sc}
+%   \end{figure}
 % \end{verbatim}
 %
 % As another example, suppose that you needed to typeset the |\figurename|
@@ -1464,22 +1552,26 @@
 % \end{figure}
 %
 % \begin{verbatim}
-% \makeatletter
-% \renewcommand{\fnum@figure}[1]{\textbf{\figurename~\thefigure} --- \sffamily}
-% \makeatother
-% \begin{figure}
-%  \centering
-%  ANOTHER THOUSAND WORDS\ldots
-% \caption{A different kind of figure caption}\label{fig:sf}
-% \end{figure}
+%   \makeatletter
+%   \renewcommand{\fnum@figure}[1]{\textbf{\figurename~\thefigure} --- \sffamily}
+%   \makeatother
+%   \begin{figure}
+%    \centering
+%    ANOTHER THOUSAND WORDS\ldots
+%   \caption{A different kind of figure caption}\label{fig:sf}
+%   \end{figure}
 % \end{verbatim}
 % Perhaps a little description of how this works is in order.
 % Doing a little bit of \TeX 's macro processing by hand, the typesetting
-% lines in |\@makecaption| (lines 2 and 3) get instantiated like: \\
-% |\fnum@figure{\figurename~\thefigure}: text| \\
+% lines in |\@makecaption| (lines 2 and 3) get instantiated like:
+% \begin{verbatim}
+%   \fnum@figure{\figurename~\thefigure}: text
+% \end{verbatim}
 % Redefining |\fnum@figure| to take one argument and then not using the
-% value of the argument essentially gobbles up the colon. Using \\
-% |\textbf{\figurename~\thefigure}| \\
+% value of the argument essentially gobbles up the colon. Using
+% \begin{verbatim}
+%   \textbf{\figurename~\thefigure}
+% \end{verbatim}
 % in the definition causes |\figurename| and the number to be typeset in
 % a bold font. After this comes the long dash. Finally, putting |\sffamily|
 % at the end of the redefinition causes any following text (i.e., the actual
@@ -1505,10 +1597,10 @@
 % If you want captions to be numbered anew with sections in the
 % \Lpack{article} class you can do this:
 % \begin{verbatim}
-% \makeatletter
-% \@addtoreset{table}{section}
-% \renewcommand{\thetable}{\thesection.\arabic{table}}
-% \makeatletter
+%   \makeatletter
+%   \@addtoreset{table}{section}
+%   \renewcommand{\thetable}{\thesection.\arabic{table}}
+%   \makeatletter
 % \end{verbatim}
 % and similarly for all the other float environments.
 %
@@ -1516,10 +1608,10 @@
 % the captions to be numbered consecutively throughout the document you
 % can do this:
 % \begin{verbatim}
-% \makeatletter
-% \@removefromreset{table}{chapter}
-% \renewcommand{\thetable}{\arabic{table}}
-% \makeatother
+%   \makeatletter
+%   \@removefromreset{table}{chapter}
+%   \renewcommand{\thetable}{\arabic{table}}
+%   \makeatother
 % \end{verbatim}
 % and similarly for all the other float environments. Note that you
 % will need the \Lpack{remreset} package\footnote{Available on CTAN in
@@ -1549,22 +1641,22 @@
 %
 %   You will probably be surprised if you just do, for example:
 % \begin{verbatim}
-% \begin{figure}
-% ...
-% \caption[For LoF]{For figure\footnote{The footnote}}
-% \end{figure}
+%   \begin{figure}
+%   ...
+%   \caption[For LoF]{For figure\footnote{The footnote}}
+%   \end{figure}
 % \end{verbatim}
 % because (a) the footnote number may be greater than you thought, and (b)
 % the footnote text has vanished. This later is because LaTeX won't typeset
 % footnotes from a float. To get an actual footnote within the float you
 % have to use a minipage, like:
 % \begin{verbatim}
-% \begin{figure}
-% \begin{minipage}{\linewidth}
-% ...
-% \caption[For LoF]{For figure\footnote{The footnote}}
-% \end{minipage}
-% \end{figure}
+%   \begin{figure}
+%   \begin{minipage}{\linewidth}
+%   ...
+%   \caption[For LoF]{For figure\footnote{The footnote}}
+%   \end{minipage}
+%   \end{figure}
 % \end{verbatim}
 % Now you may find that you get two footnotes for the price of one.
 % Fortunately, if you use the \Lpack{\pname} package \emph{without} the
@@ -1575,11 +1667,11 @@
 % text typeset at the bottom of the page, then you have to use the
 % |\footnotemark| and |\footnotetext| commands like:
 % \begin{verbatim}
-% \begin{figure}
-% ...
-% \caption[For LoF]{For figure\footnotemark}
-% \end{figure}
-% \footnotetext{The footnote}
+%   \begin{figure}
+%   ...
+%   \caption[For LoF]{For figure\footnotemark}
+%   \end{figure}
+%   \footnotetext{The footnote}
 % \end{verbatim}
 % This will typeset the argument of the |\footnotetext| command at the
 % bottom of the page where you called the command. Of course, the figure
@@ -1623,11 +1715,11 @@
 % in a single float with a single caption.
 %     This figure was produced by the following code.
 % \begin{verbatim}
-% \begin{figure}
-% \centering
-% \hspace*{\fill} {ILLUSTRATION 1} \hfill {ILLUSTRATION 2} \hspace*{\fill}
-% \caption{Float with two illustrations} \label{fig:mult1}
-% \end{figure}
+%   \begin{figure}
+%   \centering
+%   \hspace*{\fill} {ILLUSTRATION 1} \hfill {ILLUSTRATION 2} \hspace*{\fill}
+%   \caption{Float with two illustrations} \label{fig:mult1}
+%   \end{figure}
 % \end{verbatim}
 % The |\hspace*{\fill}| and |\hfill| commands were used to space the two
 % illustrations equally. Of course |\includegraphics| or |tabular|
@@ -1638,20 +1730,20 @@
 % which are examples of two separately captioned illustrations in one
 % float.
 % \begin{verbatim}
-% \begin{figure}
-% \centering
-% \begin{minipage}{0.4\textwidth}
+%   \begin{figure}
 %   \centering
-%   ILLUSTRATION 3
-%   \caption{Illustration 3} \label{fig:mult2}
-% \end{minipage}
-% \hfill
-% \begin{minipage}{0.4\textwidth}
-%   \centering
-%   ILLUSTRATION 4
-%   \caption{Illustration 4} \label{fig:mult3}
-% \end{minipage}
-% \end{figure}
+%   \begin{minipage}{0.4\textwidth}
+%     \centering
+%     ILLUSTRATION 3
+%     \caption{Illustration 3} \label{fig:mult2}
+%   \end{minipage}
+%   \hfill
+%   \begin{minipage}{0.4\textwidth}
+%     \centering
+%     ILLUSTRATION 4
+%     \caption{Illustration 4} \label{fig:mult3}
+%   \end{minipage}
+%   \end{figure}
 % \end{verbatim}
 % In this case the illustrations (or graphics or tabulars) are put into
 % separate |minipage| environments within the float, and the captions
@@ -1682,9 +1774,14 @@
 %
 % \subsection{Where LaTeX puts floats}
 %
-% The general format for a float environment is: \\
-% |\begin{float}[|\meta{loc}|] ... \end{float}| or for double column floats: \\
-% |\begin{float*}[|\meta{loc}|] ... \end{float*}| \\
+% The general format for a float environment is:
+% \begin{displaysyntax}
+%   |\begin{float}|\oarg{loc}| ... \end{float}|
+% \end{displaysyntax}
+% or for double column floats:
+% \begin{displaysyntax}
+%   |\begin{float*}|\oarg{loc}| ... \end{float*}|
+% \end{displaysyntax}
 % where the optional argument \meta{loc}, consisting of one or more characters,
 % specifies a location where the float may be placed. Note that the
 % \Lpack{multicol} package only supports the starred floats and it will not
@@ -1721,7 +1818,7 @@
 % parameters, putting them on float-only pages.
 %
 % \DescribeMacro{\suppressfloats}
-%    You can use the command |\suppressfloats[|\meta{pos}|]| to suppress floats
+%    You can use the command \cs{suppressfloats}\oarg{pos} to suppress floats
 % at a given \meta{pos} on the current page. |\suppressfloats[t]| prevents
 % any floats at the top of the page and |\suppressfloats[b]| prevents any
 % floats at the bottom of the page. The simple |\suppressfloats| prevents
@@ -1832,9 +1929,11 @@
 %
 % \item Making |\floatpagefraction| too small might have the effect of a
 % float page just having one small float. However, to make sure that a float
-% page never has more than one float on it, do: \\
-% |\renewcommand{\floatpagefraction}{0.01}| \\
-% |\setlength{\@fpsep}{\textheight}|
+% page never has more than one float on it, do:
+% \begin{verbatim}
+% \renewcommand{\floatpagefraction}{0.01}
+% \setlength{\@fpsep}{\textheight}
+% \end{verbatim}
 %
 % \item Setting |\@fptop| to |0pt|, |\@fpsep| to |8pt| and |\@fpbot|
 % to |0pt plus 1fil| will force floats on a float page to start at the top
@@ -1842,13 +1941,13 @@
 % \end{itemize}
 % If you are experimenting, a reasonable starting position is:
 % \begin{verbatim}
-% \setcounter{topnumber}{3}
-% \setcounter{bottomnumber}{2}
-% \setcounter{totalnumber}{4}
-% \renewcommand{\topfraction}{0.85}
-% \renewcommand{\bottomfraction}{0.5}
-% \renewcommand{\textfraction}{0.15}
-% \renewcommand{\floatpagefraction}{0.7}
+%   \setcounter{topnumber}{3}
+%   \setcounter{bottomnumber}{2}
+%   \setcounter{totalnumber}{4}
+%   \renewcommand{\topfraction}{0.85}
+%   \renewcommand{\bottomfraction}{0.5}
+%   \renewcommand{\textfraction}{0.15}
+%   \renewcommand{\floatpagefraction}{0.7}
 % \end{verbatim}
 % and similarly for double column floats if you will have any.
 %
@@ -2204,15 +2303,22 @@
 % \subsection{Continuation captions and legends}
 %
 % \begin{macro}{\contcaption}
-%    |\contcaption{|\meta{text}|}| is a user-level command.
+%    \cs{contcaption}\marg{text} is a user-level command.
 %    It is a simplified
 %    version of the normal |\caption| command as it doesn't have to deal
 %    too much with numbering or list of \dots entries.
+%    To avoid the creation of duplicate targets with hyperref, we step a global
+%    counter |@globalcontcap| and affix the link target with
+%    |.cont.\the@globalcontcap|.
 % \changes{v3.1c}{2003/11/14}{Added number resetting to \cs{contcaption}}
+% \changes{v3.2e}{2026/12/10}{Prevent creation of duplicate targets (gh/94)}
 %    \begin{macrocode}
+\newcounter{@globalcontcap}
 \newcommand{\contcaption}{%
+  \stepcounter{@globalcontcap}%
   \addtocounter{\@captype}{\m@ne}%
-  \refstepcounter{\@captype}%
+  \@kernel@refstepcounter{\@captype}%
+  \MakeLinkTarget*{\@captype.\UseName{theH\@captype}.cont.\the@globalcontcap}%
   \@contcaption\@captype}
 
 %    \end{macrocode}
@@ -2226,9 +2332,13 @@
 % uses the number of the previous |\caption| command in the same
 % type of float and its implementation includes much of the code
 % used in the LaTeX |\@caption| command.
+% \changes{v3.2e}{2026/12/10}{Add nameref support for \cs{contcaption}}
 %
 %    \begin{macrocode}
 \long\def\@contcaption#1#2{%
+  \ifdefined\NR@gettitle
+    \NR@gettitle{#2}%
+  \fi
   \par
   \begingroup
      \@parboxrestore
@@ -2259,7 +2369,7 @@
 % \end{macro}
 %
 % \begin{macro}{\legend}
-%    The command is called as |\legend{|\meta{text}|}|. It is intended
+%    The command is called as \cs{legend}\marg{text}. It is intended
 % to be used in a float environment for an `anonymous' caption, but can be
 % used anywhere.
 %
@@ -2285,7 +2395,7 @@
 %
 %
 % \begin{macro}{\namedlegend}
-% |\namedlegend[|\meta{short-title}|]{|\meta{long-title}|}| is like the
+% \cs{namedlegend}\oarg{short-title}\marg{long-title} is like the
 % |\caption| command except that it does not number the caption.
 %    \begin{macrocode}
 \newcommand{\namedlegend}{\@dblarg{\@legend\@captype}}
@@ -2294,10 +2404,10 @@
 % \end{macro}
 %
 % \begin{macro}[int]{\@legend}
-% |\@legend{|\meta{type}|}[|\meta{short-title}|]{|\meta{long-title}|}|
+% \cs{@legend}\marg{type}\oarg{short-title}\marg{long-title}
 % is the workhorse for the |\namedlegend| command. In turn, it calls
 % |\@makelegend|. It requires two commands to have been defined, namely
-% |\flegtoc@type| and |\fleg@type|. The command |\flegtoc@type{|\meta{text}|}|
+% |\flegtoc@type| and |\fleg@type|. The command \cs{flegtoc@type}\marg{text}
 % is responsible for writing a title text to the appropriate listof file.
 % |\fleg@type| is responsible for typesetting the name of the legend.
 % \changes{v2.7}{2001/01/27}{Changed \cs{@legend} to use \cs{@makecaption}
@@ -2351,7 +2461,7 @@
 % \begin{macro}{\renewfixedcaption}
 % \begin{macro}{\providefixedcaption}
 % These commands are defined in terms of their |\...command| counterparts.\\
-% Call as |\...fixedcaption[|\meta{capcommand}|]{|\meta{command}|}{|\meta{env}|}|
+% Call as |\...fixedcaption|\oarg{capcommand}\marg{command}\marg{env}
 %    \begin{macrocode}
 \newcommand{\newfixedcaption}[3][\caption]{%
   \newcommand{#2}{\def\@captype{#3}#1}}
@@ -2377,7 +2487,7 @@
 %
 % \begin{macro}[int]{\@if@contemptyarg}
 %  For dealing with empty arguments.
-% |\@if@contemptyarg{|\meta{testarg}|}{|\meta{YES}|}{|\meta{NO}|}| checks
+% \cs{@if@contemptyarg}\marg{testarg}\marg{YES}\marg{NO} checks
 % if \meta{testarg} is empty (consists of zero or more spaces only). If
 % it is empty then the \meta{YES} argument is processed otherwise the
 % \meta{NO} argument is processed. The implementation uses code suggested
@@ -2395,13 +2505,14 @@
 %
 % \begin{macro}{\bitwonumcaption}
 % \changes{v2.6}{2000/02/26}{New \cs{bitwonumcaption} command}
-%  The 6 arguments are: optional label, short and long in language 1,
-% name in
-% language 2, and short and long in language 2. Both texts are put
-% into the List of as numbered entries.
+% The seven arguments are: optional label for first caption, short and long in
+% language 1, name in language 2, optional label for second caption, and short
+% and long in language 2. Both texts are put into the List of as numbered entries.
 % \changes{v3.2a}{2005/03/29}{Fix empty check in \cs{bitwonumcaption}}
+% \changes{v3.2e}{2026/12/10}{Fix duplicate link targets (gh/94)}
+% \changes{v3.2e}{2026/12/10}{Add optional argument to label second caption}
 %    \begin{macrocode}
-\newcommand{\bitwonumcaption}[6][\@empty]{%
+\NewDocumentCommand{\bitwonumcaption}{ommmomm}{%
   \begingroup
 %    \end{macrocode}
 % Check if the first language argument is vacuous, then call
@@ -2411,27 +2522,31 @@
 %    \end{macrocode}
 % Do the optional labeling.
 %    \begin{macrocode}
-  \ifx\@empty#1\else
-    \label{#1}
-  \fi
+  \IfNoValueF{#1}{\label{#1}}
 %    \end{macrocode}
 % Remove any extra spacing between the captions, and set the
 % NAME for the second caption. Use a command to transfer
 % the NAME to the renewal code to avoid circularity if
 % for example, we are trying to redefine |\tablename| as
-% |\tablename|. Decrement the caption counter.
+% |\tablename|. Affix |.bitwonumcap| to |\theH|\meta{captype} to avoid
+% duplicate destinations. Decrement the caption counter.
 %    \begin{macrocode}
   \setlength{\abovecaptionskip}{0pt}
   \setlength{\belowcaptionskip}{0pt}
   \edef\@conttempc{#4}
-  \expandafter \renewcommand \csname \@captype name\endcsname{\@conttempc}
+  \ExpandArgs{c}\renewcommand{\@captype name}{\@conttempc}
+  \ExpandArgs{c}\edef{theH\@captype}{\UseName{theH\@captype}.bitwonumcap}
   \addtocounter{\@captype}{-1}
 %    \end{macrocode}
 % Now repeat for the second language caption.
 % \changes{v2.7}{2001/01/27}{Added \cs{@contmidbi} to bilingual captions}
 %    \begin{macrocode}
   \@contmidbi
-  \@if@contemptyarg{#5}{\caption{#6}}{\caption[#5]{#6}}
+  \@if@contemptyarg{#6}{\caption{#7}}{\caption[#6]{#7}}
+%    \end{macrocode}
+% Do the optional labeling for the second caption.
+%    \begin{macrocode}
+  \IfNoValueF{#5}{\label{#5}}
   \endgroup}
 
 %    \end{macrocode}
@@ -2439,13 +2554,15 @@
 %
 % \begin{macro}{\bionenumcaption}
 % \changes{v2.6}{2000/02/26}{New \cs{bionenumcaption} command}
-%  The 6 arguments are: optional labelling,
+%  The seven arguments are: optional label for first caption,
 %  short and long in language 1, name in
-% language 2, and short and long in language 2. Both texts are put
+% language 2, optional label for second caption, and short and long in
+% language 2. Both texts are put
 % into the List of, but only the first is numbered.
 % \changes{v3.2a}{2005/03/29}{Fix empty check in \cs{bionenumcaption}}
+% \changes{v3.2e}{2026/12/10}{Add optional argument to label second caption}
 %    \begin{macrocode}
-\newcommand{\bionenumcaption}[6][\@empty]{%
+\NewDocumentCommand{\bionenumcaption}{ommmomm}{%
   \begingroup
 %    \end{macrocode}
 % Check if the first language argument is vacuous, then call
@@ -2455,9 +2572,7 @@
 %    \end{macrocode}
 % Do the optional labeling.
 %    \begin{macrocode}
-  \ifx\@empty#1\else
-    \label{#1}
-  \fi
+  \IfNoValueF{#1}{\label{#1}}
 %    \end{macrocode}
 % Do the between captions code.
 %    \begin{macrocode}
@@ -2466,16 +2581,22 @@
   \edef\@conttempc{#4}
   \expandafter \renewcommand \csname \@captype name\endcsname{\@conttempc}
 %    \end{macrocode}
-% Use a continuation caption for the second language, not forgetting
-% to add the appropriate unnumbered text to the List.
+% Use a continuation caption for the second language.
 %    \begin{macrocode}
   \@contmidbi
-  \contcaption{#6}
-  \@if@contemptyarg{#5}{%
+  \contcaption{#7}
+%    \end{macrocode}
+% Do the optional labeling for the second caption.
+%    \begin{macrocode}
+  \IfNoValueF{#5}{\label{#5}}
+%    \end{macrocode}
+% Add the appropriate unnumbered text to the List.
+%    \begin{macrocode}
+  \@if@contemptyarg{#6}{%
     \addcontentsline{\csname ext@\@captype\endcsname}{\@captype}%
-      {\protect\numberline{}{\ignorespaces #6}}}{%
+      {\protect\numberline{}{\ignorespaces #7}}}{%
     \addcontentsline{\csname ext@\@captype\endcsname}{\@captype}%
-      {\protect\numberline{}{\ignorespaces #5}}}
+      {\protect\numberline{}{\ignorespaces #6}}}
   \endgroup}
 
 %    \end{macrocode}
@@ -2483,13 +2604,14 @@
 %
 % \begin{macro}{\bicaption}
 % \changes{v2.6}{2000/02/26}{New \cs{bicaption} command}
-%  The 5 arguments are: optional labelling,
+%  The six arguments are: optional label for first caption,
 % short and long in language 1, name in
-% language 2, and long in language 2.
+% language 2, optional label for second caption, and long in language 2.
 % Only the first text is put into the List.
 % \changes{v3.2a}{2005/03/29}{Fix empty check in \cs{bicaption}}
+% \changes{v3.2e}{2026/12/10}{Add optional argument to label second caption}
 %    \begin{macrocode}
-\newcommand{\bicaption}[5][\@empty]{%
+\NewDocumentCommand{\bicaption}{ommmom}{%
   \begingroup
 %    \end{macrocode}
 % Check if the first language argument is vacuous, then call
@@ -2499,9 +2621,7 @@
 %    \end{macrocode}
 % Do the optional labeling.
 %    \begin{macrocode}
-  \ifx\@empty#1\else
-    \label{#1}
-  \fi
+  \IfNoValueF{#1}{\label{#1}}
 %    \end{macrocode}
 % Do the between captions code and
 % finally just use |\contcaption| for the
@@ -2510,9 +2630,13 @@
   \setlength{\abovecaptionskip}{0pt}
   \setlength{\belowcaptionskip}{0pt}
   \edef\@conttempc{#4}
-  \expandafter \renewcommand \csname \@captype name\endcsname{\@conttempc}
+  \ExpandArgs{c}\renewcommand{\@captype name}{\@conttempc}
   \@contmidbi
-  \contcaption{#5}
+  \contcaption{#6}
+%    \end{macrocode}
+% Do the optional labeling for the second caption.
+%    \begin{macrocode}
+  \IfNoValueF{#5}{\label{#5}}
   \endgroup}
 
 %    \end{macrocode}
@@ -2520,25 +2644,35 @@
 %
 % \begin{macro}{\bicontcaption}
 % \changes{v2.6}{2000/02/26}{New \cs{bicontcaption} command}
-%  The 3 arguments are long in language 1, name in
-% language 2, and long in language 2.
+% \changes{v3.2e}{2026/12/10}{Add optional arguments to label captions}
+% The three mandatory arguments are long in language 1, name in
+% language 2, and long in language 2. Two optional arguments are available to
+% label the captions.
 %    \begin{macrocode}
-\newcommand{\bicontcaption}[3]{%
+\NewDocumentCommand{\bicontcaption}{ommom}{%
   \begingroup
 %    \end{macrocode}
 % Call |\contcaption| for language 1.
 %    \begin{macrocode}
-  \contcaption{#1}
+  \contcaption{#2}
+%    \end{macrocode}
+% Do the optional labeling.
+%    \begin{macrocode}
+  \IfNoValueF{#1}{\label{#1}}
 %    \end{macrocode}
 % Do the between captions code and use |\contcaption| for the second
 % language.
 %    \begin{macrocode}
   \setlength{\abovecaptionskip}{0pt}
   \setlength{\belowcaptionskip}{0pt}
-  \edef\@conttempc{#2}
-  \expandafter \renewcommand \csname \@captype name\endcsname{\@conttempc}
+  \edef\@conttempc{#3}
+  \ExpandArgs{c}\renewcommand{\@captype name}{\@conttempc}
   \@contmidbi
-  \contcaption{#3}
+  \contcaption{#5}
+%    \end{macrocode}
+% Do the optional labeling for the second caption.
+%    \begin{macrocode}
+  \IfNoValueF{#4}{\label{#4}}
   \endgroup}
 
 %    \end{macrocode}
@@ -2831,7 +2965,7 @@
 %    \end{macrocode}
 % \begin{macro}{\subbottom}
 % \begin{macro}[int]{\@contsubbody}
-%  |\subbottom[|\meta{caption}|]{|\meta{text}|}| typesets a subcaption
+%  \cs{subbottom}\oarg{caption}\marg{text} typesets a subcaption
 % when the main caption is at the end of the float environment. The code
 % is a slight modification of the original |\subfigure| command in that
 % the bottom flag is added and set to true and the subcaption number is
@@ -2883,7 +3017,7 @@
 % \end{macro}
 %
 % \begin{macro}{\subtop}
-%  |\subtop[|\meta{caption}|]{|\meta{text}|}| typesets a subcaption
+%  \cs{subtop}\oarg{caption}\marg{text} typesets a subcaption
 % at the top of the subfigure/table. This is almost identical to |\subbottom|.
 %    \begin{macrocode}
   \newcommand{\subtop}{%
@@ -3105,7 +3239,7 @@
 %
 % \begin{macro}{\subbottom}
 % \begin{macro}[int]{\@contsubbody}
-%    |\subbottom[|\meta{list-entry}|][|\meta{subcaption}|]{|\meta{text}|}|
+%    \cs{subbottom}\oarg{list-entry}\oarg{subcaption}\marg{text}
 % typesets a subcaption below the \meta{text}. Most of the  work is
 % performed by the |\@contsubbody| macro.
 % \changes{v3.1a}{2002/04/01}{Added \cs{subfig@oldlabel} to \cs{@contsubbody}}
@@ -3303,7 +3437,7 @@
 % \end{macro}
 %
 % \begin{macro}{\newfloatentry}
-% |\newfloatentry[|\meta{within}|]{|\meta{counter}|}{|\meta{ext}|}{|\meta{level-1}|}|
+% \cs{newfloatentry}\oarg{within}\marg{counter}\marg{ext}\marg{level-1}
 % generates the commands for typesetting a caption in a float and a
 % caption in a listing.
 %    \begin{macrocode}
@@ -3452,7 +3586,7 @@
 %
 %
 % \begin{macro}{\newfloatlist}
-% |\newfloatlist[|\meta{within}|]{|\meta{fenv}|}{|\meta{ext}|}{|\meta{listname}|}{|\meta{capname}|}|
+% \cs{newfloatlist}\oarg{within}\marg{fenv}\marg{ext}\marg{listname}\marg{capname}
 % creates the commands for a new float environment \meta{fenv} (aka |X|)
 % and a new List of for \meta{fenv}, using \meta{ext} (aka |Z|) as the
 % file extension.
@@ -3610,7 +3744,7 @@
 %
 % \begin{macro}{\newfloatenv}
 % Up to version 2.7 of the package the command
-% |\newfloatenv[|\meta{within}|]{|\meta{fenv}|}{|\meta{ext}|}{|\meta{capname}|}|
+% \cs{newfloatenv}\oarg{within}\marg{fenv}\marg{ext}\marg{capname}
 % created a new float environment. It was replaced in later versions
 % by |\newfloatlist|. Print a warning message if it is used.
 %    \begin{macrocode}
@@ -3625,7 +3759,7 @@
 %
 %
 % \begin{macro}{\listfloats}
-% Up to version 2.7 the |\listfloats{|\meta{fenv}|}{|\meta{heading}|}|
+% Up to version 2.7 the \cs{listfloats}\marg{fenv}\marg{heading}
 % command produced a list of floats for \meta{fenv}. It was replaced
 % in later versions by the generated command |\listoffenv|. Print
 % an error message.
@@ -3656,7 +3790,7 @@
 % \end{itemize}
 %
 % \begin{macro}{\newsubfloat}
-% |\newsubfloat{|\meta{fenv}|}| creates the commands for a new
+% \cs{newsubfloat}\marg{fenv} creates the commands for a new
 % subfloat for \meta{fenv} (aka X).
 %    \begin{macrocode}
 \newcommand{\newsubfloat}[1]{%
@@ -3692,7 +3826,7 @@
 % \end{macro}
 %
 % \begin{macro}{\newfloatpagesoff}
-% |\newfloatpagesoff{|\meta{fenv}|}| switches off page numbers in the
+% \cs{newfloatpagesoff}\marg{fenv} switches off page numbers in the
 % listing for entries of type \meta{fenv}. It does this by redefining
 % the |\cftXfillnum| command.
 %    \begin{macrocode}
@@ -3704,7 +3838,7 @@
 % \end{macro}
 %
 % \begin{macro}{\newfloatpageson}
-% |\newfloatpageson{|\meta{fenv}|}| switches on page numbers in the
+% \cs{newfloatpageson}\marg{fenv} switches on page numbers in the
 % listing for entries of type \meta{fenv}. It does this by redefining
 % the |\cftXfillnum| command to its default specification.
 %    \begin{macrocode}
@@ -3718,7 +3852,7 @@
 % \end{macro}
 %
 % \begin{macro}{\setnewfloatindents}
-% |\setnewfloatindents{|\meta{fenv}|}{|\meta{indent}|}{|\meta{width}|}|
+% \cs{setnewfloatindents}\marg{fenv}\marg{indent}\marg{width}
 % sets the indent and numwidth for the float entry \meta{fenv}.
 %    \begin{macrocode}
 \newcommand{\setnewfloatindents}[3]{%
@@ -3741,9 +3875,9 @@
 %
 %    My original code for the |\@if@contemptyarg| command was as follows:
 % \begin{verbatim}
-% \newcommand{\@if@contemptyarg}[3]{%
-%   \edef\@conttemp{\zap@space#1 \@empty}
-%   \ifx\@empty\@conttemp\relax #2\else #3\fi}
+%   \newcommand{\@if@contemptyarg}[3]{%
+%     \edef\@conttemp{\zap@space#1 \@empty}
+%     \ifx\@empty\@conttemp\relax #2\else #3\fi}
 % \end{verbatim}
 % This uses the |\zap@space| kernel command and I wrote the code after looking
 % at various code bits in the kernel and other packages, but I can't now
@@ -3785,14 +3919,18 @@
 % that Donald supplied, only the macro names being changed.
 %
 %    For checking if an optional argument is present I used code along the
-% lines: \\
-% \verb?\newcommand{\com}[4][\@empty]{...? \\
-% \verb?\ifx \@empty#1\else %argument present? \\
+% lines:
+% \begin{verbatim}
+%   \newcommand{\com}[4][\@empty]{...
+%   \ifx \@empty#1\else % argument present
+% \end{verbatim}
 % Unfortunately I was not consistent, as Benjamin Bayart found\footnote{Email
 % to me on 2005/03/29.} when he used an optional argument that started with
 % a double character, like \verb?\bicaption[ccapt3]{...?, which caused
-% nasty things to happen. In these cases I had coded: \\
-% \verb?\ifx #1\@empty\else %argument present? \\
+% nasty things to happen. In these cases I had coded:
+% \begin{verbatim}
+%   \ifx #1\@empty\else % argument present
+% \end{verbatim}
 % I really should have known better as this results in TRUE with
 % \verb?apt3? being left dangling (and typeset).
 %

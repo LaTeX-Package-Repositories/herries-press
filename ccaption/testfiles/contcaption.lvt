@@ -1,0 +1,43 @@
+\input{regression-test}
+\documentclass{article}
+\usepackage{ccaption}
+\usepackage{hyperref}
+
+\begin{document}
+
+\START
+\showoutput
+
+\begin{figure}
+\centering
+Some figure
+\caption{A multi-part figure} \label{fig:a}
+\end{figure}
+
+\begin{figure}
+\centering
+Another figure
+\contcaption{A figure continued}\label{fig:b}
+\end{figure}
+
+\begin{figure}
+\centering
+Yet another figure
+\contcaption{A figure continued, continued}\label{fig:c}
+\end{figure}
+
+\begin{figure}
+\centering
+Something
+\caption{Something} \label{fig:d}
+\end{figure}
+
+\autoref{fig:a}, \nameref{fig:a}
+
+\autoref{fig:b}, \nameref{fig:b}
+
+\autoref{fig:c}, \nameref{fig:c}
+
+\autoref{fig:d}, \nameref{fig:d}
+
+\end{document}
