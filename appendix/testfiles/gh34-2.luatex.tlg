@@ -1,0 +1,567 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+Completed box being shipped out [1]
+\vbox(633.0+0.0)x407.0, direction TLT
+.\hbox(0.0+0.0)x0.0, direction TLT
+.\vbox(0.0+0.0)x0.0, glue set - 14.99626fil, direction TLT
+..\kern0.0
+..\kern16.0
+..\kern-1.00374
+..\hbox(0.0+0.0)x0.0, glue set - 60.99626fil, direction TLT
+...\kern0.0
+...\kern62.0
+...\kern-1.00374
+...\pdfdest name{page.1} xyz
+...\penalty 10000
+...\glue 0.0 plus 1.0fil minus 1.0fil
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\lineskip) 0.0
+.\vbox(633.0+0.0)x407.0, direction TLT
+..\glue 16.0
+..\vbox(617.0+0.0)x345.0, shifted 62.0, direction TLT
+...\vbox(12.0+0.0)x345.0, glue set 12.0fil, direction TLT
+....\glue 0.0 plus 1.0fil
+....\hbox(0.0+0.0)x345.0, direction TLT
+.....\hbox(0.0+0.0)x345.0, direction TLT
+...\glue 25.0
+...\glue(\lineskip) 0.0
+...\vbox(550.0+0.0)x345.0, glue set 342.77823fil, direction TLT
+....\write-{}
+....\pdfdest name{Doc-Start} xyz
+....\pdfdest name{section.1} xyz
+....\glue(\topskip) 0.0
+....\hbox(10.0512+0.1728)x345.0, glue set 257.47687fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(9.4464+0.0)x22.50719, direction TLT
+......\glue 0.0
+......\TU/lmr/bx/n/14.4 1
+......\glue 14.4
+.....\TU/lmr/bx/n/14.4 S
+.....\TU/lmr/bx/n/14.4 e
+.....\TU/lmr/bx/n/14.4 c
+.....\discretionary (penalty 50)
+......< \TU/lmr/bx/n/14.4 -
+.....\TU/lmr/bx/n/14.4 t
+.....\TU/lmr/bx/n/14.4 i
+.....\TU/lmr/bx/n/14.4 o
+.....\TU/lmr/bx/n/14.4 n
+.....\glue(\spaceskip) 5.4 plus 2.7 minus 1.8
+.....\TU/lmr/bx/n/14.4 1
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [1][-]{section.1}{\376\377\000S\000e\000c\000t\000i\000o\000n\000\040\0001}{}% 1}
+....\write1{\@writefile{toc}{\protect \contentsline {section}{\protect \numberline {1}Section 1}{\thepage }{section.1}\protected@file@percent }}
+....\penalty 10000
+....\glue 9.913 plus 0.86198
+....\write1{\newlabel{section}{{1}{\thepage }{Section 1}{section.1}{}}}
+....\penalty 10000
+....\penalty 10000
+....\pdfdest name{appendix.1.A} xyz
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 7.7472
+....\hbox(10.08+2.7936)x345.0, glue set 178.8097fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(10.08+0.0)x26.63998, direction TLT
+......\glue 0.0
+......\TU/lmr/bx/n/14.4 A
+......\glue 14.4
+.....\TU/lmr/bx/n/14.4 A
+.....\TU/lmr/bx/n/14.4 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/bx/n/14.4 -
+.....\TU/lmr/bx/n/14.4 p
+.....\kern0.4464 (font)
+.....\TU/lmr/bx/n/14.4 e
+.....\TU/lmr/bx/n/14.4 n
+.....\TU/lmr/bx/n/14.4 d
+.....\TU/lmr/bx/n/14.4 i
+.....\TU/lmr/bx/n/14.4 x
+.....\glue(\spaceskip) 5.4 plus 2.7 minus 1.8
+.....\TU/lmr/bx/n/14.4 S
+.....\TU/lmr/bx/n/14.4 e
+.....\TU/lmr/bx/n/14.4 c
+.....\discretionary (penalty 50)
+......< \TU/lmr/bx/n/14.4 -
+.....\TU/lmr/bx/n/14.4 t
+.....\TU/lmr/bx/n/14.4 i
+.....\TU/lmr/bx/n/14.4 o
+.....\TU/lmr/bx/n/14.4 n
+.....\glue(\spaceskip) 5.4 plus 2.7 minus 1.8
+.....\TU/lmr/bx/n/14.4 1
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [1][-]{appendix.1.A}{\376\377\000A\000p\000p\000e\000n\000d\000i\000x\000\040\000S\000e\000c\000t\000i\000o\000n\000\040\0001}{}% 2}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {section}{\protect \numberline {A}Appendix Section 1}{\thepage }{appendix.1.A}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 9.913 plus 0.86198
+....\write1{\newlabel{appsection}{{A}{\thepage }{Appendix Section 1}{appendix.1.A}{}}}
+....\penalty 10000
+....\penalty 10000
+....\pdfdest name{appendix.1.A.1} xyz
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.80641
+....\hbox(8.4+2.328)x345.0, glue set 177.84001fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(8.4+0.0)x32.71199, direction TLT
+......\glue 0.0
+......\TU/lmr/bx/n/12 A
+......\TU/lmr/bx/n/12 .
+......\TU/lmr/bx/n/12 1
+......\glue 12.0
+.....\TU/lmr/bx/n/12 A
+.....\TU/lmr/bx/n/12 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/bx/n/12 -
+.....\TU/lmr/bx/n/12 p
+.....\kern0.372 (font)
+.....\TU/lmr/bx/n/12 e
+.....\TU/lmr/bx/n/12 n
+.....\TU/lmr/bx/n/12 d
+.....\TU/lmr/bx/n/12 i
+.....\TU/lmr/bx/n/12 x
+.....\glue(\spaceskip) 4.5 plus 2.25 minus 1.5
+.....\TU/lmr/bx/n/12 s
+.....\TU/lmr/bx/n/12 u
+.....\TU/lmr/bx/n/12 b
+.....\discretionary (penalty 50)
+......< \TU/lmr/bx/n/12 -
+.....\TU/lmr/bx/n/12 s
+.....\TU/lmr/bx/n/12 e
+.....\TU/lmr/bx/n/12 c
+.....\discretionary (penalty 50)
+......< \TU/lmr/bx/n/12 -
+.....\TU/lmr/bx/n/12 t
+.....\TU/lmr/bx/n/12 i
+.....\TU/lmr/bx/n/12 o
+.....\TU/lmr/bx/n/12 n
+.....\glue(\spaceskip) 4.5 plus 2.25 minus 1.5
+.....\TU/lmr/bx/n/12 1
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [2][-]{appendix.1.A.1}{\376\377\000A\000p\000p\000e\000n\000d\000i\000x\000\040\000s\000u\000b\000s\000e\000c\000t\000i\000o\000n\000\040\0001}{appendix.1.A}% 3}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {subsection}{\protect \numberline {A.1}Appendix subsection 1}{\thepage }{appendix.1.A.1}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 6.465 plus 0.86198
+....\write1{\newlabel{appsubsection}{{A.1}{\thepage }{Appendix subsection 1}{appendix.1.A.1}{}}}
+....\penalty 10000
+....\penalty 10000
+....\pdfdest name{appendix.2.1.A} xyz
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.272
+....\hbox(8.4+2.328)x345.0, glue set 289.78802fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(8.4+0.0)x32.71199, direction TLT
+......\glue 0.0
+......\TU/lmr/bx/n/12 1
+......\TU/lmr/bx/n/12 .
+......\TU/lmr/bx/n/12 A
+......\glue 12.0
+.....\TU/lmr/bx/n/12 S
+.....\TU/lmr/bx/n/12 u
+.....\TU/lmr/bx/n/12 p
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [2][-]{appendix.2.1.A}{\376\377\000S\000u\000p}{appendix.1.A}% 4}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {subsection}{\protect \numberline {1.A}Sup}{\thepage }{appendix.2.1.A}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 6.465 plus 0.86198
+....\write1{\newlabel{subappsubsection}{{1.A}{\thepage }{Sup}{appendix.2.1.A}{}}}
+....\penalty 10000
+....\penalty 10000
+....\pdfdest name{appendix.2.1.A.1} xyz
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.692
+....\hbox(6.98+1.94)x345.0, glue set 289.26001fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(6.98+0.0)x36.57, direction TLT
+......\glue 0.0
+......\TU/lmr/bx/n/10 1
+......\TU/lmr/bx/n/10 .
+......\TU/lmr/bx/n/10 A
+......\TU/lmr/bx/n/10 .
+......\TU/lmr/bx/n/10 1
+......\glue 10.0
+.....\TU/lmr/bx/n/10 S
+.....\TU/lmr/bx/n/10 u
+.....\TU/lmr/bx/n/10 p
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [3][-]{appendix.2.1.A.1}{\376\377\000S\000u\000p}{appendix.2.1.A}% 5}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {subsubsection}{\protect \numberline {1.A.1}Sup}{\thepage }{appendix.2.1.A.1}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 6.465 plus 0.86198
+....\write1{\newlabel{subappsubsubsection}{{1.A.1}{\thepage }{Sup}{appendix.2.1.A.1}{}}}
+....\penalty 10000
+....\penalty 10000
+....\pdfdest name{section.2} xyz
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 6.0088
+....\hbox(10.0512+0.1728)x345.0, glue set 257.47687fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(9.4464+0.0)x22.50719, direction TLT
+......\glue 0.0
+......\TU/lmr/bx/n/14.4 2
+......\glue 14.4
+.....\TU/lmr/bx/n/14.4 S
+.....\TU/lmr/bx/n/14.4 e
+.....\TU/lmr/bx/n/14.4 c
+.....\discretionary (penalty 50)
+......< \TU/lmr/bx/n/14.4 -
+.....\TU/lmr/bx/n/14.4 t
+.....\TU/lmr/bx/n/14.4 i
+.....\TU/lmr/bx/n/14.4 o
+.....\TU/lmr/bx/n/14.4 n
+.....\glue(\spaceskip) 5.4 plus 2.7 minus 1.8
+.....\TU/lmr/bx/n/14.4 2
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [1][-]{section.2}{\376\377\000S\000e\000c\000t\000i\000o\000n\000\040\0002}{}% 6}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {section}{\protect \numberline {2}Section 2}{\thepage }{section.2}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 9.913 plus 0.86198
+....\write1{\newlabel{section2}{{2}{\thepage }{Section 2}{section.2}{}}}
+....\penalty 10000
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 4.9972
+....\hbox(6.83+0.11)x345.0, glue set 251.29999fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{section.1}
+.....\TU/lmr/m/n/10 s
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 c
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 t
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 o
+.....\TU/lmr/m/n/10 n
+.....\penalty 10000
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 1
+.....\hbox(0.0+0.0)x0.0, direction TLT
+.....\pdfendlink
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 s
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 c
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 t
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 o
+.....\TU/lmr/m/n/10 n
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 4.73
+....\hbox(7.16+1.94)x345.0, glue set 211.36002fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x15.0, direction TLT
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{appendix.1.A}
+.....\TU/lmr/m/n/10 A
+.....\TU/lmr/m/n/10 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 p
+.....\kern0.28 (font)
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 n
+.....\TU/lmr/m/n/10 d
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 x
+.....\penalty 10000
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 A
+.....\hbox(0.0+0.0)x0.0, direction TLT
+.....\pdfendlink
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 a
+.....\TU/lmr/m/n/10 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 p
+.....\kern0.28 (font)
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 n
+.....\TU/lmr/m/n/10 d
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 x
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.9
+....\hbox(7.16+1.94)x345.0, glue set 203.58002fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x15.0, direction TLT
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{appendix.1.A.1}
+.....\TU/lmr/m/n/10 A
+.....\TU/lmr/m/n/10 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 p
+.....\kern0.28 (font)
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 n
+.....\TU/lmr/m/n/10 d
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 x
+.....\penalty 10000
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 A
+.....\TU/lmr/m/n/10 .
+.....\TU/lmr/m/n/10 1
+.....\hbox(0.0+0.0)x0.0, direction TLT
+.....\pdfendlink
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 a
+.....\TU/lmr/m/n/10 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 p
+.....\kern0.28 (font)
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 n
+.....\TU/lmr/m/n/10 d
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 x
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.9
+....\hbox(7.16+1.94)x345.0, glue set 203.58002fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x15.0, direction TLT
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{appendix.2.1.A}
+.....\TU/lmr/m/n/10 A
+.....\TU/lmr/m/n/10 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 p
+.....\kern0.28 (font)
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 n
+.....\TU/lmr/m/n/10 d
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 x
+.....\penalty 10000
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 1
+.....\TU/lmr/m/n/10 .
+.....\TU/lmr/m/n/10 A
+.....\hbox(0.0+0.0)x0.0, direction TLT
+.....\pdfendlink
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 a
+.....\TU/lmr/m/n/10 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 p
+.....\kern0.28 (font)
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 n
+.....\TU/lmr/m/n/10 d
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 x
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.9
+....\hbox(7.16+1.94)x345.0, glue set 195.80002fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x15.0, direction TLT
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{appendix.2.1.A.1}
+.....\TU/lmr/m/n/10 A
+.....\TU/lmr/m/n/10 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 p
+.....\kern0.28 (font)
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 n
+.....\TU/lmr/m/n/10 d
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 x
+.....\penalty 10000
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 1
+.....\TU/lmr/m/n/10 .
+.....\TU/lmr/m/n/10 A
+.....\TU/lmr/m/n/10 .
+.....\TU/lmr/m/n/10 1
+.....\hbox(0.0+0.0)x0.0, direction TLT
+.....\pdfendlink
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 a
+.....\TU/lmr/m/n/10 p
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 p
+.....\kern0.28 (font)
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 n
+.....\TU/lmr/m/n/10 d
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 x
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.23
+....\hbox(6.83+0.11)x345.0, glue set 236.29999fil, direction TLT
+.....\localpar
+......\localinterlinepenalty=0
+......\localbrokenpenalty=0
+......\localleftbox=null
+......\localrightbox=null
+.....\hbox(0.0+0.0)x15.0, direction TLT
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{section.2}
+.....\TU/lmr/m/n/10 s
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 c
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 t
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 o
+.....\TU/lmr/m/n/10 n
+.....\penalty 10000
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 2
+.....\hbox(0.0+0.0)x0.0, direction TLT
+.....\pdfendlink
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 s
+.....\TU/lmr/m/n/10 e
+.....\TU/lmr/m/n/10 c
+.....\discretionary (penalty 50)
+......< \TU/lmr/m/n/10 -
+.....\TU/lmr/m/n/10 t
+.....\TU/lmr/m/n/10 i
+.....\TU/lmr/m/n/10 o
+.....\TU/lmr/m/n/10 n
+.....\glue(\spaceskip) 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue -0.11
+....\glue 0.0 plus 1.0fil
+....\glue 0.0
+....\glue 0.0 plus 0.0001fil
+...\glue(\baselineskip) 23.34
+...\hbox(6.66+0.0)x345.0, direction TLT
+....\hbox(6.66+0.0)x345.0, glue set 170.0fil, direction TLT
+.....\glue 0.0 plus 1.0fil
+.....\TU/lmr/m/n/10 1
+.....\glue 0.0 plus 1.0fil
+.\kern0.0
+(gh34-2.aux)
+Package rerunfilecheck Info: File `gh34-2.out' has not changed.
+(rerunfilecheck)             Checksum: EE493806343C56FF382AABB83713C933;649.
+***************
+Compilation 1 of test file completed with exit status 0
+Compilation 2 of test file completed with exit status 0
+Compilation 3 of test file completed with exit status 0
