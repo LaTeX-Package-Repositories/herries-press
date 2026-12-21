@@ -1,0 +1,328 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+Completed box being shipped out [1]
+\vbox(633.0+0.0)x407.0
+.\hbox(0.0+0.0)x0.0
+..\special{pdf:docinfo<</Title()/Subject()/Creator(LaTeX with hyperref)/Author()/Keywords()>>}
+.\vbox(0.0+0.0)x0.0, glue set - 14.99626fil
+..\kern 0.0
+..\kern 16.0
+..\kern -1.00374
+..\hbox(0.0+0.0)x0.0, glue set - 60.99626fil
+...\kern 0.0
+...\kern 62.0
+...\kern -1.00374
+...\special{pdf:dest (page.1) [@thispage /XYZ @xpos @ypos null]}
+...\penalty 10000
+...\glue 0.0 plus 1.0fil minus 1.0fil
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\lineskip) 0.0
+.\vbox(633.0+0.0)x407.0
+..\glue 16.0
+..\vbox(617.0+0.0)x345.0, shifted 62.0
+...\vbox(12.0+0.0)x345.0, glue set 12.0fil
+....\glue 0.0 plus 1.0fil
+....\hbox(0.0+0.0)x345.0
+.....\hbox(0.0+0.0)x345.0
+...\glue 25.0
+...\glue(\lineskip) 0.0
+...\vbox(550.0+0.0)x345.0, glue set 342.77823fil
+....\write-{}
+....\special{pdf:majorversion 1}
+....\special{pdf:minorversion 7}
+....\special{pdf:outline [-] 1<</Title(\376\377\000S\000e\000c\000t\000i\000o\000n\000\040\0001)/A<</S/GoTo/D(section.1)>>>>}
+....\special{pdf:outline [-] 1<</Title(\376\377\000A\000p\000p\000e\000n\000d\000i\000x\000\040\000S\000e\000c\000t\000i\000o\000n\000\040\0001)/A<</S/GoTo/D(appendix.1.A)>>>>}
+....\special{pdf:outline [-] 2<</Title(\376\377\000A\000p\000p\000e\000n\000d\000i\000x\000\040\000s\000u\000b\000s\000e\000c\000t\000i\000o\000n\000\040\0001)/A<</S/GoTo/D(appendix.1.A.1)>>>>}
+....\special{pdf:outline [-] 2<</Title(\376\377\000S\000u\000p)/A<</S/GoTo/D(appendix.2.1.A)>>>>}
+....\special{pdf:outline [-] 3<</Title(\376\377\000S\000u\000p)/A<</S/GoTo/D(appendix.2.1.A.1)>>>>}
+....\special{pdf:outline [-] 1<</Title(\376\377\000S\000e\000c\000t\000i\000o\000n\000\040\0002)/A<</S/GoTo/D(section.2)>>>>}
+....\special{pdf:docview<</OpenAction[@page1/Fit]/PageMode/UseOutlines>>}
+....\special{pdf:dest (Doc-Start) [@thispage /XYZ @xpos @ypos null]}
+....\special{pdf:dest (section.1) [@thispage /XYZ @xpos @ypos null]}
+....\glue(\topskip) 0.0
+....\hbox(10.0512+0.17279)x345.0, glue set 257.47685fil
+.....\hbox(9.4464+0.0)x22.50719
+......\glue 0.0
+......\TU/lmr/bx/n/14.4 1
+......\glue 14.4
+.....\TU/lmr/bx/n/14.4 Section
+.....\glue 5.4 plus 2.7 minus 1.79999
+.....\TU/lmr/bx/n/14.4 1
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [1][-]{section.1}{\376\377\000S\000e\000c\000t\000i\000o\000n\000\040\0001}{}% 1}
+....\write1{\@writefile{toc}{\protect \contentsline {section}{\protect \numberline {1}Section 1}{\thepage }{section.1}\protected@file@percent }}
+....\penalty 10000
+....\glue 9.913 plus 0.86198
+....\write1{\newlabel{section}{{1}{\thepage }{Section 1}{section.1}{}}}
+....\penalty 10000
+....\penalty 10000
+....\special{pdf:dest (appendix.1.A) [@thispage /XYZ @xpos @ypos null]}
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 7.74721
+....\hbox(10.08+2.79358)x345.0, glue set 178.8097fil
+.....\hbox(10.08+0.0)x26.63998
+......\glue 0.0
+......\TU/lmr/bx/n/14.4 A
+......\glue 14.4
+.....\TU/lmr/bx/n/14.4 Appendix
+.....\glue 5.4 plus 2.7 minus 1.79999
+.....\TU/lmr/bx/n/14.4 Section
+.....\glue 5.4 plus 2.7 minus 1.79999
+.....\TU/lmr/bx/n/14.4 1
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [1][-]{appendix.1.A}{\376\377\000A\000p\000p\000e\000n\000d\000i\000x\000\040\000S\000e\000c\000t\000i\000o\000n\000\040\0001}{}% 2}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {section}{\protect \numberline {A}Appendix Section 1}{\thepage }{appendix.1.A}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 9.913 plus 0.86198
+....\write1{\newlabel{appsection}{{A}{\thepage }{Appendix Section 1}{appendix.1.A}{}}}
+....\penalty 10000
+....\penalty 10000
+....\special{pdf:dest (appendix.1.A.1) [@thispage /XYZ @xpos @ypos null]}
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.80643
+....\hbox(8.4+2.32799)x345.0, glue set 177.84fil
+.....\hbox(8.4+0.0)x32.712
+......\glue 0.0
+......\TU/lmr/bx/n/12 A.1
+......\glue 12.0
+.....\TU/lmr/bx/n/12 Appendix
+.....\glue 4.5 plus 2.25 minus 1.5
+.....\TU/lmr/bx/n/12 subsection
+.....\glue 4.5 plus 2.25 minus 1.5
+.....\TU/lmr/bx/n/12 1
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [2][-]{appendix.1.A.1}{\376\377\000A\000p\000p\000e\000n\000d\000i\000x\000\040\000s\000u\000b\000s\000e\000c\000t\000i\000o\000n\000\040\0001}{appendix.1.A}% 3}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {subsection}{\protect \numberline {A.1}Appendix subsection 1}{\thepage }{appendix.1.A.1}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 6.465 plus 0.86198
+....\write1{\newlabel{appsubsection}{{A.1}{\thepage }{Appendix subsection 1}{appendix.1.A.1}{}}}
+....\penalty 10000
+....\penalty 10000
+....\special{pdf:dest (appendix.2.1.A) [@thispage /XYZ @xpos @ypos null]}
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.27202
+....\hbox(8.4+2.32799)x345.0, glue set 289.788fil
+.....\hbox(8.4+0.0)x32.712
+......\glue 0.0
+......\TU/lmr/bx/n/12 1.A
+......\glue 12.0
+.....\TU/lmr/bx/n/12 Sup
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [2][-]{appendix.2.1.A}{\376\377\000S\000u\000p}{appendix.1.A}% 4}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {subsection}{\protect \numberline {1.A}Sup}{\thepage }{appendix.2.1.A}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 6.465 plus 0.86198
+....\write1{\newlabel{subappsubsection}{{1.A}{\thepage }{Sup}{appendix.2.1.A}{}}}
+....\penalty 10000
+....\penalty 10000
+....\special{pdf:dest (appendix.2.1.A.1) [@thispage /XYZ @xpos @ypos null]}
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.69202
+....\hbox(6.98+1.93999)x345.0, glue set 289.26fil
+.....\hbox(6.98+0.0)x36.57
+......\glue 0.0
+......\TU/lmr/bx/n/10 1.A.1
+......\glue 10.0
+.....\TU/lmr/bx/n/10 Sup
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [3][-]{appendix.2.1.A.1}{\376\377\000S\000u\000p}{appendix.2.1.A}% 5}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {subsubsection}{\protect \numberline {1.A.1}Sup}{\thepage }{appendix.2.1.A.1}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 6.465 plus 0.86198
+....\write1{\newlabel{subappsubsubsection}{{1.A.1}{\thepage }{Sup}{appendix.2.1.A.1}{}}}
+....\penalty 10000
+....\penalty 10000
+....\special{pdf:dest (section.2) [@thispage /XYZ @xpos @ypos null]}
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 6.00882
+....\hbox(10.0512+0.17279)x345.0, glue set 257.47685fil
+.....\hbox(9.4464+0.0)x22.50719
+......\glue 0.0
+......\TU/lmr/bx/n/14.4 2
+......\glue 14.4
+.....\TU/lmr/bx/n/14.4 Section
+.....\glue 5.4 plus 2.7 minus 1.79999
+.....\TU/lmr/bx/n/14.4 2
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\write3{\protect \BOOKMARK [1][-]{section.2}{\376\377\000S\000e\000c\000t\000i\000o\000n\000\040\0002}{}% 6}
+....\penalty 10000
+....\write1{\@writefile{toc}{\protect \contentsline {section}{\protect \numberline {2}Section 2}{\thepage }{section.2}\protected@file@percent }}
+....\penalty 10000
+....\penalty 10000
+....\glue 9.913 plus 0.86198
+....\write1{\newlabel{section2}{{2}{\thepage }{Section 2}{section.2}{}}}
+....\penalty 10000
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 4.99721
+....\hbox(6.83+0.10999)x345.0, glue set 251.29999fil
+.....\special{pdf:bann<</Type/Annot/Subtype/Link/Border[0 0 1]/H/I/C[1 0 0]/A<</S/GoTo/D(section.1)>>>>}
+.....\TU/lmr/m/n/10 section
+.....\penalty 10000
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 1
+.....\hbox(0.0+0.0)x0.0
+.....\special{pdf:eann}
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 section
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 4.73001
+....\hbox(7.16+1.93999)x345.0, glue set 211.35999fil
+.....\hbox(0.0+0.0)x15.0
+.....\special{pdf:bann<</Type/Annot/Subtype/Link/Border[0 0 1]/H/I/C[1 0 0]/A<</S/GoTo/D(appendix.1.A)>>>>}
+.....\TU/lmr/m/n/10 Appendix
+.....\penalty 10000
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 A
+.....\hbox(0.0+0.0)x0.0
+.....\special{pdf:eann}
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 appendix
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.90001
+....\hbox(7.16+1.93999)x345.0, glue set 203.57999fil
+.....\hbox(0.0+0.0)x15.0
+.....\special{pdf:bann<</Type/Annot/Subtype/Link/Border[0 0 1]/H/I/C[1 0 0]/A<</S/GoTo/D(appendix.1.A.1)>>>>}
+.....\TU/lmr/m/n/10 Appendix
+.....\penalty 10000
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 A.1
+.....\hbox(0.0+0.0)x0.0
+.....\special{pdf:eann}
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 appendix
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.90001
+....\hbox(7.16+1.93999)x345.0, glue set 203.57999fil
+.....\hbox(0.0+0.0)x15.0
+.....\special{pdf:bann<</Type/Annot/Subtype/Link/Border[0 0 1]/H/I/C[1 0 0]/A<</S/GoTo/D(appendix.2.1.A)>>>>}
+.....\TU/lmr/m/n/10 Appendix
+.....\penalty 10000
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 1.A
+.....\hbox(0.0+0.0)x0.0
+.....\special{pdf:eann}
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 appendix
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.90001
+....\hbox(7.16+1.93999)x345.0, glue set 195.79999fil
+.....\hbox(0.0+0.0)x15.0
+.....\special{pdf:bann<</Type/Annot/Subtype/Link/Border[0 0 1]/H/I/C[1 0 0]/A<</S/GoTo/D(appendix.2.1.A.1)>>>>}
+.....\TU/lmr/m/n/10 Appendix
+.....\penalty 10000
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 1.A.1
+.....\hbox(0.0+0.0)x0.0
+.....\special{pdf:eann}
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 appendix
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.23001
+....\hbox(6.83+0.10999)x345.0, glue set 236.29999fil
+.....\hbox(0.0+0.0)x15.0
+.....\special{pdf:bann<</Type/Annot/Subtype/Link/Border[0 0 1]/H/I/C[1 0 0]/A<</S/GoTo/D(section.2)>>>>}
+.....\TU/lmr/m/n/10 section
+.....\penalty 10000
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 2
+.....\hbox(0.0+0.0)x0.0
+.....\special{pdf:eann}
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 =
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 section
+.....\glue 3.33 plus 1.665 minus 1.11
+.....\TU/lmr/m/n/10 X
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue -0.10999
+....\glue 0.0 plus 1.0fil
+....\glue 0.0
+....\glue 0.0 plus 0.0001fil
+...\glue(\baselineskip) 23.34
+...\hbox(6.66+0.0)x345.0
+....\hbox(6.66+0.0)x345.0, glue set 170.0fil
+.....\glue 0.0 plus 1.0fil
+.....\TU/lmr/m/n/10 1
+.....\glue 0.0 plus 1.0fil
+.\kern 0.0
+(gh34-2.aux)
+Package rerunfilecheck Info: File `gh34-2.out' has not changed.
+(rerunfilecheck)             Checksum: EE493806343C56FF382AABB83713C933;649.
+***************
+Compilation 1 of test file completed with exit status 0
+Compilation 2 of test file completed with exit status 0
+Compilation 3 of test file completed with exit status 0

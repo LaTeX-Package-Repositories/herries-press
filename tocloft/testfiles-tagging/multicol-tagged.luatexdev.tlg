@@ -737,6 +737,7 @@ Completed box being shipped out [2]
 ......\glue 9.0
 ......\TU/lmr/bx/n/14.4  
 ......\glue -5.4
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/14.4 a
@@ -775,6 +776,7 @@ Completed box being shipped out [2]
 ......\glue 7.5
 ......\TU/lmr/bx/n/12  
 ......\glue -4.5
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/12 a
@@ -815,6 +817,7 @@ Completed box being shipped out [2]
 ......\glue 7.5
 ......\TU/lmr/bx/n/12  
 ......\glue -4.5
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/12 a
@@ -855,6 +858,7 @@ Completed box being shipped out [2]
 ......\glue 7.5
 ......\TU/lmr/bx/n/12  
 ......\glue -4.5
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/12 a
@@ -931,6 +935,7 @@ Completed box being shipped out [3]
 ......\glue 9.0
 ......\TU/lmr/bx/n/14.4  
 ......\glue -5.4
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/14.4 b
@@ -969,6 +974,7 @@ Completed box being shipped out [3]
 ......\glue 7.5
 ......\TU/lmr/bx/n/12  
 ......\glue -4.5
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/12 b
@@ -1009,6 +1015,7 @@ Completed box being shipped out [3]
 ......\glue 7.5
 ......\TU/lmr/bx/n/12  
 ......\glue -4.5
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/12 b
@@ -1049,6 +1056,7 @@ Completed box being shipped out [3]
 ......\glue 7.5
 ......\TU/lmr/bx/n/12  
 ......\glue -4.5
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/12 b
@@ -1613,6 +1621,7 @@ Completed box being shipped out [4]
 ......\glue 9.0
 ......\TU/lmr/bx/n/14.4  
 ......\glue -5.4
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/14.4 c
@@ -1651,6 +1660,7 @@ Completed box being shipped out [4]
 ......\glue 7.5
 ......\TU/lmr/bx/n/12  
 ......\glue -4.5
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/12 c
@@ -1691,6 +1701,7 @@ Completed box being shipped out [4]
 ......\glue 7.5
 ......\TU/lmr/bx/n/12  
 ......\glue -4.5
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/12 c
@@ -1731,6 +1742,7 @@ Completed box being shipped out [4]
 ......\glue 7.5
 ......\TU/lmr/bx/n/12  
 ......\glue -4.5
+......\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/12 c
