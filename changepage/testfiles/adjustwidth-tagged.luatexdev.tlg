@@ -66,6 +66,7 @@ Completed box being shipped out [1]
 ....\glue(\spaceskip) 0.0 plus 3.88875 minus 2.5925
 ....\TU/lmr/bx/n/20.74  
 ....\glue -7.7775
+....\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/20.74 1
@@ -2635,6 +2636,7 @@ Completed box being shipped out [3]
 ....\glue(\spaceskip) 0.0 plus 3.88875 minus 2.5925
 ....\TU/lmr/bx/n/20.74  
 ....\glue -7.7775
+....\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/20.74 2
@@ -4259,6 +4261,7 @@ Completed box being shipped out [5]
 ....\glue(\spaceskip) 0.0 plus 3.88875 minus 2.5925
 ....\TU/lmr/bx/n/20.74  
 ....\glue -7.7775
+....\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/20.74 3
@@ -5899,6 +5902,7 @@ Completed box being shipped out [7]
 ....\glue(\spaceskip) 0.0 plus 3.88875 minus 2.5925
 ....\TU/lmr/bx/n/20.74  
 ....\glue -7.7775
+....\latelua0{}
 ....\pdfliteral page <lua data reference ...>
 ....\pdfliteral page <lua data reference ...>
 ....\TU/lmr/bx/n/20.74 4

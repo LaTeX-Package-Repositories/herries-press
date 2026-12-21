@@ -11,7 +11,7 @@ It is a functionally-equivalent replacement for the older chngpage package (whic
 VERSION
 --------
 
-2026-09-15 v2.0b
+2026-12-13 v2.0c
 
 TAGGING SUPPORT
 ---------------

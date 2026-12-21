@@ -7,9 +7,14 @@ CHANGE HISTORIES
 
 ### CHANGEPAGE
 
+version 2.0c (2026/12/13)
+
+- Allow package to be loaded with memoir
+- replace `\@ifmtarg` with `\IfBlankTF`
+
 version 2.0b (2026/09/15)
 
-- corrected file name chgnpage.sty to chngpage.sty
+- Corrected file name chgnpage.sty to chngpage.sty
 
 version 2.0a (2026/09/14)
 
@@ -28,13 +33,18 @@ version 1.0b (2009/09/02)
 
 version 1.0a (2008/08/15)
 
-- Fixed typo (a missing `p', courtesy Will Robertson)
+- Fixed typo (a missing `p`, courtesy Will Robertson)
 
 version 1.0 (2008/03/22)
 
 - First public release
 
 ### CHNGPAGE
+
+version 1.2c (2026/12/13)
+
+- Add warning that the package is obsolete and should be replaced with changepage
+- Replace with changepage if tagging is enabled
 
 version 1.2b (2009/10/20)
 
@@ -46,28 +56,28 @@ version 1.2a (2009/09/02)
 
 version 1.2 (2003/08/10)
 
-- Fixed \checkoddpage to handle page numbers other than arabic
-- Eliminated special \checkoddpage code for hyperref
+- Fixed `\checkoddpage` to handle page numbers other than arabic
+- Eliminated special `\checkoddpage` code for hyperref
 
 version 1.1c (2001/02/24)
 
 - Fixed problem when used with the calc package
-  (can't do \setcounter{cp@tempcnt}{\cp@pageref{....}}
+  (can't do `\setcounter{cp@tempcnt}{\cp@pageref{....}}`)
 - Fixed problem when used with the hyperef package
-  (hyperref adds new arguments to \newlabel in the *.aux file)
+  (hyperref adds new arguments to \newlabel in the .aux file)
 
 version 1.1b (2001/01/31)
 
-- Added strict option for robust adjustwidth; checks odd/even
+- Added strict option for robust `adjustwidth`; checks odd/even
   pages via labels instead of by the page counter.
 
 version 1.1a (2001/01/18)
 
-- Added missing {} in last 4 arguments of \changepage
+- Added missing `{}` in last 4 arguments of `\changepage`
 
 version 1.1 (2000/07/22)
 
 - Empty arguments made available
-- Added adjustwidth environment
+- Added `adjustwidth` environment
 
 
