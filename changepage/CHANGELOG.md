@@ -64,7 +64,7 @@ version 1.1c (2001/02/24)
 - Fixed problem when used with the calc package
   (can't do `\setcounter{cp@tempcnt}{\cp@pageref{....}}`)
 - Fixed problem when used with the hyperef package
-  (hyperref adds new arguments to \newlabel in the .aux file)
+  (hyperref adds new arguments to `\newlabel` in the .aux file)
 
 version 1.1b (2001/01/31)
 
