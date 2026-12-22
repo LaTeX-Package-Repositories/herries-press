@@ -10,7 +10,7 @@
   Patch to improve behaviour with commands like `\section` that use
   `\addvspace`. See [this thread][ctt] on comp.text.tex.
 
-[ctt]: http://groups.google.com/group/comp.text.tex/browse_frm/thread/8d849a1e0be2120e
+[ctt]: https://groups.google.com/g/comp.text.tex/c/jYSaHgviEg4
 
 * v1.3b (2009/09/03):
   New maintainer (Will Robertson)

@@ -91,7 +91,7 @@ layman.pdf      (User Manual in PDF)
 - Move layouts.sty to a location where LaTeX will find it
   (typically in a local texmf tree at /tex/latex/layouts)
   and refresh the file database. See the FAQ on CTAN at
-  /help/uk-tex-faq or http://www.tex.ac.uk/faq for more
+  /help/uk-tex-faq or https://texfaq.org/ for more
   information on this.
 
     To process the user manual:
