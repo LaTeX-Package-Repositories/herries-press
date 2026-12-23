@@ -18,23 +18,9 @@
 \def\cftpartafterpnum{\cftparfillskip}
 \def\cftsecleader{}
 \def\cftsecafterpnum{\cftparfillskip}
-%
-\DeclareRobustCommand\pkg{\textsf}
+
 \def\pkgopt#1{\texttt{[#1]}}
 \newcommand\chng[1]{\marginpar{\footnotesize\raggedright\textsf{#1}}}
-
-% copied from ltxdoc
-\providecommand\marg[1]{%
-  {\ttfamily\char`\{}\meta{#1}{\ttfamily\char`\}}}
-\providecommand\oarg[1]{%
-  {\ttfamily[}\meta{#1}{\ttfamily]}}
-\providecommand\parg[1]{%
-  {\ttfamily(}\meta{#1}{\ttfamily)}}
-\makeatletter
-\def\cmd#1{\texttt{\char`\\\expandafter\cmd@to@cs\string#1}}
-\def\cmd@to@cs#1#2{\char\number`#2\relax}
-\makeatother
-
 
 \def\PDF{\textsc{pdf}}
 \def\PS{\textsc{ps}}
@@ -43,13 +29,13 @@
 
 \usepackage{amsmath,multicol}
 
-\def\chngpagev{v1.2b}
+\def\chngpagev{v1.2c}
 
 \usepackage{changepage}
 \usepackage{microtype}
 \usepackage{fontspec}
 \setmainfont{texgyrepagella}
-\usepackage{lua-unicode-math}
+\usepackage{lum-pagella}
 \linespread{1.1}
 \frenchspacing
 \MakeShortVerb|
@@ -198,8 +184,8 @@
 %  Sometimes, because of the asynchronous nature of the TeX output
 %  routine, the margin switching may be incorrect (like |\marginpar| sometimes)
 %  near the top of a page. This can be corrected by using the package
-%  option `strict' (i.e., |\usepackage[strict]{chngpage}|), which causes
-%  adjustwidth to use the |\checkoddpage| command (see below).
+%  option `strict' (i.e., |\usepackage[strict]{changepage}|), which causes
+%  |adjustwidth| to use the |\checkoddpage| command (see below).
 %
 %  The strict option uses a label that is issued at the begin of environment. If
 %  the environment begin just at a page break the label can be issued at the wrong place
@@ -207,7 +193,7 @@
 %  see below section \ref{sec:tagging} about tagging support.
 %
 %  A disadvantage of the strict option is that the package generates
-%  a new label for each adjustwidth environment, and \TeX\ may run out
+%  a new label for each |adjustwidth| environment, and \TeX\ may run out
 %  of space if there are an excessive number of labels in the document
 %  (but nowadays this shouldn't be a problem anymore).
 %
@@ -227,6 +213,7 @@
 %  by careful hand tuning on two column pages.
 %
 %  \section{Tagging support}
+%  \label{sec:tagging}
 %
 %  The original |adjustwidth| environment is implemented as a list.
 %  If \cs{DocumentMetadata}
@@ -325,17 +312,9 @@
 %    \begin{macrocode}
 %<*package>
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{changepage}[2026-09-15 v2.0b check page and change page layout]
+\ProvidesPackage{changepage}[2026-12-13 v2.0c check page and change page layout]
 
 %    \end{macrocode}
-% Don't use this with memoir
-% \begin{macro}[no-user-doc]{\cp@whoopsusingmemoir}
-%    \begin{macrocode}
-\newcommand*{\cp@whoopsusingmemoir}{}
-\@ifclassloaded{memoir}{\def\cp@whoopsusingmemoir{\endinput}}
-\cp@whoopsusingmemoir
-%    \end{macrocode}
-% \end{macro}
 % New \verb|\if| for the strict option
 %    \begin{macrocode}
 \newif\ifstrictpagecheck
@@ -404,7 +383,7 @@
   \fi}
 %    \end{macrocode}
 % \end{macro}
-% \begin{macro}{\cp@checkoddpage@nextpar}
+% \begin{macro}[int]{\cp@checkoddpage@nextpar}
 % A variant that delays the label until the next par.
 % \changes{2.0a}{2026-09-14}{Variant of check that delays to the next par}
 %    \begin{macrocode}
@@ -424,14 +403,6 @@
 %
 % \subsection{Layout changes}
 %
-% Copy of some of the code from the ifmtarg package to save requiring ifmtarg:
-%    \begin{macrocode}
-\begingroup
-\catcode`\Q=3
-\long\gdef\@ifmtarg#1{\@xifmtarg#1QQ\@secondoftwo\@firstoftwo\@nil}
-\long\gdef\@xifmtarg#1#2Q#3#4#5\@nil{#4}
-\endgroup
-%    \end{macrocode}
 % Set the page output parameters
 %    \begin{macrocode}
 \DeclareRobustCommand{\ch@ngetext}{%
@@ -448,11 +419,11 @@
 % \begin{macro}{\changetext}
 %    \begin{macrocode}
 \DeclareRobustCommand{\changetext}[5]{%
-  \@ifmtarg{#1}{}{\addtolength{\textheight}{#1}}%
-  \@ifmtarg{#2}{}{\addtolength{\textwidth}{#2}}%
-  \@ifmtarg{#3}{}{\addtolength{\evensidemargin}{#3}}%
-  \@ifmtarg{#4}{}{\addtolength{\oddsidemargin}{#4}}%
-  \@ifmtarg{#5}{}{\addtolength{\columnsep}{#5}}%
+  \IfBlankTF{#1}{}{\addtolength{\textheight}{#1}}%
+  \IfBlankTF{#2}{}{\addtolength{\textwidth}{#2}}%
+  \IfBlankTF{#3}{}{\addtolength{\evensidemargin}{#3}}%
+  \IfBlankTF{#4}{}{\addtolength{\oddsidemargin}{#4}}%
+  \IfBlankTF{#5}{}{\addtolength{\columnsep}{#5}}%
   \ch@ngetext}
 %    \end{macrocode}
 % \end{macro}
@@ -460,16 +431,16 @@
 % \begin{macro}{\changepage}
 %    \begin{macrocode}
 \DeclareRobustCommand{\changepage}[9]{%
-  \@ifmtarg{#1}{}{\addtolength{\textheight}{#1}}%
-  \@ifmtarg{#2}{}{\addtolength{\textwidth}{#2}}%
-  \@ifmtarg{#3}{}{\addtolength{\evensidemargin}{#3}}%
-  \@ifmtarg{#4}{}{\addtolength{\oddsidemargin}{#4}}%
-  \@ifmtarg{#5}{}{\addtolength{\columnsep}{#5}}%
+  \IfBlankTF{#1}{}{\addtolength{\textheight}{#1}}%
+  \IfBlankTF{#2}{}{\addtolength{\textwidth}{#2}}%
+  \IfBlankTF{#3}{}{\addtolength{\evensidemargin}{#3}}%
+  \IfBlankTF{#4}{}{\addtolength{\oddsidemargin}{#4}}%
+  \IfBlankTF{#5}{}{\addtolength{\columnsep}{#5}}%
   \ch@ngetext%
-  \@ifmtarg{#6}{}{\addtolength{\topmargin}{#6}}%
-  \@ifmtarg{#7}{}{\addtolength{\headheight}{#7}}%
-  \@ifmtarg{#8}{}{\addtolength{\headsep}{#8}}%
-  \@ifmtarg{#9}{}{\addtolength{\footskip}{#9}}}
+  \IfBlankTF{#6}{}{\addtolength{\topmargin}{#6}}%
+  \IfBlankTF{#7}{}{\addtolength{\headheight}{#7}}%
+  \IfBlankTF{#8}{}{\addtolength{\headsep}{#8}}%
+  \IfBlankTF{#9}{}{\addtolength{\footskip}{#9}}}
 %    \end{macrocode}
 % \end{macro}
 % \begin{environment}{adjustwidth,adjustwidth*}
@@ -479,9 +450,9 @@
     \topsep\z@%
     \listparindent\parindent%
     \parsep\parskip%
-    \@ifmtarg{#1}{\setlength{\leftmargin}{\z@}}%
+    \IfBlankTF{#1}{\setlength{\leftmargin}{\z@}}%
                  {\setlength{\leftmargin}{#1}}%
-    \@ifmtarg{#2}{\setlength{\rightmargin}{\z@}}%
+    \IfBlankTF{#2}{\setlength{\rightmargin}{\z@}}%
                  {\setlength{\rightmargin}{#2}}%
     }
     \item[]}{\end{list}}
@@ -493,14 +464,14 @@
     \parsep\parskip%
     \checkoddpage
     \ifoddpage%     odd numbered page
-      \@ifmtarg{#1}{\setlength{\leftmargin}{\z@}}%
+      \IfBlankTF{#1}{\setlength{\leftmargin}{\z@}}%
                    {\setlength{\leftmargin}{#1}}%
-      \@ifmtarg{#2}{\setlength{\rightmargin}{\z@}}%
+      \IfBlankTF{#2}{\setlength{\rightmargin}{\z@}}%
                    {\setlength{\rightmargin}{#2}}%
     \else%          even numbered page
-      \@ifmtarg{#2}{\setlength{\leftmargin}{\z@}}%
+      \IfBlankTF{#2}{\setlength{\leftmargin}{\z@}}%
                    {\setlength{\leftmargin}{#2}}%
-      \@ifmtarg{#1}{\setlength{\rightmargin}{\z@}}%
+      \IfBlankTF{#1}{\setlength{\rightmargin}{\z@}}%
                    {\setlength{\rightmargin}{#1}}%
     \fi}
     \item[]}{\end{list}}
@@ -538,7 +509,7 @@
         }
         {\end{displayblock}\par}
     }
- }
+ }{}
 %</package>
 %    \end{macrocode}
 % \end{environment}
@@ -555,8 +526,19 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{chngpage}[2009/10/20 v1.2b change page layout]
+\ProvidesPackage{chngpage}[2026/12/13 v1.2c change page layout]
 
+\IfDocumentMetadataTF
+  {\PackageWarning{chngpage}{%
+    The chngpage package is obsolete.\MessageBreak
+    Replacing with changepage for tagging compatibility}%
+    \RequirePackage{changepage}%
+    \endinput
+  }
+  {\PackageWarning{chngpage}{%
+    The chngpage package is obsolete.\MessageBreak
+    Use the changepage package instead}%
+  }
 %% Note: internal package commands all include the string |cp@|.
 %% New \cs{if} for the strict option.
 \newif\ifcpstrict
@@ -653,7 +635,6 @@
   \@ifmtarg{#8}{}{\addtolength{\headsep}{#8}}%
   \@ifmtarg{#9}{}{\addtolength{\footskip}{#9}}%
 }
-
 
 \newenvironment{adjustwidth}[3][\@empty]{%
   \begin{list}{}{%
