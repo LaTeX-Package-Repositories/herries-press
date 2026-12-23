@@ -1,0 +1,1121 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+(bicaptions.lof
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line ....
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line ....
+)
+\tf@lof=\write...
+Completed box being shipped out [1]
+\vbox(633.0+0.0)x407.0
+.\hbox(0.0+0.0)x0.0
+.\vbox(0.0+0.0)x0.0, glue set - 14.99626fil
+..\kern 0.0
+..\kern 16.0
+..\kern -1.00374
+..\hbox(0.0+0.0)x0.0, glue set - 60.99626fil
+...\kern 0.0
+...\kern 62.0
+...\kern -1.00374
+...\pdfdest name{page.1} xyz
+...\penalty 10000
+...\glue 0.0 plus 1.0fil minus 1.0fil
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\lineskip) 0.0
+.\vbox(633.0+0.0)x407.0
+..\glue 16.0
+..\vbox(617.0+0.0)x345.0, shifted 62.0
+...\vbox(12.0+0.0)x345.0, glue set 12.0fil
+....\glue 0.0 plus 1.0fil
+....\hbox(0.0+0.0)x345.0
+.....\hbox(0.0+0.0)x345.0
+...\glue 25.0
+...\glue(\lineskip) 0.0
+...\vbox(550.0+0.0)x345.0, glue set 191.4657fil
+....\vbox(42.88889+0.0)x345.0
+.....\vbox(42.88889+0.0)x345.0
+......\hbox(6.94444+1.94444)x345.0, glue set 134.86102fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 b
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 t
+.......\kern-0.27779
+.......\OT1/cmr/m/n/10 w
+.......\kern-0.27779
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\kern-0.27779
+.......\OT1/cmr/m/n/10 u
+.......\OT1/cmr/m/n/10 m
+.......\OT1/cmr/m/n/10 c
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 p
+.......\OT1/cmr/m/n/10 t
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {1}{\ignorespaces Short}}{\thepage }{figure.1}\protected@file@percent }}
+......\glue 10.0
+......\glue(\parskip) 0.0
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 3.22224
+......\hbox(6.83331+1.94444)x345.0, glue set 139.70827fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 F
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 u
+.......\OT1/cmr/m/n/10 r
+.......\OT1/cmr/m/n/10 e
+.......\penalty 10000
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 1
+.......\OT1/cmr/m/n/10 :
+.......\glue 4.44444 plus 3.33331 minus 0.55556
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0, shifted -12.0
+.........\pdfdest name{figure.1} xyz
+.........\penalty 10000
+.......\OT1/cmr/m/n/10 L
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 g
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\glue 0.0
+......\write1{\newlabel{fig:a}{{1}{\thepage }{Short}{figure.1}{}}}
+......\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {1}{\ignorespaces  Kurz}}{\thepage }{figure.1.bitwonumcap}\protected@file@percent }}
+......\glue 0.0
+......\glue(\parskip) 0.0
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 3.11111
+......\hbox(6.94444+1.94444)x345.0, glue set 144.72215fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 B
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 l
+.......\OT1/cmr/m/n/10 d
+.......\penalty 10000
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 1
+.......\OT1/cmr/m/n/10 :
+.......\glue 4.44444 plus 3.33331 minus 0.55556
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0, shifted -12.0
+.........\pdfdest name{figure.1.bitwonumcap} xyz
+.........\penalty 10000
+.......\OT1/cmr/m/n/10 L
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 g
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\glue 0.0
+......\write1{\newlabel{fig:g}{{1}{\thepage }{Kurz}{figure.1.bitwonumcap}{}}}
+......\glue 0.0
+....\glue 12.0 plus 2.0 minus 2.0
+....\vbox(42.88889+0.0)x345.0
+.....\vbox(42.88889+0.0)x345.0
+......\hbox(6.94444+1.94444)x345.0, glue set 141.24994fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 b
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 c
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\kern-0.27779
+.......\OT1/cmr/m/n/10 t
+.......\OT1/cmr/m/n/10 c
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 p
+.......\OT1/cmr/m/n/10 t
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0, shifted -12.0
+.........\pdfdest name{figure.1.cont.1} xyz
+.........\penalty 10000
+.......\kern 0.0
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\glue 10.0
+......\glue(\parskip) 0.0
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 3.22224
+......\hbox(6.83331+1.94444)x345.0, glue set 127.34714fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 F
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 u
+.......\OT1/cmr/m/n/10 r
+.......\OT1/cmr/m/n/10 e
+.......\penalty 10000
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 1
+.......\OT1/cmr/m/n/10 :
+.......\glue 4.44444 plus 3.33331 minus 0.55556
+.......\OT1/cmr/m/n/10 L
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 ,
+.......\glue 3.33333 plus 2.08331 minus 0.88889
+.......\OT1/cmr/m/n/10 c
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\kern-0.27779
+.......\OT1/cmr/m/n/10 t
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\glue 0.0
+......\write1{\newlabel{fig:b}{{1}{\thepage }{Long, cont}{figure.1.cont.1}{}}}
+......\pdfdest name{figure.1.cont.2} xyz
+......\penalty 10000
+......\glue 0.0
+......\glue(\parskip) 0.0
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 3.11111
+......\hbox(6.94444+1.94444)x345.0, glue set 132.36102fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 B
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 l
+.......\OT1/cmr/m/n/10 d
+.......\penalty 10000
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 1
+.......\OT1/cmr/m/n/10 :
+.......\glue 4.44444 plus 3.33331 minus 0.55556
+.......\OT1/cmr/m/n/10 L
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 ,
+.......\glue 3.33333 plus 2.08331 minus 0.88889
+.......\OT1/cmr/m/n/10 c
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\kern-0.27779
+.......\OT1/cmr/m/n/10 t
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\glue 0.0
+......\write1{\newlabel{fig:g2}{{1}{\thepage }{Lang, cont}{figure.1.cont.2}{}}}
+......\glue 0.0
+....\glue 12.0 plus 2.0 minus 2.0
+....\glue -12.0 plus -2.0 minus -2.0
+....\glue 20.0 plus 2.0 minus 4.0
+....\write-{}
+....\pdfdest name{Doc-Start} xyz
+....\glue(\topskip) 0.00002
+....\hbox(9.99998+2.79999)x345.0, glue set 242.04509fil
+.....\hbox(0.0+0.0)x0.0
+......\glue 0.0
+.....\hbox(0.0+0.0)x0.0
+......\kern 0.0
+......\penalty 10000
+......\hbox(0.0+0.0)x0.0
+.......\hbox(0.0+0.0)x0.0, shifted -18.0
+........\pdfdest name{section*.1} xyz
+........\penalty 10000
+......\glue 0.0 plus 1.0fil minus 1.0fil
+.....\OT1/cmr/bx/n/14.4 L
+.....\OT1/cmr/bx/n/14.4 i
+.....\OT1/cmr/bx/n/14.4 s
+.....\OT1/cmr/bx/n/14.4 t
+.....\glue 5.4 plus 2.7 minus 1.79999
+.....\OT1/cmr/bx/n/14.4 o
+.....\OT1/cmr/bx/n/14.4 f
+.....\glue 5.4 plus 2.7 minus 1.79999
+.....\OT1/cmr/bx/n/14.4 F
+.....\OT1/cmr/bx/n/14.4 i
+.....\OT1/cmr/bx/n/14.4 g
+.....\OT1/cmr/bx/n/14.4 u
+.....\OT1/cmr/bx/n/14.4 r
+.....\OT1/cmr/bx/n/14.4 e
+.....\OT1/cmr/bx/n/14.4 s
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\penalty 10000
+....\glue 9.90276 plus 0.86108
+....\glue 0.0 plus 0.2
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 2.25557
+....\hbox(6.94444+0.0)x345.0, glue set 267.58315fill
+.....\glue(\leftskip) 38.00008
+.....\hbox(0.0+0.0)x15.00002
+.....\hbox(0.0+0.0)x0.0
+.....\penalty 10000
+.....\glue -38.00008
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1}
+.....\hbox(6.44444+0.0)x23.00006, glue set 18.00005fil
+......\OT1/cmr/m/n/10 1
+......\glue 0.0 plus 1.0fil
+.....\OT1/cmr/m/n/10 S
+.....\OT1/cmr/m/n/10 h
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 t
+.....\pdfendlink
+.....\penalty 10000
+.....\leaders 0.0 plus 1.0fill
+......\hbox(1.05554+0.0)x7.77766
+.......\mathon
+.......\kern 2.49994
+.......\hbox(1.05554+0.0)x2.77779
+........\OT1/cmr/m/n/10 .
+.......\kern 2.49994
+.......\mathoff
+.....\penalty 10000
+.....\hbox(6.44444+0.0)x15.50005, glue set 10.50003fil
+......\glue 0.0 plus 1.0fil
+......\OT1/cmr/m/n/10 1
+......\kern -1.0
+......\kern 1.0
+.....\penalty 10000
+.....\glue(\parfillskip) -25.50006
+.....\glue(\rightskip) 25.50006
+....\glue 0.0 plus 0.2
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 5.16669
+....\hbox(6.83331+0.0)x345.0, glue set 269.80539fill
+.....\glue(\leftskip) 38.00008
+.....\hbox(0.0+0.0)x15.00002
+.....\hbox(0.0+0.0)x0.0
+.....\penalty 10000
+.....\glue -38.00008
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1.bitwonumcap}
+.....\hbox(6.44444+0.0)x23.00006, glue set 18.00005fil
+......\OT1/cmr/m/n/10 1
+......\glue 0.0 plus 1.0fil
+.....\OT1/cmr/m/n/10 K
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 z
+.....\pdfendlink
+.....\penalty 10000
+.....\leaders 0.0 plus 1.0fill
+......\hbox(1.05554+0.0)x7.77766
+.......\mathon
+.......\kern 2.49994
+.......\hbox(1.05554+0.0)x2.77779
+........\OT1/cmr/m/n/10 .
+.......\kern 2.49994
+.......\mathoff
+.....\penalty 10000
+.....\hbox(6.44444+0.0)x15.50005, glue set 10.50003fil
+......\glue 0.0 plus 1.0fil
+......\OT1/cmr/m/n/10 1
+......\kern -1.0
+......\kern 1.0
+.....\penalty 10000
+.....\glue(\parfillskip) -25.50006
+.....\glue(\rightskip) 25.50006
+....\glue 0.0 plus 0.2
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 5.05556
+....\hbox(6.94444+1.94444)x345.0, glue set 233.94418fill
+.....\glue(\leftskip) 38.00008
+.....\hbox(0.0+0.0)x15.00002
+.....\hbox(0.0+0.0)x0.0
+.....\penalty 10000
+.....\glue -38.00008
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.2}
+.....\hbox(6.44444+0.0)x23.00006, glue set 18.00005fil
+......\OT1/cmr/m/n/10 2
+......\glue 0.0 plus 1.0fil
+.....\OT1/cmr/m/n/10 L
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 E
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 l
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 s
+.....\OT1/cmr/m/n/10 h
+.....\pdfendlink
+.....\penalty 10000
+.....\leaders 0.0 plus 1.0fill
+......\hbox(1.05554+0.0)x7.77766
+.......\mathon
+.......\kern 2.49994
+.......\hbox(1.05554+0.0)x2.77779
+........\OT1/cmr/m/n/10 .
+.......\kern 2.49994
+.......\mathoff
+.....\penalty 10000
+.....\hbox(6.44444+0.0)x15.50005, glue set 10.50003fil
+......\glue 0.0 plus 1.0fil
+......\OT1/cmr/m/n/10 1
+......\kern -1.0
+......\kern 1.0
+.....\penalty 10000
+.....\glue(\parfillskip) -25.50006
+.....\glue(\rightskip) 25.50006
+....\glue 0.0 plus 0.2
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.11111
+....\hbox(6.94444+1.94444)x345.0, glue set 231.16644fill
+.....\glue(\leftskip) 38.00008
+.....\hbox(0.0+0.0)x15.00002
+.....\hbox(0.0+0.0)x0.0
+.....\penalty 10000
+.....\glue -38.00008
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.2.cont.3}
+.....\hbox(0.0+0.0)x23.00006, glue set 23.00006fil
+......\glue 0.0 plus 1.0fil
+.....\OT1/cmr/m/n/10 L
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 D
+.....\OT1/cmr/m/n/10 e
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 t
+.....\OT1/cmr/m/n/10 s
+.....\OT1/cmr/m/n/10 c
+.....\kern-0.27779
+.....\OT1/cmr/m/n/10 h
+.....\pdfendlink
+.....\penalty 10000
+.....\leaders 0.0 plus 1.0fill
+......\hbox(1.05554+0.0)x7.77766
+.......\mathon
+.......\kern 2.49994
+.......\hbox(1.05554+0.0)x2.77779
+........\OT1/cmr/m/n/10 .
+.......\kern 2.49994
+.......\mathoff
+.....\penalty 10000
+.....\hbox(6.44444+0.0)x15.50005, glue set 10.50003fil
+......\glue 0.0 plus 1.0fil
+......\OT1/cmr/m/n/10 1
+......\kern -1.0
+......\kern 1.0
+.....\penalty 10000
+.....\glue(\parfillskip) -25.50006
+.....\glue(\rightskip) 25.50006
+....\glue 0.0 plus 0.2
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.22224
+....\hbox(6.83331+1.94444)x345.0, glue set 240.24974fill
+.....\glue(\leftskip) 38.00008
+.....\hbox(0.0+0.0)x15.00002
+.....\hbox(0.0+0.0)x0.0
+.....\penalty 10000
+.....\glue -38.00008
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.3}
+.....\hbox(6.44444+0.0)x23.00006, glue set 18.00005fil
+......\OT1/cmr/m/n/10 3
+......\glue 0.0 plus 1.0fil
+.....\OT1/cmr/m/n/10 L
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 n
+.....\pdfendlink
+.....\penalty 10000
+.....\leaders 0.0 plus 1.0fill
+......\hbox(1.05554+0.0)x7.77766
+.......\mathon
+.......\kern 2.49994
+.......\hbox(1.05554+0.0)x2.77779
+........\OT1/cmr/m/n/10 .
+.......\kern 2.49994
+.......\mathoff
+.....\penalty 10000
+.....\hbox(6.44444+0.0)x15.50005, glue set 10.50003fil
+......\glue 0.0 plus 1.0fil
+......\OT1/cmr/m/n/10 2
+......\kern -1.0
+......\kern 1.0
+.....\penalty 10000
+.....\glue(\parfillskip) -25.50006
+.....\glue(\rightskip) 25.50006
+....\penalty 0
+....\penalty 10000
+....\penalty 0
+....\penalty 10000
+....\penalty 0
+....\penalty 10000
+....\penalty 0
+....\penalty 10000
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.11111
+....\hbox(6.94444+1.94444)x345.0, glue set 195.99971fil
+.....\hbox(0.0+0.0)x15.0
+.....\OT1/cmr/m/n/10 E
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 l
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 s
+.....\OT1/cmr/m/n/10 h
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 1
+.....\OT1/cmr/m/n/10 :
+.....\glue 4.44444 plus 3.33331 minus 0.55556
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1}
+.....\OT1/cmr/m/n/10 F
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 e
+.....\penalty 10000
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 1
+.....\hbox(0.0+0.0)x0.0
+.....\pdfendlink
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 d
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1}
+.....\OT1/cmr/m/n/10 S
+.....\OT1/cmr/m/n/10 h
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 t
+.....\pdfendlink
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.11111
+....\hbox(6.94444+1.94444)x345.0, glue set 195.54141fil
+.....\hbox(0.0+0.0)x15.0
+.....\OT1/cmr/m/n/10 G
+.....\OT1/cmr/m/n/10 e
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 m
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 1
+.....\OT1/cmr/m/n/10 :
+.....\glue 4.44444 plus 3.33331 minus 0.55556
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1.bitwonumcap}
+.....\OT1/cmr/m/n/10 F
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 e
+.....\penalty 10000
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 1
+.....\hbox(0.0+0.0)x0.0
+.....\pdfendlink
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 d
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1.bitwonumcap}
+.....\OT1/cmr/m/n/10 K
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 z
+.....\pdfendlink
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.11111
+....\hbox(6.94444+1.94444)x345.0, glue set 159.77744fil
+.....\hbox(0.0+0.0)x15.0
+.....\OT1/cmr/m/n/10 E
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 l
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 s
+.....\OT1/cmr/m/n/10 h
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 c
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 n
+.....\kern-0.27779
+.....\OT1/cmr/m/n/10 t
+.....\OT1/cmr/m/n/10 :
+.....\glue 4.44444 plus 3.33331 minus 0.55556
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1.cont.1}
+.....\OT1/cmr/m/n/10 F
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 e
+.....\penalty 10000
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 1
+.....\hbox(0.0+0.0)x0.0
+.....\pdfendlink
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 d
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1.cont.1}
+.....\OT1/cmr/m/n/10 L
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 c
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 n
+.....\kern-0.27779
+.....\OT1/cmr/m/n/10 t
+.....\pdfendlink
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.11111
+....\hbox(6.94444+1.94444)x345.0, glue set 157.0969fil
+.....\hbox(0.0+0.0)x15.0
+.....\OT1/cmr/m/n/10 G
+.....\OT1/cmr/m/n/10 e
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 m
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 c
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 n
+.....\kern-0.27779
+.....\OT1/cmr/m/n/10 t
+.....\OT1/cmr/m/n/10 :
+.....\glue 4.44444 plus 3.33331 minus 0.55556
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1.cont.2}
+.....\OT1/cmr/m/n/10 F
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 e
+.....\penalty 10000
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 1
+.....\hbox(0.0+0.0)x0.0
+.....\pdfendlink
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 d
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.1.cont.2}
+.....\OT1/cmr/m/n/10 L
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 c
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 n
+.....\kern-0.27779
+.....\OT1/cmr/m/n/10 t
+.....\pdfendlink
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.11111
+....\hbox(6.94444+1.94444)x345.0, glue set 162.36075fil
+.....\hbox(0.0+0.0)x15.0
+.....\OT1/cmr/m/n/10 E
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 l
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 s
+.....\OT1/cmr/m/n/10 h
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 2
+.....\OT1/cmr/m/n/10 :
+.....\glue 4.44444 plus 3.33331 minus 0.55556
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.2}
+.....\OT1/cmr/m/n/10 F
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 e
+.....\penalty 10000
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 2
+.....\hbox(0.0+0.0)x0.0
+.....\pdfendlink
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 d
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.2}
+.....\OT1/cmr/m/n/10 L
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 E
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 l
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 s
+.....\OT1/cmr/m/n/10 h
+.....\pdfendlink
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.11111
+....\hbox(6.94444+1.94444)x345.0, glue set 156.90247fil
+.....\hbox(0.0+0.0)x15.0
+.....\OT1/cmr/m/n/10 G
+.....\OT1/cmr/m/n/10 e
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 m
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 2
+.....\OT1/cmr/m/n/10 :
+.....\glue 4.44444 plus 3.33331 minus 0.55556
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.2.cont.3}
+.....\OT1/cmr/m/n/10 F
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 e
+.....\penalty 10000
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 2
+.....\hbox(0.0+0.0)x0.0
+.....\pdfendlink
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 d
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.2.cont.3}
+.....\OT1/cmr/m/n/10 L
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 D
+.....\OT1/cmr/m/n/10 e
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 t
+.....\OT1/cmr/m/n/10 s
+.....\OT1/cmr/m/n/10 c
+.....\kern-0.27779
+.....\OT1/cmr/m/n/10 h
+.....\pdfendlink
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.11111
+....\hbox(6.94444+1.94444)x345.0, glue set 168.6663fil
+.....\hbox(0.0+0.0)x15.0
+.....\OT1/cmr/m/n/10 E
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 l
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 s
+.....\OT1/cmr/m/n/10 h
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 3
+.....\OT1/cmr/m/n/10 :
+.....\glue 4.44444 plus 3.33331 minus 0.55556
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.3}
+.....\OT1/cmr/m/n/10 F
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 e
+.....\penalty 10000
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 3
+.....\hbox(0.0+0.0)x0.0
+.....\pdfendlink
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 d
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.3}
+.....\OT1/cmr/m/n/10 L
+.....\OT1/cmr/m/n/10 o
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 n
+.....\pdfendlink
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue(\parskip) 0.0 plus 1.0
+....\glue(\parskip) 0.0
+....\glue(\baselineskip) 3.11111
+....\hbox(6.94444+1.94444)x345.0, glue set 160.95802fil
+.....\hbox(0.0+0.0)x15.0
+.....\OT1/cmr/m/n/10 G
+.....\OT1/cmr/m/n/10 e
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 m
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 3
+.....\OT1/cmr/m/n/10 :
+.....\glue 4.44444 plus 3.33331 minus 0.55556
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.3.cont.4}
+.....\OT1/cmr/m/n/10 F
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 u
+.....\OT1/cmr/m/n/10 r
+.....\OT1/cmr/m/n/10 e
+.....\penalty 10000
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 3
+.....\hbox(0.0+0.0)x0.0
+.....\pdfendlink
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 d
+.....\glue 3.33333 plus 1.66666 minus 1.11111
+.....\pdfstartlink(*+*)x* attr{/Border[0 0 1]/H/I/C[1 0 0]} action goto name{figure.3.cont.4}
+.....\OT1/cmr/m/n/10 L
+.....\OT1/cmr/m/n/10 a
+.....\OT1/cmr/m/n/10 n
+.....\OT1/cmr/m/n/10 g
+.....\OT1/cmr/m/n/10 ,
+.....\glue 3.33333 plus 2.08331 minus 0.88889
+.....\OT1/cmr/m/n/10 w
+.....\OT1/cmr/m/n/10 i
+.....\OT1/cmr/m/n/10 e
+.....\OT1/cmr/m/n/10 d
+.....\OT1/cmr/m/n/10 e
+.....\OT1/cmr/m/n/10 r
+.....\pdfendlink
+.....\penalty 10000
+.....\glue(\parfillskip) 0.0 plus 1.0fil
+.....\glue(\rightskip) 0.0
+....\glue 0.0 plus 1.0fil
+....\glue 20.0 plus 2.0 minus 4.0
+....\vbox(42.88889+0.0)x345.0
+.....\vbox(42.88889+0.0)x345.0
+......\hbox(6.94444+1.94444)x345.0, glue set 135.1388fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 b
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 e
+.......\OT1/cmr/m/n/10 n
+.......\kern-0.27779
+.......\OT1/cmr/m/n/10 u
+.......\OT1/cmr/m/n/10 m
+.......\OT1/cmr/m/n/10 c
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 p
+.......\OT1/cmr/m/n/10 t
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {2}{\ignorespaces Long English}}{\thepage }{figure.2}\protected@file@percent }}
+......\glue 10.0
+......\glue(\parskip) 0.0
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 3.11111
+......\hbox(6.94444+1.94444)x345.0, glue set 121.83322fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 F
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 u
+.......\OT1/cmr/m/n/10 r
+.......\OT1/cmr/m/n/10 e
+.......\penalty 10000
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 2
+.......\OT1/cmr/m/n/10 :
+.......\glue 4.44444 plus 3.33331 minus 0.55556
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0, shifted -12.0
+.........\pdfdest name{figure.2} xyz
+.........\penalty 10000
+.......\OT1/cmr/m/n/10 L
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 g
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 E
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 l
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 s
+.......\OT1/cmr/m/n/10 h
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\glue 0.0
+......\write1{\newlabel{fig:c}{{2}{\thepage }{Long English}{figure.2}{}}}
+......\pdfdest name{figure.2.cont.3} xyz
+......\penalty 10000
+......\glue 0.0
+......\glue(\parskip) 0.0
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 3.11111
+......\hbox(6.94444+1.94444)x345.0, glue set 125.45825fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 B
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 l
+.......\OT1/cmr/m/n/10 d
+.......\penalty 10000
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 2
+.......\OT1/cmr/m/n/10 :
+.......\glue 4.44444 plus 3.33331 minus 0.55556
+.......\OT1/cmr/m/n/10 L
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 g
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 D
+.......\OT1/cmr/m/n/10 e
+.......\OT1/cmr/m/n/10 u
+.......\OT1/cmr/m/n/10 t
+.......\OT1/cmr/m/n/10 s
+.......\OT1/cmr/m/n/10 c
+.......\kern-0.27779
+.......\OT1/cmr/m/n/10 h
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\glue 0.0
+......\write1{\newlabel{fig:g3}{{2}{\thepage }{Lang Deutsch}{figure.2.cont.3}{}}}
+......\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {}{\ignorespaces Lang Deutsch}}{\thepage }{figure.2.cont.3}\protected@file@percent }}
+......\glue 0.0
+....\glue 12.0 plus 2.0 minus 2.0
+....\glue -12.0 plus -2.0 minus -2.0
+....\glue 0.0
+....\glue 0.0 plus 0.0001fil
+...\glue(\baselineskip) 23.55556
+...\hbox(6.44444+0.0)x345.0
+....\hbox(6.44444+0.0)x345.0, glue set 170.0fil
+.....\glue 0.0 plus 1.0fil
+.....\OT1/cmr/m/n/10 1
+.....\glue 0.0 plus 1.0fil
+.\kern 0.0
+Completed box being shipped out [2]
+\vbox(633.0+0.0)x407.0
+.\vbox(0.0+0.0)x0.0, glue set - 14.99626fil
+..\kern 0.0
+..\kern 16.0
+..\kern -1.00374
+..\hbox(0.0+0.0)x0.0, glue set - 60.99626fil
+...\kern 0.0
+...\kern 62.0
+...\kern -1.00374
+...\pdfdest name{page.2} xyz
+...\penalty 10000
+...\glue 0.0 plus 1.0fil minus 1.0fil
+..\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue(\lineskip) 0.0
+.\vbox(633.0+0.0)x407.0
+..\glue 16.0
+..\vbox(617.0+0.0)x345.0, shifted 62.0
+...\vbox(12.0+0.0)x345.0, glue set 12.0fil
+....\glue 0.0 plus 1.0fil
+....\hbox(0.0+0.0)x345.0
+.....\hbox(0.0+0.0)x345.0
+...\glue 25.0
+...\glue(\lineskip) 0.0
+...\vbox(550.0+0.0)x345.0, glue set 253.55556fil
+....\glue 0.0 plus 1.0fil
+....\glue -8.0 plus -2.0fil
+....\glue 8.0 plus 2.0fil
+....\vbox(42.88889+0.0)x345.0
+.....\vbox(42.88889+0.0)x345.0
+......\hbox(6.94444+1.94444)x345.0, glue set 152.22217fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 b
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 c
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 p
+.......\OT1/cmr/m/n/10 t
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\write1{\@writefile{lof}{\protect \contentsline {figure}{\protect \numberline {3}{\ignorespaces Long, again}}{\thepage }{figure.3}\protected@file@percent }}
+......\glue 10.0
+......\glue(\parskip) 0.0
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 3.22224
+......\hbox(6.83331+1.94444)x345.0, glue set 124.98601fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 F
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 u
+.......\OT1/cmr/m/n/10 r
+.......\OT1/cmr/m/n/10 e
+.......\penalty 10000
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 3
+.......\OT1/cmr/m/n/10 :
+.......\glue 4.44444 plus 3.33331 minus 0.55556
+.......\penalty 10000
+.......\hbox(0.0+0.0)x0.0
+........\hbox(0.0+0.0)x0.0, shifted -12.0
+.........\pdfdest name{figure.3} xyz
+.........\penalty 10000
+.......\OT1/cmr/m/n/10 L
+.......\OT1/cmr/m/n/10 o
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 ,
+.......\glue 3.33333 plus 2.08331 minus 0.88889
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 n
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\glue 0.0
+......\write1{\newlabel{fig:d}{{3}{\thepage }{Long, again}{figure.3}{}}}
+......\pdfdest name{figure.3.cont.4} xyz
+......\penalty 10000
+......\glue 0.0
+......\glue(\parskip) 0.0
+......\glue(\parskip) 0.0
+......\glue(\baselineskip) 3.11111
+......\hbox(6.94444+1.94444)x345.0, glue set 127.48602fil
+.......\glue(\leftskip) 0.0 plus 1.0fil
+.......\hbox(0.0+0.0)x0.0
+.......\OT1/cmr/m/n/10 B
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 l
+.......\OT1/cmr/m/n/10 d
+.......\penalty 10000
+.......\glue 3.33333 plus 1.66666 minus 1.11111
+.......\OT1/cmr/m/n/10 3
+.......\OT1/cmr/m/n/10 :
+.......\glue 4.44444 plus 3.33331 minus 0.55556
+.......\OT1/cmr/m/n/10 L
+.......\OT1/cmr/m/n/10 a
+.......\OT1/cmr/m/n/10 n
+.......\OT1/cmr/m/n/10 g
+.......\OT1/cmr/m/n/10 ,
+.......\glue 3.33333 plus 2.08331 minus 0.88889
+.......\OT1/cmr/m/n/10 w
+.......\OT1/cmr/m/n/10 i
+.......\OT1/cmr/m/n/10 e
+.......\OT1/cmr/m/n/10 d
+.......\OT1/cmr/m/n/10 e
+.......\OT1/cmr/m/n/10 r
+.......\penalty 10000
+.......\glue(\parfillskip) 0.0
+.......\glue(\rightskip) 0.0 plus 1.0fil
+......\glue 0.0
+......\write1{\newlabel{fig:g4}{{3}{\thepage }{Lang, wieder}{figure.3.cont.4}{}}}
+......\glue 0.0
+....\glue 0.0 plus 1.0fil
+...\glue(\baselineskip) 23.55556
+...\hbox(6.44444+0.0)x345.0
+....\hbox(6.44444+0.0)x345.0, glue set 170.0fil
+.....\glue 0.0 plus 1.0fil
+.....\OT1/cmr/m/n/10 2
+.....\glue 0.0 plus 1.0fil
+(bicaptions.aux)
+Package rerunfilecheck Info: File `bicaptions.out' has not changed.
+(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
