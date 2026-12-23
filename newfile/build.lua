@@ -3,9 +3,7 @@
 --]=========================]--
 
 module  = "newfile"
-version = "2026/10/11 v1.0d"
-pkgdate = "2026/10/11"
-copyrightyear = "2026"
+version = "1.0e (2026/12/23)"
 
 textfiles = {"README"}
 
@@ -15,10 +13,9 @@ maxprintline = 10000
 typesetruns = 4
 typesetexe = "lualatex"
 
-announce = {}
-announce["2026/10/11 v1.0d"] = [[
-Tag documentation; new maintainer (LaTeX Project)
-]]
+checkruns = 3
+checkengines = {"pdftex","luatex"}
+recordstatus = true
 
 uploadconfig = {
   pkg          = "newfile",
@@ -32,7 +29,6 @@ uploadconfig = {
   uploader     = "LaTeX Project",
   email        = "latex-team@latex-project.org",
   update       = true,
-  announcement = announce[version],
   description  = [[
 Commands are defined to manage the limited pool of input and output handles
 provided by TeX. The streams so provided are mapped to various of the LaTeX input
@@ -44,4 +40,12 @@ package are also mapped.
 if options["target"] == "upload" then
   uname=shell('git config --get user.name')
   uploadconfig.note="Uploaded by " .. uname
+  local readme = file_contents("README")
+  if readme:find(version,0,"plain") then
+  local _,_,thisann = readme:find("(\nVersion.-)\nVersion")
+  uploadconfig.announcement = "Update to the "  .. module .. " package:\n" .. thisann
+  else
+  print("no change entry")
+  error()
+  end
 end

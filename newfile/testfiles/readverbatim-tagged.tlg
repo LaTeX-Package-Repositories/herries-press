@@ -1,0 +1,335 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+============================================================
+TEST 1: Show PDF Tags
+============================================================
+-------- readverbatim-tagged.xml (start) ---------
+<PDF version="2.0">
+ <StructTreeRoot>
+  <Document xmlns="http://iso.org/pdf2/ssn"
+     id="ID.002"
+    >
+   <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+      id="ID.005"
+      rolemaps-to="Part"
+     >
+    <list xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.006"
+       xmlns:List="http://iso.org/pdf/ssn/List"
+       List:ListNumbering="Unordered"
+       rolemaps-to="L"
+      >
+     <item xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.007"
+        rolemaps-to="LI"
+       >
+      <itemlabel xmlns="https://www.latex-project.org/ns/dflt"
+         id="ID.008"
+         rolemaps-to="Lbl"
+        >
+       <?MarkedContent page="1" ?>
+      </itemlabel>
+      <itembody xmlns="https://www.latex-project.org/ns/dflt"
+         id="ID.009"
+         rolemaps-to="LBody"
+        >
+       <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+          id="ID.010"
+          rolemaps-to="Part"
+         >
+        <text-block xmlns="https://www.latex-project.org/ns/dflt"
+           id="ID.011"
+           xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+           Layout:TextAlign="Justify"
+           rolemaps-to="P"
+          >
+         <?MarkedContent page="1" ?>blub foo baz
+        </text-block>
+       </semantic-para>
+       <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+          id="ID.012"
+          rolemaps-to="Part"
+         >
+        <text-block xmlns="https://www.latex-project.org/ns/dflt"
+           id="ID.013"
+           xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+           Layout:TextAlign="Justify"
+           rolemaps-to="P"
+          >
+         <?MarkedContent page="1" ?>$# %^&amp;%
+        </text-block>
+       </semantic-para>
+      </itembody>
+     </item>
+    </list>
+    <list xmlns="https://www.latex-project.org/ns/dflt"
+       id="ID.014"
+       xmlns:List="http://iso.org/pdf/ssn/List"
+       List:ListNumbering="Unordered"
+       rolemaps-to="L"
+      >
+     <item xmlns="https://www.latex-project.org/ns/dflt"
+        id="ID.015"
+        rolemaps-to="LI"
+       >
+      <itemlabel xmlns="https://www.latex-project.org/ns/dflt"
+         id="ID.016"
+         rolemaps-to="Lbl"
+        >
+       <?MarkedContent page="1" ?>
+      </itemlabel>
+      <itembody xmlns="https://www.latex-project.org/ns/dflt"
+         id="ID.017"
+         rolemaps-to="LBody"
+        >
+       <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+          id="ID.018"
+          rolemaps-to="Part"
+         >
+        <text-block xmlns="https://www.latex-project.org/ns/dflt"
+           id="ID.019"
+           xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+           Layout:TextAlign="Justify"
+           rolemaps-to="P"
+          >
+         <?MarkedContent page="1" ?>blub␣foo␣baz
+        </text-block>
+       </semantic-para>
+       <semantic-para xmlns="https://www.latex-project.org/ns/dflt"
+          id="ID.020"
+          rolemaps-to="Part"
+         >
+        <text-block xmlns="https://www.latex-project.org/ns/dflt"
+           id="ID.021"
+           xmlns:Layout="http://iso.org/pdf/ssn/Layout"
+           Layout:TextAlign="Justify"
+           rolemaps-to="P"
+          >
+         <?MarkedContent page="1" ?>$#␣%^&amp;%
+        </text-block>
+       </semantic-para>
+      </itembody>
+     </item>
+    </list>
+   </semantic-para>
+  </Document>
+ </StructTreeRoot>
+</PDF>
+-------- readverbatim-tagged.xml (end) -----------
+============================================================
+\mystreaminstre@m=\read...
+\mystreamtwoinstre@m=\read...
+Completed box being shipped out [1]
+\vbox(633.0+0.0)x407.0
+.\hbox(0.0+0.0)x0.0
+..\pdfinterwordspaceon
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\pdfrunninglinkoff
+....\glue 0.0 plus 1.0fil minus 1.0fil
+....\pdfrunninglinkon
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue 16.0
+.\vbox(617.0+0.0)x345.0, shifted 62.0
+..\vbox(12.0+0.0)x345.0, glue set 12.0fil
+...\glue 0.0 plus 1.0fil
+...\pdfrunninglinkoff
+...\pdfliteral page{/Artifact BMC}
+...\marks4{b-,7,-1,}
+...\marks4{b+,7,-1,}
+...\hbox(0.0+0.0)x345.0
+....\hbox(0.0+0.0)x345.0
+...\pdfliteral page{EMC}
+...\marks4{e-,7,2,}
+...\marks4{e+,7,2,}
+...\pdfrunninglinkon
+..\glue 25.0
+..\glue(\lineskip) 0.0
+..\vbox(550.0+0.0)x345.0, glue set 484.83737fil
+...\hbox(0.0+0.0)x0.0
+...\write-{}
+...\glue(\topskip) 3.89038
+...\hbox(6.10962+0.0)x345.0, glue set 282.01538fil
+....\hbox(0.0+0.0)x0.0
+.....\glue -4.99878
+.....\hbox(0.0+0.0)x0.0
+......\write1{\new@label@record{mcid-1}{{tagabspage}{\__property_code_tagabspage: }{tagmcabs}{1}{tagmcid}{\__property_code_tagmcid: }}}
+......\pdfliteral shipout page{/itemlabel <</MCID \flag_height:n {__tag/mcid}\flag_raise:n {__tag/mcid} >> BDC}
+......\marks4{b-,1,8,itemlabel,,,}
+......\marks4{b+,1,8,itemlabel,,,}
+......\hbox(0.0+0.0)x0.0
+......\penalty 10000
+......\pdfliteral page{EMC}
+......\marks4{e-,1,8,}
+......\marks4{e+,1,8,}
+.....\glue 4.99878
+....\write1{\new@label@record{mcid-2}{{tagabspage}{\__property_code_tagabspage: }{tagmcabs}{2}{tagmcid}{\__property_code_tagmcid: }}}
+....\pdfliteral shipout page{/text-block <</MCID \flag_height:n {__tag/mcid}\flag_raise:n {__tag/mcid} >> BDC}
+....\T1/cmtt/m/n/10 b
+....\T1/cmtt/m/n/10 l
+....\T1/cmtt/m/n/10 u
+....\T1/cmtt/m/n/10 b
+....\penalty 10000
+....\glue 5.24872
+....\T1/cmtt/m/n/10 f
+....\T1/cmtt/m/n/10 o
+....\T1/cmtt/m/n/10 o
+....\penalty 10000
+....\glue 5.24872
+....\T1/cmtt/m/n/10 b
+....\T1/cmtt/m/n/10 a
+....\T1/cmtt/m/n/10 z
+....\hbox(0.0+0.0)x0.0
+....\pdfliteral page{EMC}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\marks4{b-,2,11,text-block,,,}
+...\marks4{b+,2,11,text-block,,,}
+...\marks4{e-,2,11,}
+...\marks4{e+,2,11,}
+...\penalty 0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 5.05725
+...\hbox(6.94275+0.83313)x345.0, glue set 308.25897fil
+....\write1{\new@label@record{mcid-3}{{tagabspage}{\__property_code_tagabspage: }{tagmcabs}{3}{tagmcid}{\__property_code_tagmcid: }}}
+....\pdfliteral shipout page{/text-block <</MCID \flag_height:n {__tag/mcid}\flag_raise:n {__tag/mcid} >> BDC}
+....\hbox(0.0+0.0)x0.0
+....\T1/cmtt/m/n/10 $
+....\T1/cmtt/m/n/10 #
+....\penalty 10000
+....\glue 5.24872
+....\T1/cmtt/m/n/10 %
+....\T1/cmtt/m/n/10 ^
+....\T1/cmtt/m/n/10 &
+....\T1/cmtt/m/n/10 %
+....\hbox(0.0+0.0)x0.0
+....\pdfliteral page{EMC}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\marks4{b-,3,13,text-block,,,}
+...\marks4{b+,3,13,text-block,,,}
+...\marks4{e-,3,13,}
+...\marks4{e+,3,13,}
+...\penalty 0
+...\penalty -51
+...\glue 10.0 plus 3.0 minus 5.0
+...\glue -10.83313 plus -3.0 minus -5.0
+...\penalty -51
+...\glue 0.83313
+...\glue 10.0 plus 3.0 minus 5.0
+...\glue -10.0 plus -3.0 minus -5.0
+...\glue 6.0 plus 1.0 minus 4.0
+...\glue 4.0 plus 2.0 minus 1.0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 5.05725
+...\hbox(6.10962+1.11084)x345.0, glue set 282.01538fil
+....\hbox(0.0+0.0)x0.0
+.....\glue -4.99878
+.....\hbox(0.0+0.0)x0.0
+......\write1{\new@label@record{mcid-4}{{tagabspage}{\__property_code_tagabspage: }{tagmcabs}{4}{tagmcid}{\__property_code_tagmcid: }}}
+......\pdfliteral shipout page{/itemlabel <</MCID \flag_height:n {__tag/mcid}\flag_raise:n {__tag/mcid} >> BDC}
+......\marks4{b-,4,16,itemlabel,,,}
+......\marks4{b+,4,16,itemlabel,,,}
+......\hbox(0.0+0.0)x0.0
+......\penalty 10000
+......\pdfliteral page{EMC}
+......\marks4{e-,4,16,}
+......\marks4{e+,4,16,}
+.....\glue 4.99878
+....\write1{\new@label@record{mcid-5}{{tagabspage}{\__property_code_tagabspage: }{tagmcabs}{5}{tagmcid}{\__property_code_tagmcid: }}}
+....\pdfliteral shipout page{/text-block <</MCID \flag_height:n {__tag/mcid}\flag_raise:n {__tag/mcid} >> BDC}
+....\T1/cmtt/m/n/10 b
+....\T1/cmtt/m/n/10 l
+....\T1/cmtt/m/n/10 u
+....\T1/cmtt/m/n/10 b
+....\T1/cmtt/m/n/10  
+....\T1/cmtt/m/n/10 f
+....\T1/cmtt/m/n/10 o
+....\T1/cmtt/m/n/10 o
+....\T1/cmtt/m/n/10  
+....\T1/cmtt/m/n/10 b
+....\T1/cmtt/m/n/10 a
+....\T1/cmtt/m/n/10 z
+....\hbox(0.0+0.0)x0.0
+....\pdfliteral page{EMC}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\marks4{b-,5,19,text-block,,,}
+...\marks4{b+,5,19,text-block,,,}
+...\marks4{e-,5,19,}
+...\marks4{e+,5,19,}
+...\penalty 0
+...\glue(\parskip) 0.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 3.94641
+...\hbox(6.94275+1.11084)x345.0, glue set 308.25897fil
+....\write1{\new@label@record{mcid-6}{{tagabspage}{\__property_code_tagabspage: }{tagmcabs}{6}{tagmcid}{\__property_code_tagmcid: }}}
+....\pdfliteral shipout page{/text-block <</MCID \flag_height:n {__tag/mcid}\flag_raise:n {__tag/mcid} >> BDC}
+....\hbox(0.0+0.0)x0.0
+....\T1/cmtt/m/n/10 $
+....\T1/cmtt/m/n/10 #
+....\T1/cmtt/m/n/10  
+....\T1/cmtt/m/n/10 %
+....\T1/cmtt/m/n/10 ^
+....\T1/cmtt/m/n/10 &
+....\T1/cmtt/m/n/10 %
+....\hbox(0.0+0.0)x0.0
+....\pdfliteral page{EMC}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\marks4{b-,6,21,text-block,,,}
+...\marks4{b+,6,21,text-block,,,}
+...\marks4{e-,6,21,}
+...\marks4{e+,6,21,}
+...\penalty 0
+...\penalty -51
+...\glue 8.0 plus 2.0 minus 4.0
+...\kern 0.0
+...\hbox(0.0+0.0)x0.0
+...\glue 0.0 plus 1.0fil
+...\glue 0.0
+...\glue 0.0 plus 0.0001fil
+..\pdfrunninglinkoff
+..\pdfliteral page{/Artifact BMC}
+..\marks4{b-,8,-1,}
+..\marks4{b+,8,-1,}
+..\glue(\baselineskip) 23.5849
+..\hbox(6.4151+0.0)x345.0
+...\hbox(6.4151+0.0)x345.0, glue set 170.00061fil
+....\glue 0.0 plus 1.0fil
+....\T1/cmr/m/n/10 1
+....\glue 0.0 plus 1.0fil
+..\pdfliteral page{EMC}
+..\marks4{e-,8,2,}
+..\marks4{e+,8,2,}
+..\pdfrunninglinkon
+.\kern 0.0
+.\kern 0.0
+.\kern -633.0
+.\hbox(0.0+0.0)x0.0
+.\kern 633.0
+<<latex-list-css.html>><<latex-align-css.html>> (readverbatim-tagged.aux)
+Package tagpdf Info: Finalizing the tagging structure:
+(tagpdf)             Writing out ~21 structure objects
+(tagpdf)             with ~8 'MC' leaf nodes.
+(tagpdf)             Be patient if there are lots of objects!
+Package tagpdf Info: writing ParentTree
+Package tagpdf Info: writing IDTree
+Package tagpdf Info: writing RoleMap
+Package tagpdf Info: writing ClassMap
+Package tagpdf Info: writing NameSpaces
+Package tagpdf Info: writing StructElems
+Package tagpdf Info: writing Root
+***************
+Compilation 1 of test file completed with exit status 0
+Compilation 2 of test file completed with exit status 0
+Compilation 3 of test file completed with exit status 0
