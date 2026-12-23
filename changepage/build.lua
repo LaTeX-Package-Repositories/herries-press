@@ -4,7 +4,7 @@
 
 module = "changepage"
 
-version = "2026-09-09 v2.0a"
+version = "2026-12-13 v2.0c"
 
 specialformats = specialformats or {}
 specialformats["latex"] = specialformats["latex"] or
@@ -28,8 +28,9 @@ typesetexe="lualatex"
 -- Upload meta data
 
 announce = {}
-announce["2026-09-09 v2.0a"] = [[
-Update to support tagging
+announce["2026-12-13 v2.0c"] = [[
+- Allow package to be loaded with memoir
+- replace `\@ifmtarg` with `\IfBlankTF`
 ]]
 
 
