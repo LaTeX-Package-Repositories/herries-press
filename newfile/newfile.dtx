@@ -242,7 +242,7 @@
 % except it puts the numbers in the margin.
 % The |streamvline| counter is used for the line numbering. Both
 % the numbering declarations (re)set it to zero. The numbers are
-% typeset in the font specified by |\streamvnumfont|\marg{font}.
+% typeset in the font specified by |\streamvnumfont|\marg{font commands}.
 % The default is |\streamvnumfont{\footnotesize}|.
 %
 % \DescribeMacro{\plainvstream}
@@ -869,7 +869,7 @@ An answer
 % \begin{macro}[int]{\stre@mvnfont}
 % We need a counter for numbering lines read in verbatim.
 %
-% |\streamvnumfont|\marg{font} defines |\stre@mvnfont| to be \meta{font}.
+% |\streamvnumfont|\marg{font commands} defines |\stre@mvnfont| to be \meta{font commands}.
 %    \begin{macrocode}
 \newcounter{streamvline}
 \newcommand{\streamvnumfont}[1]{\def\stre@mvnfont{#1}}
