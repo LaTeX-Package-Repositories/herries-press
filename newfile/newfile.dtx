@@ -19,6 +19,7 @@
 %<*driver>
 \DocumentMetadata{tagging=on,pdfstandard={UA-2,A-4f}}
 \documentclass{l3in2edoc}
+\usepackage{lua-unicode-math}
 \EnableCrossrefs
 \CodelineIndex
 \setcounter{StandardModuleDepth}{1}
@@ -74,7 +75,10 @@
 % \changes{v1.0a}{2002/07/07}{Corrected documentation}
 % \changes{v1.0b}{2004/05/10}{Changed license from LPPL v1.0 to v1.3}
 % \changes{v1.0c}{2009/09/03}{New maintainer (Will Robertson)}
-% \changes{v1.0d}{2026/10/11}{Tag documentation; new maintainer (LaTeX Project)}
+% \changes{v1.0d}{2026/10/11}{Tag documentation; new maintainer (\LaTeX{} Project)}
+% \changes{v1.0e}{2026/12/23}{Fix and document starred \cs{readverbatim}}
+% \changes{v1.0e}{2026/12/23}{Fix documentation: \cs{verbatimfont}, not \cs{streamvfont}}
+% \changes{v1.0e}{2026/12/23}{\cs{verbatim@readstre@m} should not take an argument}
 %
 % \def\dtxfile{newfile.dtx}
 % \def\fileversion{v1.0}
@@ -87,6 +91,8 @@
 % \def\filedate{2009/09/03}
 % \def\fileversion{v1.0d}
 % \def\filedate{2026/10/11}
+% \def\fileversion{v1.0e}
+% \def\filedate{2026/12/23}
 % \newcommand*{\Lpack}[1]{\textsf {#1}}           ^^A typeset a package
 % \newcommand*{\Lopt}[1]{\textsf {#1}}            ^^A typeset an option
 % \newcommand*{\Lcount}[1]{\textsl {\small#1}}    ^^A typeset a counter
@@ -100,13 +106,14 @@
 % \author{
 %   Author: Peter Wilson, Herries Press \\
 %   Maintainer: \LaTeX{} Project \\
+%   \normalsize
 %   \url{https://github.com/LaTeX-Package-Repositories/herries-press}%
 % }
 % \date{\filedate}
 % \maketitle
 % \begin{abstract}
 %    The \Lpack{newfile} package provides convenient user level commands
-% for reading and writing new files during a LaTeX run.
+% for reading and writing new files during a \LaTeX{} run.
 % \end{abstract}
 % \tableofcontents
 %
@@ -120,7 +127,7 @@
 %
 % The \Lpack{newfile} package requires the \Lpack{verbatim}
 % package~\cite{VERBATIM}, which is one of the required packages in
-% a LaTeX distribution.
+% a \LaTeX{} distribution.
 %
 % This manual is typeset according to the conventions of the
 % \LaTeX{} \textsc{docstrip} utility which enables the automatic
@@ -148,7 +155,7 @@
 % called respectively
 % |\atstreamopen<stream>| and |\atstreamclose<stream>|. If these commands
 % already exist then they are left untouched, otherwise they are
-% created (like using |\providecommand{\atstreamopen<stream}{}|).
+% created (like using |\providecommand{\atstreamopen<stream>}{}|).
 % For example if
 % if you have used |mystr| as the name of a stream (either input or output),
 % then the macros |\atstreamopenmystr| and |\atstreamclosemystr| are
@@ -211,16 +218,20 @@
 % \DescribeMacro{\readverbatim}
 % The macro |\readverbatim|\marg{stream} reads the contents of the file that
 % is currently associated with the input stream \meta{stream} as |verbatim|
-% text. This provides
+% text. A starred version is available that prints visible spaces.
+% This provides
 % the same functionality as the \Lpack{verbatim} package's
 % |\verbatiminput|\marg{filename} command does.
 %
-% \DescribeMacro{\streamvfont}
+% \DescribeMacro{\verbatimfont}
 % Text read in verbatim is typeset using the font specified by
-% |\streamvfont|\marg{font}. The default is
-% |\streamvfont{\normalfont\ttfamily}|. To typeset in a smaller font, try
+% |\verbatimfont|\marg{font commands}. The default is
+% |\verbatimfont{\normalfont\ttfamily}|. To typeset in a smaller font, try
 % for example,
-% |\streamvfont{\small\ttfamily}|.
+% |\verbatimfont{\small\ttfamily}|.
+%
+% Note that this also affects the font for \cs{verbatiminput} and the
+% \env{verbatim} environment, not just for \cs{readverbatim}.
 %
 %
 % \DescribeMacro{\numbervstream}
@@ -232,7 +243,7 @@
 % except it puts the numbers in the margin.
 % The |streamvline| counter is used for the line numbering. Both
 % the numbering declarations (re)set it to zero. The numbers are
-% typeset in the font specified by |\streamvnumfont|\marg{font}.
+% typeset in the font specified by |\streamvnumfont|\marg{font commands}.
 % The default is |\streamvnumfont{\footnotesize}|.
 %
 % \DescribeMacro{\plainvstream}
@@ -368,8 +379,8 @@ This is the answer to a question.
 \chapter{First chapter} % chapter 1
 \openoutputfile{\jobname\thechapter.ans}{ansout}
 %    \end{macrocode}
-% The |\jobname| is the name of the main LaTeX document file, without
-% the |.tex| extension, so if the name of the LaTeX source file is
+% The |\jobname| is the name of the main \LaTeX{} document file, without
+% the |.tex| extension, so if the name of the \LaTeX{} source file is
 % |mybook.tex| the above line creates a file called |mybook1.ans|.
 %    \begin{macrocode}
 ...
@@ -528,14 +539,14 @@ An answer
 %
 % \section{The package code} \label{sec:code}
 %
-%    This package can only be used with LaTeX2e, and requires the
+%    This package can only be used with \LaTeXe, and requires the
 % \Lpack{verbatim} package~\cite{VERBATIM}, which is one of the required
-% packages for a LaTeX distribution.
+% packages for a \LaTeX{} distribution.
 % \setcounter{CodelineNo}{0}
 %    \begin{macrocode}
 %<*outin>
 \NeedsTeXFormat{LaTeX2e}[1996/06/01]
-\ProvidesPackage{newfile}[2026/10/11 v1.0d Output and input files]
+\ProvidesPackage{newfile}[2026/12/23 v1.0e Output and input files]
 \RequirePackage{verbatim}
 %    \end{macrocode}
 %
@@ -817,22 +828,22 @@ An answer
 % The read verbatim code is a slight variation on code from the
 % \Lpack{verbatim} package. Most of the setup is done by the macros
 % |\stre@mverbatim@input|\marg{setup}\marg{stream} and
-% |\verbatim@readstre@m|\marg{stream}. Finally, |\verbatim@read@file|
+% |\verbatim@readstre@m|. Finally, |\verbatim@read@file|
 % is a \Lpack{verbatim} package macro.
 %    \begin{macrocode}
 \def\readverbatim{\begingroup
-  \@ifstar{\stre@mverbatim@input\relax}%
+  \@ifstar{\stre@mverbatim@input{\@setupverbvisiblespace\@vobeyspaces}}%
           {\stre@mverbatim@input{\frenchspacing\@vobeyspaces}}}
 
 \def\stre@mverbatim@input#1#2{%
   \@ifstre@mopen{#2}%
     {\@verbatim #1\relax
-     \def\verbatim@in@stream{\@nameuse{#2instre@m}}
-     \verbatim@readstre@m{#2}\endtrivlist\endgroup\@doendpe}%
+     \def\verbatim@in@stream{\@nameuse{#2instre@m}}%
+     \verbatim@readstre@m\endtrivlist\endgroup\@doendpe}%
     {\PackageError{newfile}{Stream #2 is not open}{\@ehc}\endgroup}%
 }
 
-\def\verbatim@readstre@m#1{%
+\def\verbatim@readstre@m{%
   \verbatim@startline
   \expandafter\endlinechar\expandafter\m@ne
   \expandafter\verbatim@read@file
@@ -859,7 +870,7 @@ An answer
 % \begin{macro}[int]{\stre@mvnfont}
 % We need a counter for numbering lines read in verbatim.
 %
-% |\streamvnumfont|\marg{font} defines |\stre@mvnfont| to be \meta{font}.
+% |\streamvnumfont|\marg{font commands} defines |\stre@mvnfont| to be \meta{font commands}.
 %    \begin{macrocode}
 \newcounter{streamvline}
 \newcommand{\streamvnumfont}[1]{\def\stre@mvnfont{#1}}
@@ -869,15 +880,14 @@ An answer
 % \end{macro}
 % \end{macro}
 %
-% \begin{macro}{\streamvfont}
+% \begin{macro}{\verbatimfont}
 % \begin{macro}[int]{\verbatim@font}
-% |\streamvfont|\marg{font} defines |\verbatim@font| to use \meta{font}.
+% |\verbatimfont|\marg{font commands} defines |\verbatim@font| to use \meta{font commands}.
 %    \begin{macrocode}
 \newcommand{\verbatimfont}[1]{%
   \def\verbatim@font{#1%
     \hyphenchar\font\m@ne
-    \let\do\do@noligs
-    \verbatim@nolig@list}}
+    \@noligs}}
 \verbatimfont{\normalfont\ttfamily}
 
 %    \end{macrocode}
@@ -938,12 +948,12 @@ An answer
 %
 % \bibitem[Pif96]{ANSWERS}
 % Mike Piff.
-% \newblock `Production of solution sheets in LaTeX2e'.
+% \newblock `Production of solution sheets in \LaTeXe'.
 % \newblock July, 1996.
 %
 % \bibitem[SRR99]{VERBATIM}
 % Rainer Sch\"{o}pf, Bernd Raichle, and Chris Rowley.
-% \newblock `A New Implementation of LaTeX's \texttt{verbatim} and
+% \newblock `A New Implementation of \LaTeX's \texttt{verbatim} and
 %            \texttt{verbatim*} Environments'.
 % \newblock December, 1999.
 %

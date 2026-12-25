@@ -1,0 +1,21 @@
+\input{regression-test}
+\begin{filecontents}[noheader]{myfile.txt}
+blub foo baz
+$# %^&%
+\end{filecontents}
+\documentclass{article}
+\usepackage{newfile}
+
+\begin{document}
+\START
+\showoutput
+
+\newinputstream{mystream}
+\newinputstream{mystreamtwo}
+\openinputfile{myfile.txt}{mystream}
+\openinputfile{myfile.txt}{mystreamtwo}
+
+\readverbatim{mystream}
+\readverbatim*{mystreamtwo}
+
+\end{document}
