@@ -31,9 +31,6 @@ Completed box being shipped out [1]
 ...\penalty 10000
 ...\glue 30.0
 ...\glue 0.0
-...\penalty 10000
-...\glue 0.0
-...\glue 0.0
 ...\latelua0{}
 ...\penalty 10000
 ...\glue(\parskip) 0.0
@@ -420,9 +417,6 @@ Completed box being shipped out [3]
 ...\penalty 10000
 ...\glue 50.0
 ...\glue 0.0
-...\penalty 10000
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
 ...\latelua0{}
 ...\penalty 10000
 ...\glue(\parskip) 0.0 plus 1.0
@@ -508,6 +502,7 @@ Completed box being shipped out [3]
 ...\penalty 10000
 ...\glue -24.0
 ...\glue 0.0
+...\penalty 10000
 ...\glue -4.0 plus -1.0 minus -1.0
 ...\glue(\parskip) 4.0 plus 2.0 minus 1.0
 ...\glue(\parskip) 0.0
