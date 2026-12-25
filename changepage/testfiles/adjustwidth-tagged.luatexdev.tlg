@@ -33,9 +33,6 @@ Completed box being shipped out [1]
 ...\penalty 10000
 ...\glue 50.0
 ...\glue 0.0
-...\penalty 10000
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
 ...\latelua0{}
 ...\penalty 10000
 ...\glue(\parskip) 0.0 plus 1.0
@@ -1062,8 +1059,7 @@ Completed box being shipped out [1]
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\penalty -51
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
+...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 4.95
@@ -2091,8 +2087,7 @@ Completed box being shipped out [2]
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\penalty -51
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
+...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 4.95
@@ -2603,9 +2598,6 @@ Completed box being shipped out [3]
 ...\penalty 10000
 ...\glue 50.0
 ...\glue 0.0
-...\penalty 10000
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
 ...\latelua0{}
 ...\penalty 10000
 ...\glue(\parskip) 0.0 plus 1.0
@@ -2926,8 +2918,7 @@ Completed box being shipped out [3]
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\penalty -51
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
+...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 3.0
@@ -3716,8 +3707,7 @@ Completed box being shipped out [4]
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\penalty -51
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
+...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 4.95
@@ -4228,9 +4218,6 @@ Completed box being shipped out [5]
 ...\penalty 10000
 ...\glue 50.0
 ...\glue 0.0
-...\penalty 10000
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
 ...\latelua0{}
 ...\penalty 10000
 ...\glue(\parskip) 0.0 plus 1.0
@@ -4556,8 +4543,7 @@ Completed box being shipped out [5]
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\penalty -51
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
+...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 2.44
@@ -5354,8 +5340,7 @@ Completed box being shipped out [6]
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\penalty -51
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
+...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 4.39
@@ -5869,9 +5854,6 @@ Completed box being shipped out [7]
 ...\penalty 10000
 ...\glue 50.0
 ...\glue 0.0
-...\penalty 10000
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
 ...\latelua0{}
 ...\penalty 10000
 ...\glue(\parskip) 0.0 plus 1.0
@@ -6193,8 +6175,7 @@ Completed box being shipped out [7]
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\penalty -51
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
+...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 2.44
@@ -7444,8 +7425,7 @@ Completed box being shipped out [8]
 ....\glue(\parfillskip) 0.0 plus 1.0fil
 ....\glue(\rightskip) 0.0
 ...\penalty -51
-...\glue 0.0 plus 1.0
-...\glue 0.0 plus -1.0
+...\glue 0.0
 ...\glue(\parskip) 0.0 plus 1.0
 ...\glue(\parskip) 0.0
 ...\glue(\baselineskip) 4.39
