@@ -78,6 +78,7 @@
 % \changes{v1.0d}{2026/10/11}{Tag documentation; new maintainer (\LaTeX{} Project)}
 % \changes{v1.0e}{2026/12/23}{Fix and document starred \cs{readverbatim}}
 % \changes{v1.0e}{2026/12/23}{Fix documentation: \cs{verbatimfont}, not \cs{streamvfont}}
+% \changes{v1.0e}{2026/12/23}{\cs{verbatim@readstre@m} should not take an argument}
 %
 % \def\dtxfile{newfile.dtx}
 % \def\fileversion{v1.0}
@@ -827,7 +828,7 @@ An answer
 % The read verbatim code is a slight variation on code from the
 % \Lpack{verbatim} package. Most of the setup is done by the macros
 % |\stre@mverbatim@input|\marg{setup}\marg{stream} and
-% |\verbatim@readstre@m|\marg{stream}. Finally, |\verbatim@read@file|
+% |\verbatim@readstre@m|. Finally, |\verbatim@read@file|
 % is a \Lpack{verbatim} package macro.
 %    \begin{macrocode}
 \def\readverbatim{\begingroup
@@ -838,11 +839,11 @@ An answer
   \@ifstre@mopen{#2}%
     {\@verbatim #1\relax
      \def\verbatim@in@stream{\@nameuse{#2instre@m}}%
-     \verbatim@readstre@m{#2}\endtrivlist\endgroup\@doendpe}%
+     \verbatim@readstre@m\endtrivlist\endgroup\@doendpe}%
     {\PackageError{newfile}{Stream #2 is not open}{\@ehc}\endgroup}%
 }
 
-\def\verbatim@readstre@m#1{%
+\def\verbatim@readstre@m{%
   \verbatim@startline
   \expandafter\endlinechar\expandafter\m@ne
   \expandafter\verbatim@read@file
