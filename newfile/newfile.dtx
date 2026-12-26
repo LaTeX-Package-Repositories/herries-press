@@ -79,6 +79,7 @@
 % \changes{v1.0e}{2026/12/23}{Fix and document starred \cs{readverbatim}}
 % \changes{v1.0e}{2026/12/23}{Fix documentation: \cs{verbatimfont}, not \cs{streamvfont}}
 % \changes{v1.0e}{2026/12/23}{\cs{verbatim@readstre@m} should not take an argument}
+% \changes{v1.0e}{2026/12/23}{Correctly tag \cs{readverbatim}}
 %
 % \def\dtxfile{newfile.dtx}
 % \def\fileversion{v1.0}
@@ -851,6 +852,26 @@ An answer
   \verbatim@finish
 }
 
+%    \end{macrocode}
+% When \cs{DocumentMetadata} is active, we adjust \cs{readverbatim}
+% and \cs{stre@mverbatim@input} to be tagging-compatible.
+%    \begin{macrocode}
+\IfDocumentMetadataT
+  {
+    \def\readverbatim{\begingroup
+      \@ifstar{\stre@mverbatim@input{final-code=\legacyverbatimsetup{visible}}}%
+              {\stre@mverbatim@input{final-code=\legacyverbatimsetup{invisible}}}}
+    \def\stre@mverbatim@input#1#2{%
+      \@ifstre@mopen{#2}%
+        {%
+         \SimpleBlockEnv{verbatim}{#1}\obeyedline
+         \def\verbatim@in@stream{\@nameuse{#2instre@m}}%
+         \verbatim@readstre@m
+         \BlockEnvEnd\endgroup
+        }%
+        {\PackageError{newfile}{Stream #2 is not open}{\@ehc}\endgroup}%
+      }
+  }
 %    \end{macrocode}
 % \end{macro}
 % \end{macro}

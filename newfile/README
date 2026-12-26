@@ -9,6 +9,7 @@ Version 1.0e (2026/12/23)
 - Fix and document starred `\readverbatim`
 - Fix documentation: `\verbatimfont`, not `\streamvfont`
 - `\verbatim@readstre@m` should not take an argument
+- Correctly tag `\readverbatim`
 
 Version 1.0d (2026/10/11)
 - Tag documentation
